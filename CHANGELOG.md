@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.1] - 2027-01-01
+
 ### Fixed
 - Tech Stack Detector: a script or stylesheet with a very long name that starts with "bootstrap" no longer blocks the page.
 

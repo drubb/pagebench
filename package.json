@@ -1,6 +1,6 @@
 {
   "name": "pagebench",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Development tooling and test scripts for PageBench Chrome extension (zero runtime dependencies).",
