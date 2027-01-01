@@ -73,7 +73,7 @@ PERMISSIONS
 SUPPORT
 Questions, feedback, bug reports, or feature requests: https://github.com/drubb/pagebench/issues or pagebench@drubb.de
 
-Version 1.0.0: Initial release with 14 inspectors/audits, 14 page overlays, Viewport Preview, and 4 quick toggles.
+Version 1.0.1: First release in the store, with 14 inspectors/audits, 14 page overlays, Viewport Preview, and 4 quick toggles.
 
 **Detailed Description, German (`de`)** [RECOMMENDED]
 <!-- Max 16,000 characters. In the dashboard, select "German" in the language list, then paste this text.
@@ -139,7 +139,7 @@ BERECHTIGUNGEN
 SUPPORT
 Fragen, Feedback, Fehlerberichte und Wünsche: https://github.com/drubb/pagebench/issues oder pagebench@drubb.de
 
-Version 1.0.0: Erste Veröffentlichung mit 14 Inspektoren und Audits, 14 Seiten-Overlays, Viewport-Vorschau und 4 Schnellschaltern.
+Version 1.0.1: Erste Veröffentlichung im Store mit 14 Inspektoren und Audits, 14 Seiten-Overlays, Viewport-Vorschau und 4 Schnellschaltern.
 
 **Category** [REQUIRED]
 Developer Tools
