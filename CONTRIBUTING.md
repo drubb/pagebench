@@ -52,10 +52,4 @@ npm run release -- patch --dry-run
 npm run release -- patch --summary "Brief summary of changes"
 ```
 
-The first release keeps the version that `manifest.json` already has, so it needs `--initial`. Without it, `patch` would create 1.0.1. The script also sets the dates of the existing entries in `CHANGELOG.md` and `CHROMEWEBSTORE.md` to the current day:
-
-```sh
-npm run release -- 1.0.0 --initial
-```
-
 Then inspect the commit (`git show --stat`), push `git push origin main --follow-tags` (triggers `.github/workflows/release.yml`), and upload `dist/pagebench-vX.Y.Z.zip` to the Chrome Web Store Developer Dashboard. If data handling changed, update `PRIVACY.md` before running the release script.

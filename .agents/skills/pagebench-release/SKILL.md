@@ -30,7 +30,7 @@ Before running `release.mjs`, check whether any commits since the last tag requi
 
 - **`CHANGELOG.md`**: If an `## [Unreleased]` section exists, ensure its entries accurately reflect the changes (note: `scripts/release.mjs` promotes `## [Unreleased]` into `## [X.Y.Z] - YYYY-MM-DD` automatically).
 - **`CHROMEWEBSTORE.md` & `PRIVACY.md`**: Verify tool counts, feature descriptions, and permission justifications match the current `manifest.json`. Confirm no unfilled placeholders remain (`npm run check:release` enforces this).
-- **`README.md`**: Confirm feature counts and Viewport Preview / limitation notes are current.
+- **`README.md` & `docs/tools.md`**: Confirm feature counts, tool descriptions, and Viewport Preview / limitation notes are current.
 - **`docs/screenshots/`**: If the popup or overlay UI changed noticeably, ask the user whether to regenerate screenshots first with `npm run screenshots` and commit them before tagging.
 
 ## 3. Dry-Run & User Confirmation

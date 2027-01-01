@@ -61,7 +61,7 @@ Follow this checklist whenever adding a new **popup audit/inspector** or **on-de
 
 ## 6. Update Documentation & Store Copy
 
-1. Update tool counts and the feature list in `README.md`.
+1. Add the full description to `docs/tools.md` and one sentence to the table in `README.md`, and update the tool counts in both files.
 2. Update `CHROMEWEBSTORE.md` (and `manifest.json` description / permission justifications if counts or permissions changed).
 3. If the popup dashboard or overlay UI changed noticeably, note whether `docs/screenshots/` should be refreshed via `npm run screenshots`.
 

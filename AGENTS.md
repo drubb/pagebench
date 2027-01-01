@@ -20,7 +20,7 @@ From [`github/awesome-copilot`](https://github.com/github/awesome-copilot):
 - **`.agents/skills/create-github-action-workflow-specification`**: Formal specifications for GitHub Actions CI/CD workflows.
 - **`.agents/skills/editorconfig`**: Maintaining `.editorconfig` formatting conventions across editors.
 
-Update external skills later with `npx skills update`.
+Update external skills later with `npx skills update`. Do not edit them: `.agents/skills/LICENSES.md` calls them unmodified copies and contains their licenses. Update this file if you add or remove an external skill.
 
 ## Browser Support
 
@@ -63,7 +63,9 @@ pagebench/
 ├── tests/
 │   ├── unit/*.test.mjs        # Built-in node --test unit tests
 │   └── e2e/*.spec.mjs         # Playwright real-Chromium MV3 tests (extension, preview, accuracy, regressions, skip-links, site-defects, audit-checks, overlay-checks, overlay-edges, site-files, sticky-header, german, permissions, launch; shared helpers.mjs)
-└── docs/screenshots/          # Generated 1280×800 screenshots & CWS promo tiles (440×280, 1400×560)
+└── docs/
+    ├── tools.md               # Full description of all tools (README.md has one sentence per tool)
+    └── screenshots/           # Generated 1280×800 screenshots & CWS promo tiles (440×280, 1400×560)
 ```
 
 ## Architecture & Conventions
@@ -85,7 +87,7 @@ pagebench/
 - Clean up per-tab session state and rules on both `chrome.tabs.onRemoved` and `chrome.tabs.onReplaced`.
 
 ### Viewport Preview (`preview/`)
-- `preview/preview.html` shows the inspected page in an iframe. It changes only the page size. Do not describe it as device emulation in UI text or docs, and keep the limits in `README.md` current.
+- `preview/preview.html` shows the inspected page in an iframe. It changes only the page size. Do not describe it as device emulation in UI text or docs, and keep the limits in `docs/tools.md` current.
 - `vp:<tabId>` holds size, `fit`, `deviceWidth`, `viewportTag`, `frameId`, `url`, and the notice flag. The worker updates `frameId` and `url` from `chrome.webNavigation`, which also reports pages from a site's service worker, `pushState`, and fragment changes. Do not use `webRequest` for this.
 - Tools must reach the page through its frame. Use `frameTarget(tab)` from `popup/tools/shared.js` for `chrome.scripting`, and pass `{ frameId }` to `chrome.tabs.sendMessage`. `allFrames: true` fails in a preview tab because the top document is an extension page.
 - In the worker, accept overlay messages from `isOverlaySender` (top frame or preview frame), and use `sender.url` instead of `sender.tab.url` for the page URL in the preview.
@@ -130,7 +132,7 @@ pagebench/
   - Update the dashboard tile, tab count badge, and view markup in `popup/popup.html`.
   - Register audits in `AUDITS` in `popup/popup.js`.
   - Register overlays in `OVERLAYS` in `popup/tools/shared.js` (the service worker uses the same table) and in `OVERLAY_UI` in `popup/popup.js`.
-  - Update `README.md` (and `manifest.json` description / `CHROMEWEBSTORE.md` if counts or features change).
+  - Update the full description in `docs/tools.md`, the short one in `README.md` (and `manifest.json` description / `CHROMEWEBSTORE.md` if counts or features change).
 
 ### Content Scripts & Overlays (`content/`)
 - Wrap each script in an IIFE with a `window[INSTANCE_KEY]` guard (e.g., `__pageBenchAriaLandmarks`) so repeated `chrome.scripting.executeScript` calls are idempotent.

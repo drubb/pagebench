@@ -14,4 +14,4 @@
 - [ ] Tested on a restricted page (`chrome://extensions` or Chrome Web Store)
 - [ ] Checked popup DevTools and service worker console for errors
 - [ ] Checked light and dark mode (`prefers-color-scheme`) for UI changes
-- [ ] Updated `CHROMEWEBSTORE.md` / `PRIVACY.md` / `README.md` if user-facing behavior, permissions, or data handling changed
+- [ ] Updated `CHROMEWEBSTORE.md` / `PRIVACY.md` / `README.md` / `docs/tools.md` if user-facing behavior, permissions, or data handling changed
