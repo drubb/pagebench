@@ -592,6 +592,8 @@ test.describe("Defects from the review", () => {
     const note = "1 shadow root(s)/iframe(s) not checked (my-widget#chat).";
     const { page, tabId } = await openOverlay("/widget", "link-inspector", "LINKS");
     const popup = await ext.openPopup(tabId);
+    // The overlay is already on. A click before the popup knows this would have a random result.
+    await expect(popup.locator("#toggle-links-detail")).toBeChecked();
     for (const [tool, noteId, hasPill] of [
       ["links", "links-note", true],
       ["touch", "touch-note", true],
@@ -618,8 +620,9 @@ test.describe("Defects from the review", () => {
   test("popup: a note tells how many elements are still hidden", async () => {
     const { page, tabId } = await openOverlay("/reveal", "link-inspector", "LINKS");
     const popup = await ext.openPopup(tabId);
+    // The overlay is already on. A click before the popup knows this would have a random result.
+    await expect(popup.locator("#toggle-links-detail")).toBeChecked();
     const toggle = (id) => popup.evaluate((s) => document.getElementById(s).click(), id);
-    await toggle("toggle-links-detail");
     await expect(popup.locator("#links-note")).toContainText("still hidden: 1");
     await toggle("toggle-contrast-detail");
     await expect(popup.locator("#contrast-status-pill")).toHaveText("7 not checked");
