@@ -106,6 +106,7 @@ describe("release version helper", () => {
     const changelog = fs.readFileSync(path.join(ROOT, "CHANGELOG.md"), "utf8");
     const notes = extractChangelogSection(changelog, manifest.version);
     assert.ok(notes.length > 0, `CHANGELOG.md should contain notes for ${manifest.version}`);
-    assert.match(notes, /### Added/);
+    // A release with only corrections has no "Added" section
+    assert.match(notes, /^### (Added|Changed|Deprecated|Removed|Fixed|Security)\n- /m);
   });
 });
