@@ -34,6 +34,11 @@ const PAGES = {
     <div><div><div><div><i id="deep">React part</i></div></div></div></div>
     <script>document.getElementById("deep").__reactFiber$x1 = {}</script>`,
   "/bootstrap": `<link rel="stylesheet" href="/vendor/bootstrap-5.3.3/css/bootstrap.min.css?v=1">`,
+  "/bootstrap-custom": `<script src="/js/bootstrap.5.3.custom-min.js"></script>`,
+  "/bootstrap-long": `
+    <script src="/bootstrap${".0".repeat(200)}.txt"></script>
+    <script src="/bootstrap${".123456".repeat(200)}.txt"></script>
+    <div id="react"></div><script>document.getElementById("react").__reactFiber$x1 = {}</script>`,
   "/placeholder": `
     <main><h1>Search</h1><form><input name="q" placeholder="Search">
     <label></label><label><input name="empty" placeholder="Under an empty label"></label>
@@ -371,6 +376,22 @@ test.describe("Defects from the test on public sites", () => {
     await expect(popup.locator("#tech-list")).toContainText("Bootstrap");
     await popup.close();
     await real.page.close();
+  });
+
+  // The time of the search doubled with each part of the name, so the page did not answer any more
+  test("Tech: a long file name does not block the search for Bootstrap", async () => {
+    const long = await ext.openLive(`${origin}/bootstrap-long`);
+    let popup = await openView(long, "tech");
+    await expect(popup.locator("#tech-list")).toContainText("React");
+    await expect(popup.locator("#tech-list")).not.toContainText("Bootstrap");
+    await popup.close();
+    await long.page.close();
+
+    const custom = await ext.openLive(`${origin}/bootstrap-custom`);
+    popup = await openView(custom, "tech");
+    await expect(popup.locator("#tech-list")).toContainText("Bootstrap");
+    await popup.close();
+    await custom.page.close();
   });
 
   test("Forms: a placeholder as the only label is a warning", async () => {

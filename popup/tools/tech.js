@@ -101,8 +101,9 @@ function detectDomInIsolated() {
       "Stylesheet / class hint",
     ],
     // Many scripts that start an app also have "bootstrap" in their name (consent-bootstrap.js)
+    // Each part of the name must match in only one way, or a long name blocks the page
     [
-      "(?:^|[/\\n])bootstrap(?:@|[-/]?v?\\d|_barrio|_sass|(?:[.-](?:bundle|min|esm|grid|reboot|utilities|rtl|theme|icons|v?\\d[\\w.]*|[\\da-f]{6,}))*\\.(?:css|m?js)(?![\\w.]))",
+      "(?:^|[/\\n])bootstrap(?:@|[-/]?v?\\d|_barrio|_sass|(?:[.-](?:bundle|min|esm|grid|reboot|utilities|rtl|theme|icons|[a-f][\\da-f]{5,}|v?\\d[\\w.]*(?=-|\\.(?:css|m?js)(?![\\w.]))))*\\.(?:css|m?js)(?![\\w.]))",
       "Bootstrap",
       "CSS / UI",
       "Asset URL",
