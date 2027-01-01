@@ -1,0 +1,65 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in PageBench
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Other browser extensions can change a page and cause problems that look like PageBench bugs. Before you report a bug, please try to reproduce it in an incognito window with PageBench as the only extension:
+
+        1. Open `chrome://extensions`, select **Details** for PageBench, and turn on **Allow in Incognito**. Turn this option off for all other extensions.
+        2. Open the page in a new incognito window and repeat the steps.
+
+        The Viewport Preview is not available in incognito windows. For a bug in the preview, use a new Chrome profile with only PageBench installed.
+  - type: input
+    id: version
+    attributes:
+      label: Extension Version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: chrome
+    attributes:
+      label: Chrome Version & OS
+      placeholder: "Chrome 132 on Linux / macOS / Windows"
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Affected Tool or Overlay
+      placeholder: "e.g., Header Inspector, Magnifier, CSS quick toggle"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: page
+    attributes:
+      label: Page URL or Screenshot
+      description: |
+        If the problem happens on a public site, add the URL of the page. Otherwise, paste or drop a screenshot into this field. Both together help the most.
+        This report is public, so hide names, email addresses, tokens, and other private data in the screenshot and the URL.
+      placeholder: "https://example.com/page, or a screenshot"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Console / Service Worker Errors (Optional)
+      description: Any errors from the popup DevTools or chrome://extensions -> service worker

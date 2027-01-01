@@ -1,0 +1,22 @@
+name: Feedback
+description: Tell us what works well, what is unclear, or what you miss in PageBench
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for general feedback. For a fault, use the [bug report](https://github.com/drubb/pagebench/issues/new?template=bug_report.yml). For a new function, use the [feature request](https://github.com/drubb/pagebench/issues/new?template=feature_request.yml). Report security problems [privately](https://github.com/drubb/pagebench/security/policy).
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: |
+        What works well, what is unclear, or what gets in your way? You can write in English or German.
+        This page is public, so leave out private data such as email addresses and tokens.
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool or area (optional)
+      placeholder: "e.g., Image Inspector, Viewport Preview, texts, installation"

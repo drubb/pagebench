@@ -1,0 +1,6030 @@
+{
+  "extName": {
+    "message": "PageBench – Web Developer Tools: Audits & Overlays",
+    "description": "Extension name shown in the Chrome Web Store"
+  },
+  "extShortName": {
+    "message": "PageBench",
+    "description": "Short extension name shown in Chrome toolbar and popup header"
+  },
+  "extDescription": {
+    "message": "28 tools for web developers: audit accessibility, security, SEO, and speed, debug layouts with overlays, and preview screen sizes.",
+    "description": "Short extension description (max 132 chars)"
+  },
+  "contextMenuOpen": {
+    "message": "Open PageBench",
+    "description": "Item in the browser's context menu that opens the popup"
+  },
+  "repoLink": {
+    "message": "PageBench on GitHub"
+  },
+  "tabAudits": {
+    "message": "Inspectors & Audits"
+  },
+  "tabOverlays": {
+    "message": "Page Overlays"
+  },
+  "tabCategoriesAria": {
+    "message": "Tool categories"
+  },
+  "restrictedBanner": {
+    "message": "Page overlays aren't available on browser internal, local file, Chrome Web Store, or extension pages."
+  },
+  "restrictedPage": {
+    "message": "Restricted page"
+  },
+  "badgeAudit": {
+    "message": "Audit"
+  },
+  "badgeInspect": {
+    "message": "Inspect"
+  },
+  "badgeDetect": {
+    "message": "Detect"
+  },
+  "badgeClear": {
+    "message": "Clear"
+  },
+  "badgeOn": {
+    "message": "On"
+  },
+  "badgeOff": {
+    "message": "Off"
+  },
+  "badgeNA": {
+    "message": "N/A"
+  },
+  "backPageBench": {
+    "message": "PageBench"
+  },
+  "backPageBenchAria": {
+    "message": "Back to PageBench"
+  },
+  "btnRefresh": {
+    "message": "Refresh"
+  },
+  "btnRescan": {
+    "message": "Rescan"
+  },
+  "btnReload": {
+    "message": "↻ Reload"
+  },
+  "btnReloadAria": {
+    "message": "Reload current tab"
+  },
+  "btnReloadTab": {
+    "message": "Reload Tab"
+  },
+  "btnCopyJson": {
+    "message": "Copy JSON"
+  },
+  "btnClearSelected": {
+    "message": "Clear Selected"
+  },
+  "detailsTooltip": {
+    "message": "Details & options"
+  },
+  "footerNoteAudits": {
+    "message": "Click any tool to inspect."
+  },
+  "footerNoteOverlays": {
+    "message": "Click card to toggle • ▸ details"
+  },
+  "footerNoteReload": {
+    "message": "Reload to apply."
+  },
+  "qtGroupAria": {
+    "message": "Browser feature toggles"
+  },
+  "qtCache": {
+    "message": "Cache"
+  },
+  "qtCacheTitle": {
+    "message": "Browser cache for this tab (reload to apply)"
+  },
+  "qtCss": {
+    "message": "CSS"
+  },
+  "qtCssTitle": {
+    "message": "CSS stylesheets and inline styles for this tab (live toggle)"
+  },
+  "qtJs": {
+    "message": "JS"
+  },
+  "qtJsTitle": {
+    "message": "JavaScript for this origin (reload to apply; requests optional contentSettings permission on first use)"
+  },
+  "qtImg": {
+    "message": "Img"
+  },
+  "qtImgTitle": {
+    "message": "Images for this tab (live W × H placeholders with alt status)"
+  },
+  "qtJsPermRequired": {
+    "message": "JavaScript toggle requires the optional contentSettings permission."
+  },
+  "qtJsPermError": {
+    "message": "Could not request JavaScript content settings permission."
+  },
+  "switchOverlay": {
+    "message": "Overlay"
+  },
+  "switchHoverMode": {
+    "message": "Hover Mode"
+  },
+  "switchHide3p": {
+    "message": "Hide 3rd-party"
+  },
+  "switchHide1p": {
+    "message": "Hide 1st"
+  },
+  "toolA11yName": {
+    "message": "Accessibility Audit"
+  },
+  "toolA11yDesc": {
+    "message": "20 WCAG & semantic HTML checks"
+  },
+  "toolCachingName": {
+    "message": "Caching & Compression"
+  },
+  "toolCachingDesc": {
+    "message": "Cache-Control, ETag & br/gzip"
+  },
+  "toolColorsName": {
+    "message": "Colors & Variables"
+  },
+  "toolColorsDesc": {
+    "message": "Palette swatches & :root vars"
+  },
+  "toolVitalsName": {
+    "message": "DOM & Vitals"
+  },
+  "toolVitalsDesc": {
+    "message": "Web Vitals, DOM & markup"
+  },
+  "toolFontsName": {
+    "message": "Fonts & Typography"
+  },
+  "toolFontsTitle": {
+    "message": "Fonts & Type"
+  },
+  "toolFontsDesc": {
+    "message": "Webfonts, unused & type scale"
+  },
+  "toolHeadersName": {
+    "message": "Header Inspector"
+  },
+  "toolHeadersDesc": {
+    "message": "HTTP request & response headers"
+  },
+  "toolMetaName": {
+    "message": "SEO & Social"
+  },
+  "toolMetaDesc": {
+    "message": "Meta tags, robots.txt & AI files"
+  },
+  "toolPageloadName": {
+    "message": "Page Load Weight"
+  },
+  "toolPageloadDesc": {
+    "message": "HTML/CSS/JS/images net vs cache"
+  },
+  "toolResetName": {
+    "message": "Quick State Reset"
+  },
+  "toolResetDesc": {
+    "message": "Clear cookies, storage & caches"
+  },
+  "toolSecurityName": {
+    "message": "Security & CSP"
+  },
+  "toolSecurityDesc": {
+    "message": "CSP, HSTS, mixed content & cookies"
+  },
+  "toolStorageName": {
+    "message": "Storage Inspector"
+  },
+  "toolStorageDesc": {
+    "message": "Cookies (1st/3rd), storage & IDB"
+  },
+  "toolSvgName": {
+    "message": "SVG & Icon Audit"
+  },
+  "toolSvgDesc": {
+    "message": "Size, viewBox, dupes & a11y"
+  },
+  "toolTechName": {
+    "message": "Tech Stack Detector"
+  },
+  "toolTechDesc": {
+    "message": "CMS, frameworks, CDN & server"
+  },
+  "toolRequestsName": {
+    "message": "Third-Party Requests"
+  },
+  "toolRequestsTitle": {
+    "message": "Requests"
+  },
+  "toolRequestsDesc": {
+    "message": "External origins, bytes & types"
+  },
+  "toolAriaName": {
+    "message": "ARIA Landmarks"
+  },
+  "toolAriaDesc": {
+    "message": "Tags, labels & redundant roles"
+  },
+  "toolBoxName": {
+    "message": "Box Model"
+  },
+  "toolBoxDesc": {
+    "message": "Margin, padding, flex & grid"
+  },
+  "toolContrastName": {
+    "message": "Color Contrast"
+  },
+  "toolContrastDesc": {
+    "message": "WCAG AA/AAA ratio & scan"
+  },
+  "toolFormName": {
+    "message": "Form Inspector"
+  },
+  "toolFormDesc": {
+    "message": "Labels, buttons & validation"
+  },
+  "toolGridName": {
+    "message": "Grid Guide"
+  },
+  "toolGridDesc": {
+    "message": "Columns, center line & viewport"
+  },
+  "toolHfName": {
+    "message": "Headings & Focus"
+  },
+  "toolHfDesc": {
+    "message": "h1–h6 tree & tab order"
+  },
+  "toolHtmlName": {
+    "message": "HTML Inspector"
+  },
+  "toolHtmlDesc": {
+    "message": "Prettified element & parents"
+  },
+  "toolImageName": {
+    "message": "Image Inspector"
+  },
+  "toolImageDesc": {
+    "message": "Size, cache, dims & CSS bg"
+  },
+  "toolLinksName": {
+    "message": "Link Inspector"
+  },
+  "toolLinksDesc": {
+    "message": "Missing text, broken #anchors"
+  },
+  "toolMagnifierName": {
+    "message": "Magnifier"
+  },
+  "toolMagnifierDesc": {
+    "message": "Zoom loupe, grid & #HEX"
+  },
+  "toolMeasureName": {
+    "message": "Measure & Distance"
+  },
+  "toolMeasureDesc": {
+    "message": "Pin element & redline gaps"
+  },
+  "toolOverflowName": {
+    "message": "Overflow Finder"
+  },
+  "toolOverflowDesc": {
+    "message": "Horizontal overflow & scroll"
+  },
+  "toolTouchName": {
+    "message": "Touch Targets"
+  },
+  "toolTouchDesc": {
+    "message": "WCAG 24px / 44px tap areas"
+  },
+  "toolZindexName": {
+    "message": "Z-Index & Stacking"
+  },
+  "toolZindexDesc": {
+    "message": "z-index layers & contexts"
+  },
+  "filterHeadersPlaceholder": {
+    "message": "Filter headers by name or value…"
+  },
+  "filterStoragePlaceholder": {
+    "message": "Filter by key, value, or origin…"
+  },
+  "filterRequestsPlaceholder": {
+    "message": "Filter by domain or URL…"
+  },
+  "filterColorsPlaceholder": {
+    "message": "Filter hex, variable name, or value…"
+  },
+  "subtabAll": {
+    "message": "All"
+  },
+  "subtabIssues": {
+    "message": "Issues"
+  },
+  "subtabExternal": {
+    "message": "External"
+  },
+  "subtabInternal": {
+    "message": "Internal"
+  },
+  "subtabStatic": {
+    "message": "Static"
+  },
+  "subtabText": {
+    "message": "Text"
+  },
+  "subtabHeadingOutline": {
+    "message": "Heading Outline"
+  },
+  "subtabFocusOrder": {
+    "message": "Focus Order"
+  },
+  "subtabColors": {
+    "message": "Colors"
+  },
+  "subtabCssVars": {
+    "message": "CSS Vars"
+  },
+  "statLandmarks": {
+    "message": "Landmarks"
+  },
+  "statLabeled": {
+    "message": "Labeled"
+  },
+  "statWarnings": {
+    "message": "Warnings"
+  },
+  "statImages": {
+    "message": "Images"
+  },
+  "statResponsive": {
+    "message": "Responsive"
+  },
+  "statIssues": {
+    "message": "Issues"
+  },
+  "statCookies": {
+    "message": "Cookies"
+  },
+  "statLocal": {
+    "message": "Local"
+  },
+  "statSession": {
+    "message": "Session"
+  },
+  "statIdbCache": {
+    "message": "IDB / Cache / SW"
+  },
+  "statHeadings": {
+    "message": "Headings"
+  },
+  "statTabStops": {
+    "message": "Tab Stops"
+  },
+  "statForms": {
+    "message": "Forms"
+  },
+  "statFields": {
+    "message": "Fields"
+  },
+  "statChecked": {
+    "message": "Checked"
+  },
+  "statAaPass": {
+    "message": "AA Pass"
+  },
+  "statAaFail": {
+    "message": "AA Fail"
+  },
+  "statLinks": {
+    "message": "Links"
+  },
+  "statExternal": {
+    "message": "External"
+  },
+  "statPageOverflow": {
+    "message": "Page +px"
+  },
+  "statViewport": {
+    "message": "Viewport"
+  },
+  "statClipScroll": {
+    "message": "Clip / Scroll"
+  },
+  "statDomains": {
+    "message": "Domains"
+  },
+  "statRequests": {
+    "message": "Requests"
+  },
+  "statBytes": {
+    "message": "Bytes"
+  },
+  "statCached": {
+    "message": "Cached"
+  },
+  "statTotal": {
+    "message": "Total"
+  },
+  "statNetwork": {
+    "message": "Network"
+  },
+  "statLoaded": {
+    "message": "Loaded"
+  },
+  "statUnused": {
+    "message": "Unused"
+  },
+  "statFamilies": {
+    "message": "Families"
+  },
+  "statStyles": {
+    "message": "Styles"
+  },
+  "statCompressed": {
+    "message": "Compressed"
+  },
+  "statUncompressed": {
+    "message": "Uncomp."
+  },
+  "statLongCache": {
+    "message": "Long Cache"
+  },
+  "statInline": {
+    "message": "Inline"
+  },
+  "statSvgImg": {
+    "message": "SVG Img"
+  },
+  "statInlineSize": {
+    "message": "Inline Size"
+  },
+  "statExplicitZ": {
+    "message": "Explicit z"
+  },
+  "statContexts": {
+    "message": "Contexts"
+  },
+  "statCutSticky": {
+    "message": "Cut / Sticky"
+  },
+  "statHighest": {
+    "message": "Highest"
+  },
+  "statUniqueColors": {
+    "message": "Unique colors"
+  },
+  "statRootVars": {
+    "message": ":root vars"
+  },
+  "statTopColor": {
+    "message": "Top color"
+  },
+  "statTouchFail": {
+    "message": "< 24px (Fail)"
+  },
+  "statTouchWarn": {
+    "message": "< 44px (Small)"
+  },
+  "statInlineExempt": {
+    "message": "Inline exempt"
+  },
+  "emptyEnableOverlay": {
+    "message": "Enable overlay to inspect"
+  },
+  "emptyHoverModeOff": {
+    "message": "Hover mode is off"
+  },
+  "emptyReadyInspect": {
+    "message": "Ready to inspect"
+  },
+  "emptyOverlayOff": {
+    "message": "Overlay is off"
+  },
+  "emptyReadyAudit": {
+    "message": "Ready to audit"
+  },
+  "emptyHoverAny": {
+    "message": "Hover any element on the page"
+  },
+  "emptyLiveViewport": {
+    "message": "Live viewport readout"
+  },
+  "emptyShortcutsHover": {
+    "message": "Shortcuts while hovering"
+  },
+  "emptyControlsShortcuts": {
+    "message": "Controls & shortcuts"
+  },
+  "techSummaryOne": {
+    "message": "$COUNT$ technology detected from DOM, globals, asset URLs, and response headers.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "techSummaryMany": {
+    "message": "$COUNT$ technologies detected from DOM, globals, asset URLs, and response headers.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "techOpenWebpage": {
+    "message": "Open an http/https webpage to detect its tech stack."
+  },
+  "techNoneDetected": {
+    "message": "No known frameworks, CMSs, or libraries detected. Reload the page to capture response headers too."
+  },
+  "techUnableInspect": {
+    "message": "Unable to inspect this page."
+  },
+  "techDisclaimer": {
+    "message": "Detection is heuristic-based: server headers may be hidden or proxied, and third-party widgets or browser extensions can introduce extra signals."
+  },
+  "techDetailCssVars": {
+    "message": "CSS variables (--tw-*)"
+  },
+  "commonUnavailableTitle": {
+    "message": "Unavailable on this page"
+  },
+  "commonAuditFailed": {
+    "message": "Audit failed"
+  },
+  "commonUnexpectedError": {
+    "message": "An unexpected error occurred."
+  },
+  "commonPass": {
+    "message": "Pass"
+  },
+  "commonWarn": {
+    "message": "Warn"
+  },
+  "commonFail": {
+    "message": "Fail"
+  },
+  "commonMissing": {
+    "message": "Missing"
+  },
+  "commonInfo": {
+    "message": "Info"
+  },
+  "commonGood": {
+    "message": "Good"
+  },
+  "commonClean": {
+    "message": "Clean"
+  },
+  "commonOk": {
+    "message": "OK"
+  },
+  "commonNone": {
+    "message": "None"
+  },
+  "commonPartialScan": {
+    "message": "Only the first $SCANNED$ of $TOTAL$ elements were checked.",
+    "placeholders": {
+      "scanned": {
+        "content": "$1",
+        "example": "10000"
+      },
+      "total": {
+        "content": "$2",
+        "example": "14200"
+      }
+    }
+  },
+  "commonUnknown": {
+    "message": "Unknown"
+  },
+  "commonExpired": {
+    "message": "Expired"
+  },
+  "commonEmpty": {
+    "message": "(empty)"
+  },
+  "commonEmptyString": {
+    "message": "(empty string)"
+  },
+  "commonNoneParens": {
+    "message": "(none)"
+  },
+  "commonCopy": {
+    "message": "Copy"
+  },
+  "commonCopyPreview": {
+    "message": "Copy preview"
+  },
+  "commonCopied": {
+    "message": "Copied!"
+  },
+  "commonCached": {
+    "message": "cached"
+  },
+  "commonNetwork": {
+    "message": "network"
+  },
+  "commonFirstParty": {
+    "message": "1st-party"
+  },
+  "commonThirdParty": {
+    "message": "3rd-party"
+  },
+  "commonGrade": {
+    "message": "Grade $GRADE$",
+    "placeholders": {
+      "grade": {
+        "content": "$1",
+        "example": "B"
+      }
+    }
+  },
+  "commonCountIssuesOne": {
+    "message": "$COUNT$ issue",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "commonCountIssuesMany": {
+    "message": "$COUNT$ issues",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "commonCountItemsOne": {
+    "message": "$COUNT$ item",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "commonCountItemsMany": {
+    "message": "$COUNT$ items",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "commonCountReq": {
+    "message": "$COUNT$ req",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "commonReload": {
+    "message": "Reload"
+  },
+  "commonOther": {
+    "message": "Other"
+  },
+  "commonOverlayUnavailableDetail": {
+    "message": "Browser internal, local file, and extension pages cannot be inspected with overlays."
+  },
+  "commonOpenDetailsAria": {
+    "message": "Open $TOOL$ details",
+    "placeholders": {
+      "tool": {
+        "content": "$1",
+        "example": "Box Model"
+      }
+    }
+  },
+  "headersResponseSection": {
+    "message": "Response Headers"
+  },
+  "headersConnectionSection": {
+    "message": "Connection"
+  },
+  "headersRedirects": {
+    "message": "Redirects"
+  },
+  "headersChain": {
+    "message": "Several redirects: link to the final address"
+  },
+  "headersProtocol": {
+    "message": "HTTP version"
+  },
+  "headersOldProtocol": {
+    "message": "HTTP/2 loads many files faster"
+  },
+  "headersOutdated": {
+    "message": "Outdated headers"
+  },
+  "headersRequestSection": {
+    "message": "Request Headers"
+  },
+  "headersFilterAria": {
+    "message": "Filter headers by name or value"
+  },
+  "storageFilterAria": {
+    "message": "Filter storage entries"
+  },
+  "storageCookiesSection": {
+    "message": "Cookies"
+  },
+  "storageLocalSection": {
+    "message": "Local Storage"
+  },
+  "storageSessionSection": {
+    "message": "Session Storage"
+  },
+  "storageOtherSection": {
+    "message": "IndexedDB, Cache Storage & service workers"
+  },
+  "secGradeTitle": {
+    "message": "Security Score"
+  },
+  "a11yGradeTitle": {
+    "message": "Accessibility Score"
+  },
+  "reqFilterAria": {
+    "message": "Filter by domain or URL"
+  },
+  "reqSortAria": {
+    "message": "Sort origins by"
+  },
+  "reqSortDuration": {
+    "message": "Duration"
+  },
+  "fontsFacesSection": {
+    "message": "Webfonts (document.fonts)"
+  },
+  "fontsInjectedSection": {
+    "message": "Injected by browser extensions"
+  },
+  "fontsChecksSection": {
+    "message": "Checks"
+  },
+  "fontsCheckDisplay": {
+    "message": "Text while fonts load"
+  },
+  "fontsDisplayPass": {
+    "message": "All fonts in use set font-display."
+  },
+  "fontsDisplayFail": {
+    "message": "These fonts have no font-display, so their text can stay invisible for up to 3 seconds. Use swap for text."
+  },
+  "fontsCheckFormat": {
+    "message": "Font format"
+  },
+  "fontsFormatPass": {
+    "message": "No font file in an old format."
+  },
+  "fontsFormatFail": {
+    "message": "These files are not in the WOFF2 format, which is smaller and works in all current browsers."
+  },
+  "fontsCheckBold": {
+    "message": "Bold text"
+  },
+  "fontsBoldPass": {
+    "message": "No web font needs an artificial bold style."
+  },
+  "fontsBoldFail": {
+    "message": "The page has no bold file of these fonts, so the browser draws the regular letters thicker."
+  },
+  "fontsCheckFields": {
+    "message": "Text size of form fields"
+  },
+  "fontsFieldsPass": {
+    "message": "No visible field has text below 16px."
+  },
+  "fontsFieldsFail": {
+    "message": "iPhones zoom in when a person selects a field with text below 16px. The sizes are for the current window width."
+  },
+  "fontsInjectedHint": {
+    "message": "These fonts are not part of the page and are not included in the numbers above."
+  },
+  "fontsOriginUnknown": {
+    "message": "Some stylesheets could not be read. This list can include fonts from browser extensions."
+  },
+  "fontsScaleSection": {
+    "message": "Type Scale Breakdown"
+  },
+  "hfHeadingBoxes": {
+    "message": "Heading boxes"
+  },
+  "hfFocusBadges": {
+    "message": "Focus badges"
+  },
+  "hfMissingH1": {
+    "message": "No visible <h1> heading found on this page."
+  },
+  "hfFirstHeading": {
+    "message": "The first heading is an $LEVEL$, and the h1 comes later. This can be correct, for example in a menu.",
+    "placeholders": {
+      "level": {
+        "content": "$1",
+        "example": "h2"
+      }
+    }
+  },
+  "htmlParentLevels": {
+    "message": "Parent levels"
+  },
+  "htmlParentLevelsAria": {
+    "message": "Number of parent levels to show"
+  },
+  "htmlCollapseSiblings": {
+    "message": "Collapse unrelated sibling elements"
+  },
+  "magZoomLevel": {
+    "message": "Zoom level"
+  },
+  "magZoomLevelAria": {
+    "message": "Magnifier zoom level"
+  },
+  "magShowGrid": {
+    "message": "Show pixel grid"
+  },
+  "magShowCrosshair": {
+    "message": "Show center crosshair"
+  },
+  "resetCurrentOrigin": {
+    "message": "Current origin"
+  },
+  "resetIndexedDb": {
+    "message": "IndexedDB databases"
+  },
+  "resetCacheStorage": {
+    "message": "Cache Storage"
+  },
+  "resetServiceWorkers": {
+    "message": "Service workers"
+  },
+  "resetAutoReload": {
+    "message": "Reload tab automatically after clearing"
+  },
+  "gridColumns": {
+    "message": "Columns"
+  },
+  "gridColumnsAria": {
+    "message": "Number of grid columns"
+  },
+  "gridContainerMaxWidth": {
+    "message": "Container max-width"
+  },
+  "gridFullWidth": {
+    "message": "100% (full width)"
+  },
+  "gridGutter": {
+    "message": "Gutter"
+  },
+  "gridCenterLine": {
+    "message": "Show vertical center line"
+  },
+  "colorsViewAria": {
+    "message": "Colors and variables view"
+  },
+  "colorsFilterAria": {
+    "message": "Filter colors or CSS variables"
+  },
+  "ariaEmptyDetail": {
+    "message": "Turn on the overlay switch to highlight landmarks on the current page."
+  },
+  "ariaMissingMain": {
+    "message": "No visible <main> landmark found on this page."
+  },
+  "ariaOutside": {
+    "message": "Outside landmarks"
+  },
+  "imgHint": {
+    "message": "Hover any image or CSS background image on the page to inspect filename, file size, cache status, intrinsic & extrinsic dimensions, loading strategy, and responsiveness."
+  },
+  "imgEmptyDetail": {
+    "message": "Enable Hover Mode to inspect images directly on the page."
+  },
+  "storageEmptyDetail": {
+    "message": "Inspect cookies, localStorage, sessionStorage, IndexedDB, Cache Storage, and service workers."
+  },
+  "hfEmptyDetail": {
+    "message": "Enable the Overlay switch to inspect heading levels and keyboard tab order."
+  },
+  "metaEmptyDetail": {
+    "message": "Inspect SEO tags, Open Graph, Twitter Card, hreflang, JSON-LD, and files for crawlers."
+  },
+  "secEmptyDetail": {
+    "message": "Audits HTTP security headers, CSP directives, mixed content, and cookie flags."
+  },
+  "secCspMeta": {
+    "message": "Set in a <meta> tag."
+  },
+  "formHint": {
+    "message": "Hover any highlighted field on the page to inspect its label, autocomplete, validation constraints, and parent form."
+  },
+  "formEmptyDetail": {
+    "message": "Enable the Overlay switch to highlight form fields and inspect accessibility and validation."
+  },
+  "ccHint": {
+    "message": "Hover any text element on the page to inspect its WCAG AA/AAA ratio and alpha-blended colors. Click a failing item below to locate it."
+  },
+  "ccEmptyDetail": {
+    "message": "Enable the Overlay switch to inspect text contrast on hover and scan for AA failures."
+  },
+  "linksEmptyDetail": {
+    "message": "Enable the Overlay switch to highlight links and detect missing text, broken anchors, stubs, and duplicate labels."
+  },
+  "linksCheckIdle": {
+    "message": "Links are not checked yet."
+  },
+  "linksCheckStart": {
+    "message": "Check for broken links"
+  },
+  "linksCheckStop": {
+    "message": "Stop"
+  },
+  "linksCheckHint": {
+    "message": "Sends a request without cookies to each linked address, up to 200. Pages that need a login can look broken."
+  },
+  "linksCheckProgress": {
+    "message": "Checked $DONE$ of $TOTAL$ addresses",
+    "placeholders": {
+      "done": {
+        "content": "$1",
+        "example": "12"
+      },
+      "total": {
+        "content": "$2",
+        "example": "80"
+      }
+    }
+  },
+  "linksCheckResult": {
+    "message": "Broken: $BROKEN$ · OK: $OK$ · No clear answer: $UNKNOWN$ · Left out: $SKIPPED$",
+    "placeholders": {
+      "broken": {
+        "content": "$1",
+        "example": "2"
+      },
+      "ok": {
+        "content": "$2",
+        "example": "70"
+      },
+      "unknown": {
+        "content": "$3",
+        "example": "5"
+      },
+      "skipped": {
+        "content": "$4",
+        "example": "3"
+      }
+    }
+  },
+  "htmlShortcutsDetail": {
+    "message": "Press + / - (or ] / [) to change parent levels, C to copy the shown HTML snippet, and S to copy a CSS selector for the element."
+  },
+  "boxDetailDesc": {
+    "message": "Shows translucent margin (orange), border (yellow), padding (green), and content (blue) layers with pixel labels, plus shorthand spacing, display/position/z-index, flex/grid info, and font details."
+  },
+  "ovEmptyDetail": {
+    "message": "Enable the Overlay switch to highlight elements overflowing the viewport or scrolling horizontally."
+  },
+  "reqEmptyDetail": {
+    "message": "Groups loaded resources by origin using PerformanceResourceTiming."
+  },
+  "reqDelaysPaint": {
+    "message": "Delays first paint"
+  },
+  "reqUnusedPreconnect": {
+    "message": "Unused preconnect"
+  },
+  "reqUnusedPreconnectNote": {
+    "message": "The page opens a connection to this host early, but it loaded no file from there."
+  },
+  "plEmptyDetail": {
+    "message": "Shows accumulated weight by HTML, CSS, JS, images, fonts, and more, split by network vs. cache."
+  },
+  "fontsEmptyDetail": {
+    "message": "Inspects @font-face webfonts from document.fonts and the computed type scale."
+  },
+  "magShortcutsDetail": {
+    "message": "Click the page to focus, then press +/- to zoom, G for pixel grid, C to copy the center pixel #HEX color, P to keep this color and compare its contrast with other pixels, and R to refresh the snapshot after dynamic changes."
+  },
+  "vitalsEmptyDetail": {
+    "message": "Captures buffered Core Web Vitals (LCP, CLS, FCP, TTFB) and their causes, DOM health, HTML markup errors, and script/style hygiene."
+  },
+  "vitalsCauses": {
+    "message": "Causes of slow or moving content"
+  },
+  "vitalsElementGone": {
+    "message": "Element is not in the page any more"
+  },
+  "vitalsLcpElement": {
+    "message": "LCP element"
+  },
+  "vitalsLoadDelay": {
+    "message": "load delay $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "120 ms"
+      }
+    }
+  },
+  "vitalsLoadTime": {
+    "message": "load time $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "300 ms"
+      }
+    }
+  },
+  "vitalsRenderDelay": {
+    "message": "render delay $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "80 ms"
+      }
+    }
+  },
+  "vitalsLazyNote": {
+    "message": "This image is the largest content of the first screen. loading=\"lazy\" makes the browser load it later."
+  },
+  "vitalsShifts": {
+    "message": "Layout shifts"
+  },
+  "vitalsShiftsNote": {
+    "message": "These elements moved. Often something above them appeared late or has no fixed size."
+  },
+  "vitalsInteractions": {
+    "message": "Slow interactions"
+  },
+  "vitalsInteractionsNone": {
+    "message": "Click and type in the page, then click Refresh. Only reactions of about 100 ms and longer are listed."
+  },
+  "vitalsInteractionsNote": {
+    "message": "Time from the input until the page shows the reaction."
+  },
+  "vitalsInteractionParts": {
+    "message": "wait $WAIT$, scripts $SCRIPTS$, display $DISPLAY$",
+    "placeholders": {
+      "wait": {
+        "content": "$1",
+        "example": "8 ms"
+      },
+      "scripts": {
+        "content": "$2",
+        "example": "180 ms"
+      },
+      "display": {
+        "content": "$3",
+        "example": "12 ms"
+      }
+    }
+  },
+  "vitalsBlockingScripts": {
+    "message": "Scripts that block the page"
+  },
+  "vitalsBlockingNote": {
+    "message": "Until now, the page could not react for $TIME$ in total.",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "330 ms"
+      }
+    }
+  },
+  "vitalsBlockingShort": {
+    "message": "These scripts ran in slow frames, but each one was too short to block the page."
+  },
+  "vitalsForcedLayout": {
+    "message": "forced layout $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "40 ms"
+      }
+    }
+  },
+  "vitalsInlineScript": {
+    "message": "Script in the page"
+  },
+  "cacheEmptyDetail": {
+    "message": "Checks Cache-Control, ETag, Expires, Content-Encoding, Vary, and server cache hits across loaded assets."
+  },
+  "a11yEmptyDetail": {
+    "message": "Runs 20 WCAG & semantic HTML checks on the current page."
+  },
+  "svgEmptyDetail": {
+    "message": "Audits inline and <img> SVGs for size, viewBox, duplicates, and accessibility."
+  },
+  "gridInfoDetail": {
+    "message": "Displays current viewport W × H, DPR, and quick 4 / 8 / 12 column toggles in the corner pill."
+  },
+  "ziEmptyDetail": {
+    "message": "Enable the Overlay switch to highlight z-index layers and stacking contexts."
+  },
+  "ziNoEffect": {
+    "message": "No effect"
+  },
+  "ziLimited": {
+    "message": "Counts as $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "ziInside": {
+    "message": "inside $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "div.card (z: 1)"
+      }
+    }
+  },
+  "measureDetailDesc": {
+    "message": "Enable the overlay, click any element to pin it (blue), then hover any second element to see pixel gaps and inset distances. Press Esc to unpin or close."
+  },
+  "touchEmptyDetail": {
+    "message": "Enable the Overlay switch to highlight small interactive tap targets (WCAG 2.5.8)."
+  },
+  "qtNameCache": {
+    "message": "Browser cache"
+  },
+  "qtNameImages": {
+    "message": "Images"
+  },
+  "qtToggleEnabled": {
+    "message": "$NAME$ enabled.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "CSS"
+      }
+    }
+  },
+  "qtToggleDisabled": {
+    "message": "$NAME$ disabled.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "CSS"
+      }
+    }
+  },
+  "qtToggleEnabledReload": {
+    "message": "$NAME$ enabled. Reload to apply.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "JavaScript"
+      }
+    }
+  },
+  "qtToggleDisabledReload": {
+    "message": "$NAME$ disabled. Reload to apply.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "JavaScript"
+      }
+    }
+  },
+  "qtToggleError": {
+    "message": "Could not update $NAME$ setting.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "JavaScript"
+      }
+    }
+  },
+  "pillActiveCount": {
+    "message": "$COUNT$ active",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "6"
+      }
+    }
+  },
+  "pillImgsCountOne": {
+    "message": "$COUNT$ img",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "8"
+      }
+    }
+  },
+  "pillImgsCountMany": {
+    "message": "$COUNT$ imgs",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "8"
+      }
+    }
+  },
+  "pillFieldsCountOne": {
+    "message": "$COUNT$ field",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "pillFieldsCountMany": {
+    "message": "$COUNT$ fields",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "pillFailCount": {
+    "message": "$COUNT$ fail",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "pillAaPass": {
+    "message": "AA pass"
+  },
+  "pillLinksCountOne": {
+    "message": "$COUNT$ link",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "24"
+      }
+    }
+  },
+  "pillLinksCountMany": {
+    "message": "$COUNT$ links",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "24"
+      }
+    }
+  },
+  "pillHtmlSelf": {
+    "message": "self"
+  },
+  "pillOverCount": {
+    "message": "$COUNT$ over",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "pillColCount": {
+    "message": "$COUNT$ col",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "pillPinned": {
+    "message": "Pinned"
+  },
+  "pillSmallCount": {
+    "message": "$COUNT$ small",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "pillMaxZ": {
+    "message": "max $VAL$",
+    "placeholders": {
+      "val": {
+        "content": "$1",
+        "example": "100"
+      }
+    }
+  },
+  "ariaEmptyDetailLong": {
+    "message": "Turn on the Overlay switch to highlight landmarks and list their tags and ARIA labels."
+  },
+  "ariaNoneFound": {
+    "message": "No visible ARIA landmarks found"
+  },
+  "ariaNoneFoundDetail": {
+    "message": "This page has no visible <header>, <nav>, <main>, <aside>, <footer>, <search>, labeled <section>/<form>, or explicit landmark roles."
+  },
+  "ariaNoLabel": {
+    "message": "No accessible label"
+  },
+  "imgEmptyDetailLong": {
+    "message": "Enable Hover Mode to inspect image filename, file size, dimensions, and responsiveness right on the page."
+  },
+  "imgNoneFound": {
+    "message": "No visible images found"
+  },
+  "imgNoneFoundDetail": {
+    "message": "Hover mode stays active if images load dynamically."
+  },
+  "imgCssBg": {
+    "message": "CSS bg"
+  },
+  "imgExtrinsic": {
+    "message": "Extrinsic: $DIMS$",
+    "placeholders": {
+      "dims": {
+        "content": "$1",
+        "example": "320×180"
+      }
+    }
+  },
+  "imgIntrinsic": {
+    "message": "Intrinsic: $DIMS$",
+    "placeholders": {
+      "dims": {
+        "content": "$1",
+        "example": "640×360"
+      }
+    }
+  },
+  "imgMissingAlt": {
+    "message": "Missing alt"
+  },
+  "ccNoneFound": {
+    "message": "No AA contrast failures found"
+  },
+  "ccCheckedSummary": {
+    "message": "Checked $COUNT$ visible text element(s). Hover any text to verify individually.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  },
+  "ccBgImg": {
+    "message": "bg img"
+  },
+  "ccSuggestion": {
+    "message": "AA with $COLOR$ ($RATIO$:1)",
+    "placeholders": {
+      "color": {
+        "content": "$1",
+        "example": "#767676"
+      },
+      "ratio": {
+        "content": "$2",
+        "example": "4.54"
+      }
+    }
+  },
+  "ccFieldText": {
+    "message": "text in the field"
+  },
+  "ccContrastMeta": {
+    "message": "$FG$ on $BG$ · $SIZE$px",
+    "placeholders": {
+      "fg": {
+        "content": "$1",
+        "example": "#333333"
+      },
+      "bg": {
+        "content": "$2",
+        "example": "#ffffff"
+      },
+      "size": {
+        "content": "$3",
+        "example": "14"
+      }
+    }
+  },
+  "ccContrastMetaLarge": {
+    "message": "$FG$ on $BG$ · $SIZE$px (large)",
+    "placeholders": {
+      "fg": {
+        "content": "$1",
+        "example": "#333333"
+      },
+      "bg": {
+        "content": "$2",
+        "example": "#ffffff"
+      },
+      "size": {
+        "content": "$3",
+        "example": "24"
+      }
+    }
+  },
+  "linksNoneIssues": {
+    "message": "No link issues found"
+  },
+  "linksNoMatches": {
+    "message": "No matching links"
+  },
+  "linksInspectedCount": {
+    "message": "Inspected $COUNT$ visible link(s).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "18"
+      }
+    }
+  },
+  "linksTryFilter": {
+    "message": "Try another filter tab."
+  },
+  "linksNoText": {
+    "message": "(no link text)"
+  },
+  "ovNoneFound": {
+    "message": "No horizontal overflow detected"
+  },
+  "ovNoneFoundDetail": {
+    "message": "Try a smaller size in the Viewport Preview or a narrower browser window."
+  },
+  "measurePinnedLabel": {
+    "message": "Pinned: $TARGET$",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "button.cta"
+      }
+    }
+  },
+  "measureClickToPin": {
+    "message": "Overlay is on. Click to pin."
+  },
+  "touchAllPass": {
+    "message": "All tap targets meet 44×44px"
+  },
+  "touchExemptOne": {
+    "message": "$COUNT$ inline text link exempted per WCAG 2.5.8.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "touchExemptMany": {
+    "message": "$COUNT$ inline text links exempted per WCAG 2.5.8.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "touchNoneUndersized": {
+    "message": "No undersized interactive elements found."
+  },
+  "ziNoneFound": {
+    "message": "No explicit z-index or stacking contexts"
+  },
+  "ziNoneFoundDetail": {
+    "message": "Everything uses default stacking order."
+  },
+  "hfEmptyHeading": {
+    "message": "(empty heading)"
+  },
+  "hfNoLabel": {
+    "message": "(no accessible label)"
+  },
+  "hfNoFocusStops": {
+    "message": "No visible focus stops"
+  },
+  "hfNoHeadings": {
+    "message": "No visible headings"
+  },
+  "hfSwitchTabs": {
+    "message": "Switch tabs or inspect another page."
+  },
+  "formEmptyDetailLong": {
+    "message": "Enable the Overlay switch to highlight form fields and inspect labels, autocomplete, and validation."
+  },
+  "formNoneFound": {
+    "message": "No visible form fields found"
+  },
+  "formNoneFoundDetail": {
+    "message": "This page has no visible input, select, or textarea controls."
+  },
+  "formLabelValue": {
+    "message": "Label: \"$LABEL$\"",
+    "placeholders": {
+      "label": {
+        "content": "$1",
+        "example": "Email"
+      }
+    }
+  },
+  "formNoLabel": {
+    "message": "No label associated"
+  },
+  "srOverlayEnabled": {
+    "message": "$TOOL$ enabled.",
+    "placeholders": {
+      "tool": {
+        "content": "$1",
+        "example": "Box Model"
+      }
+    }
+  },
+  "srOverlayDisabled": {
+    "message": "$TOOL$ disabled.",
+    "placeholders": {
+      "tool": {
+        "content": "$1",
+        "example": "Box Model"
+      }
+    }
+  },
+  "srOverlayToggleError": {
+    "message": "Could not toggle $TOOL$ on this page.",
+    "placeholders": {
+      "tool": {
+        "content": "$1",
+        "example": "Box Model"
+      }
+    }
+  },
+  "srOverflowEnabledOne": {
+    "message": "Overflow Finder enabled. $COUNT$ viewport overflow found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "srOverflowEnabledMany": {
+    "message": "Overflow Finder enabled. $COUNT$ viewport overflows found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "srLinksEnabledOne": {
+    "message": "Link Inspector enabled. $COUNT$ link found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "srLinksEnabledMany": {
+    "message": "Link Inspector enabled. $COUNT$ links found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "srContrastEnabledOne": {
+    "message": "Color Contrast enabled. $COUNT$ AA failure found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "srContrastEnabledMany": {
+    "message": "Color Contrast enabled. $COUNT$ AA failures found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "srFormEnabledOne": {
+    "message": "Form Inspector enabled. $COUNT$ field found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "srFormEnabledMany": {
+    "message": "Form Inspector enabled. $COUNT$ fields found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "srAriaEnabledOne": {
+    "message": "ARIA Landmarks enabled. $COUNT$ landmark found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "6"
+      }
+    }
+  },
+  "srAriaEnabledMany": {
+    "message": "ARIA Landmarks enabled. $COUNT$ landmarks found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "6"
+      }
+    }
+  },
+  "a11yCheckLang": {
+    "message": "Page language (<html lang>)"
+  },
+  "a11yLangDeclared": {
+    "message": "Declared as \"$LANG$\".",
+    "placeholders": {
+      "lang": {
+        "content": "$1",
+        "example": "en"
+      }
+    }
+  },
+  "a11yLangInvalid": {
+    "message": "\"$LANG$\" is not a valid language code.",
+    "placeholders": {
+      "lang": {
+        "content": "$1",
+        "example": "de_DE"
+      }
+    }
+  },
+  "a11yLangMissing": {
+    "message": "Missing lang attribute on <html>."
+  },
+  "a11yCheckTitle": {
+    "message": "Document <title>"
+  },
+  "a11yTitleMissing": {
+    "message": "Missing or empty <title>."
+  },
+  "a11yCheckAlt": {
+    "message": "Images missing alt"
+  },
+  "a11yAltPass": {
+    "message": "All visible <img> elements have an alt attribute."
+  },
+  "a11yAltFail": {
+    "message": "$COUNT$ visible image(s) missing alt.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yAltFileName": {
+    "message": "$COUNT$ image(s) with a file name as the alt text.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yCheckLabels": {
+    "message": "Unlabeled form controls"
+  },
+  "a11yLabelsPass": {
+    "message": "All visible form controls have an accessible label."
+  },
+  "a11yLabelsFail": {
+    "message": "$COUNT$ control(s) missing a label.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "a11yLabelsPlaceholder": {
+    "message": "$COUNT$ control(s) with only a placeholder as the label.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "a11yPlaceholderOnly": {
+    "message": "only a placeholder"
+  },
+  "a11yCheckLinks": {
+    "message": "Links with accessible text"
+  },
+  "a11yLinksPass": {
+    "message": "All visible links have accessible text."
+  },
+  "a11yLinksFail": {
+    "message": "$COUNT$ link(s) have no accessible name.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yCheckButtons": {
+    "message": "Buttons with accessible name"
+  },
+  "a11yButtonsPass": {
+    "message": "All visible buttons have an accessible name."
+  },
+  "a11yButtonsFail": {
+    "message": "$COUNT$ button(s) have no accessible name.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "a11yEmptyHeading": {
+    "message": "empty heading"
+  },
+  "a11ySkippedHeading": {
+    "message": "skipped h$PREV$→h$CURR$",
+    "placeholders": {
+      "prev": {
+        "content": "$1",
+        "example": "1"
+      },
+      "curr": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "a11yMissingH1": {
+    "message": "missing <h1>"
+  },
+  "a11yMultipleH1": {
+    "message": "$COUNT$ <h1> elements",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yHeadingIssues": {
+    "message": "$COUNT$ hierarchy/empty issue(s)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yCheckHeadings": {
+    "message": "Heading hierarchy"
+  },
+  "a11yHeadingsPass": {
+    "message": "Single <h1> and clean heading order."
+  },
+  "a11yNoMain": {
+    "message": "no <main>"
+  },
+  "a11yMultipleMain": {
+    "message": "$COUNT$ <main> landmarks",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yRedundantRoles": {
+    "message": "$COUNT$ redundant role(s)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "a11yCheckLandmarks": {
+    "message": "Landmarks & redundant roles"
+  },
+  "a11yLandmarksPass": {
+    "message": "Clean landmark structure."
+  },
+  "a11yCheckDupeIds": {
+    "message": "Duplicate IDs"
+  },
+  "a11yDupeIdsPass": {
+    "message": "All element IDs are unique."
+  },
+  "a11yDupeIdsFail": {
+    "message": "$COUNT$ duplicate ID(s) found.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yDupeIdsUsed": {
+    "message": "$COUNT$ duplicate ID(s) found. Labels, ARIA or form attributes use $USED$ of them.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      },
+      "used": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "a11yUsedId": {
+    "message": "referenced"
+  },
+  "a11yCheckZoom": {
+    "message": "Zoom on phones"
+  },
+  "a11yZoomPass": {
+    "message": "The viewport tag does not block zoom."
+  },
+  "a11yZoomFail": {
+    "message": "The viewport tag blocks zoom: $LIMITS$",
+    "placeholders": {
+      "limits": {
+        "content": "$1",
+        "example": "user-scalable=no"
+      }
+    }
+  },
+  "a11yCheckReferences": {
+    "message": "Label and ARIA references"
+  },
+  "a11yReferencesPass": {
+    "message": "All referenced IDs are in the page."
+  },
+  "a11yReferencesFail": {
+    "message": "References to an ID that is not in the page: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yCheckRoles": {
+    "message": "ARIA roles"
+  },
+  "a11yRolesPass": {
+    "message": "All roles exist."
+  },
+  "a11yRolesFail": {
+    "message": "$COUNT$ element(s) with a role that does not exist. Browsers ignore it.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yCheckTargets": {
+    "message": "Target size"
+  },
+  "a11yTargetsPass": {
+    "message": "All links, buttons and fields have at least 24 × 24 px or enough space (WCAG AA)."
+  },
+  "a11yTargetsFail": {
+    "message": "Smaller than 24 × 24 px and too close to others (WCAG AA): $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "a11yTargetsSmall": {
+    "message": "Below the recommended 44 × 44 px: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "a11yTargetTooSmall": {
+    "message": "too small and too close"
+  },
+  "a11yCheckTables": {
+    "message": "Data tables"
+  },
+  "a11yTablesNone": {
+    "message": "This page has no visible data tables."
+  },
+  "a11yTablesPass": {
+    "message": "Header cells are correct. Data tables on this page: $TABLES$.",
+    "placeholders": {
+      "tables": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yTablesFail": {
+    "message": "Problems with header cells: $COUNT$. Data tables on this page: $TABLES$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      },
+      "tables": {
+        "content": "$2",
+        "example": "2"
+      }
+    }
+  },
+  "a11yTableNoHeaders": {
+    "message": "looks like a data table, but has no <th>"
+  },
+  "a11yTableEmptyHeader": {
+    "message": "empty header cell"
+  },
+  "a11yTableScope": {
+    "message": "unknown value"
+  },
+  "a11yTableHeaders": {
+    "message": "not in this table"
+  },
+  "a11yCheckTabindex": {
+    "message": "Positive tabindex"
+  },
+  "a11yTabindexPass": {
+    "message": "No positive tabindex values found."
+  },
+  "a11yTabindexFail": {
+    "message": "$COUNT$ element(s) with tabindex > 0.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "a11yNoResult": {
+    "message": "The audit script returned no result."
+  },
+  "a11yCheckCssOrder": {
+    "message": "CSS-reordered focus order"
+  },
+  "a11yCssOrderPass": {
+    "message": "Tab order matches the visual order in all flex/grid containers."
+  },
+  "a11yCssOrderFail": {
+    "message": "$COUNT$ flex/grid container(s) where the tab order differs from the visual order.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yFocusableAriaHidden": {
+    "message": "focusable in aria-hidden"
+  },
+  "a11yCheckAriaHidden": {
+    "message": "aria-hidden focusables"
+  },
+  "a11yAriaHiddenPass": {
+    "message": "No focusable elements trapped inside aria-hidden."
+  },
+  "a11yAriaHiddenFail": {
+    "message": "$COUNT$ focusable element(s) inside aria-hidden.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "a11yCheckIframes": {
+    "message": "Iframes with title"
+  },
+  "a11yIframesPass": {
+    "message": "All visible iframes have a title attribute."
+  },
+  "a11yIframesFail": {
+    "message": "$COUNT$ iframe(s) missing title.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "a11yOpenPage": {
+    "message": "Open an http:// or https:// page to run the accessibility audit."
+  },
+  "a11yReadyDetail": {
+    "message": "Click Refresh to run 20 WCAG & semantic HTML checks."
+  },
+  "a11yScoreTitle": {
+    "message": "Accessibility Score: $SCORE$/100",
+    "placeholders": {
+      "score": {
+        "content": "$1",
+        "example": "92"
+      }
+    }
+  },
+  "a11yScoreBreakdown": {
+    "message": "$PASS$ pass · $WARN$ warn · $FAIL$ fail",
+    "placeholders": {
+      "pass": {
+        "content": "$1",
+        "example": "10"
+      },
+      "warn": {
+        "content": "$2",
+        "example": "1"
+      },
+      "fail": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "a11yNestedAsides": {
+    "message": "<aside> inside <main>: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yDoubleRequired": {
+    "message": "aria-required next to required: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yNestedAside": {
+    "message": "better outside of <main>"
+  },
+  "a11yDoubleRequiredItem": {
+    "message": "aria-required is not necessary"
+  },
+  "a11yCheckLinkLabels": {
+    "message": "Link labels and visible text"
+  },
+  "a11yLinkLabelsPass": {
+    "message": "All labels of links contain the visible text (WCAG 2.5.3)."
+  },
+  "a11yLinkLabelsFail": {
+    "message": "Links with a label that does not contain the visible text (WCAG 2.5.3): $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yCheckNewTabs": {
+    "message": "Links that open a new tab"
+  },
+  "a11yNewTabsPass": {
+    "message": "No link opens a new tab without a note."
+  },
+  "a11yNewTabsInfo": {
+    "message": "Links that open a new tab without a note: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yNewTabsLanguage": {
+    "message": "The check knows only German and English notes."
+  },
+  "a11yScoreInfo": {
+    "message": "$COUNT$ info",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "a11yDisclaimer": {
+    "message": "Automated checks only catch a subset of accessibility issues and can miss context or report false positives. A high score does not guarantee WCAG conformance and never replaces manual testing with a keyboard and screen reader."
+  },
+  "cacheExpiresIn": {
+    "message": "Expires $DURATION$",
+    "placeholders": {
+      "duration": {
+        "content": "$1",
+        "example": "7d"
+      }
+    }
+  },
+  "cacheEtagOnly": {
+    "message": "ETag only"
+  },
+  "cacheServerHit": {
+    "message": "server cache: hit"
+  },
+  "cacheServerMiss": {
+    "message": "server cache: miss"
+  },
+  "cacheVaryAll": {
+    "message": "Vary: * prevents that a cache uses this file again."
+  },
+  "cacheVaryVisitor": {
+    "message": "Vary contains Cookie or User-Agent, so a server cache needs a copy for almost every visitor."
+  },
+  "cacheVaryEncoding": {
+    "message": "The file is compressed, but Vary: Accept-Encoding is missing. A shared cache could send it to a client that cannot read it."
+  },
+  "cacheNoHeader": {
+    "message": "No header"
+  },
+  "cacheOpenPage": {
+    "message": "Open an http:// or https:// page to audit caching and compression headers."
+  },
+  "cacheAuditingTitle": {
+    "message": "Auditing assets…"
+  },
+  "cacheAuditingDetail": {
+    "message": "Checking Cache-Control, ETag, Expires, and Content-Encoding headers."
+  },
+  "cacheReadyDetail": {
+    "message": "Click Refresh to inspect caching and compression across loaded assets."
+  },
+  "cacheNoIssues": {
+    "message": "No caching/compression issues"
+  },
+  "cacheNoMatches": {
+    "message": "No matching assets"
+  },
+  "cacheAuditedCount": {
+    "message": "Audited $COUNT$ resource(s).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "cacheUncompressed": {
+    "message": "Uncompressed"
+  },
+  "colorsCopied": {
+    "message": "Copied $LABEL$.",
+    "placeholders": {
+      "label": {
+        "content": "$1",
+        "example": "#0969da"
+      }
+    }
+  },
+  "colorsCopyFailed": {
+    "message": "Clipboard copy failed."
+  },
+  "colorsNoMatches": {
+    "message": "No matching colors."
+  },
+  "colorsClickCopy": {
+    "message": "Click to copy $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "#0969da"
+      }
+    }
+  },
+  "colorsRoleBg": {
+    "message": "bg: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "colorsRoleText": {
+    "message": "text: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "colorsRoleBorder": {
+    "message": "border: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "colorsNoVarsBlocked": {
+    "message": "No accessible :root CSS variables (some cross-origin sheets are restricted)."
+  },
+  "colorsNoVars": {
+    "message": "No :root CSS custom properties found."
+  },
+  "colorsVarUndefined": {
+    "message": "Not defined"
+  },
+  "colorsVarUsedIn": {
+    "message": "Used without a fallback in: $PLACES$",
+    "placeholders": {
+      "places": {
+        "content": "$1",
+        "example": ".card"
+      }
+    }
+  },
+  "colorsUndefinedCount": {
+    "message": "Variables without a definition: $COUNT$ (see CSS Vars).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "colorsOpenPage": {
+    "message": "Open an http/https webpage to inspect colors and CSS variables."
+  },
+  "colorsReadFailed": {
+    "message": "Could not read styles from this page."
+  },
+  "colorsSummaryBlockedOne": {
+    "message": "Unique colors: $COLORS$ · :root vars: $VARS$ ($SHEETS$ cross-origin sheet skipped).",
+    "placeholders": {
+      "colors": {
+        "content": "$1",
+        "example": "14"
+      },
+      "vars": {
+        "content": "$2",
+        "example": "20"
+      },
+      "sheets": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "colorsSummaryBlockedMany": {
+    "message": "Unique colors: $COLORS$ · :root vars: $VARS$ ($SHEETS$ cross-origin sheets skipped).",
+    "placeholders": {
+      "colors": {
+        "content": "$1",
+        "example": "14"
+      },
+      "vars": {
+        "content": "$2",
+        "example": "20"
+      },
+      "sheets": {
+        "content": "$3",
+        "example": "3"
+      }
+    }
+  },
+  "colorsSummary": {
+    "message": "Unique colors: $COLORS$ · :root custom properties: $VARS$. Click any row to copy.",
+    "placeholders": {
+      "colors": {
+        "content": "$1",
+        "example": "14"
+      },
+      "vars": {
+        "content": "$2",
+        "example": "20"
+      }
+    }
+  },
+  "colorsInspectFailed": {
+    "message": "Unable to inspect colors on this page."
+  },
+  "fontsFamCount": {
+    "message": "$COUNT$ fam",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "fontsOpenPage": {
+    "message": "Open an http:// or https:// page to inspect fonts and typography."
+  },
+  "fontsReadyDetail": {
+    "message": "Click Refresh to inspect loaded fonts and type scale."
+  },
+  "fontsNoneDeclared": {
+    "message": "No @font-face webfonts declared (using system fonts)."
+  },
+  "fontsStatusLoaded": {
+    "message": "loaded"
+  },
+  "fontsStatusError": {
+    "message": "error"
+  },
+  "fontsStatusUnloaded": {
+    "message": "unloaded"
+  },
+  "fontsStatusUnused": {
+    "message": "unused?"
+  },
+  "fontsWeight": {
+    "message": "weight: $VAL$",
+    "placeholders": {
+      "val": {
+        "content": "$1",
+        "example": "400"
+      }
+    }
+  },
+  "fontsStyle": {
+    "message": "style: $VAL$",
+    "placeholders": {
+      "val": {
+        "content": "$1",
+        "example": "normal"
+      }
+    }
+  },
+  "fontsSubsets": {
+    "message": "$COUNT$ subsets",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "fontsNoTextStyles": {
+    "message": "No visible text styles found."
+  },
+  "fontsInspectFailed": {
+    "message": "Unable to inspect fonts"
+  },
+  "headersNoCapture": {
+    "message": "No capture"
+  },
+  "headersNoRecorded": {
+    "message": "No headers recorded."
+  },
+  "headersNoMatches": {
+    "message": "No matching headers."
+  },
+  "headersUnavailableTitle": {
+    "message": "No HTTP headers for this page"
+  },
+  "headersUnavailableDetail": {
+    "message": "Browser internal, local file, Chrome Web Store, and extension pages do not expose HTTP request/response headers."
+  },
+  "headersNoneCapturedTitle": {
+    "message": "No headers captured yet"
+  },
+  "headersNoneCapturedDetail": {
+    "message": "Chrome does not expose headers for pages loaded before the extension ran. Reload this tab to capture them."
+  },
+  "headersNoActiveTabTitle": {
+    "message": "No active tab"
+  },
+  "headersNoActiveTabDetail": {
+    "message": "Open a web page and try again."
+  },
+  "headersLoadFailed": {
+    "message": "Unable to load headers"
+  },
+  "metaInvalidJson": {
+    "message": "Invalid JSON"
+  },
+  "metaWrappedJson": {
+    "message": "Invalid JSON: remove the CDATA or comment wrapper"
+  },
+  "metaValidJson": {
+    "message": "Valid JSON"
+  },
+  "metaLdNoProperties": {
+    "message": "No properties"
+  },
+  "metaLdLocalAddress": {
+    "message": "Local or development address"
+  },
+  "metaLdNotAbsolute": {
+    "message": "Not an absolute URL"
+  },
+  "metaLdMissingId": {
+    "message": "No entry with this @id"
+  },
+  "metaLdWarnings": {
+    "message": "Warnings: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "metaPreviewFailed": {
+    "message": "Preview image failed to load"
+  },
+  "metaNoSocialImage": {
+    "message": "No og:image / twitter:image found"
+  },
+  "metaNoTitle": {
+    "message": "(no title)"
+  },
+  "metaNoDesc": {
+    "message": "(no description)"
+  },
+  "metaOpenPage": {
+    "message": "Open an http:// or https:// page to inspect metadata."
+  },
+  "metaReadyDetail": {
+    "message": "Click Refresh to inspect metadata and social previews."
+  },
+  "metaSocialPreview": {
+    "message": "Social Share Preview"
+  },
+  "metaCoreSeo": {
+    "message": "Core SEO & Document"
+  },
+  "metaLabelTitle": {
+    "message": "Title"
+  },
+  "metaLabelDesc": {
+    "message": "Description"
+  },
+  "metaLabelCanonical": {
+    "message": "Canonical"
+  },
+  "metaLabelRobots": {
+    "message": "Robots"
+  },
+  "metaLabelLang": {
+    "message": "Language"
+  },
+  "metaLabelThemeColor": {
+    "message": "Theme color"
+  },
+  "metaCharsLong": {
+    "message": "$COUNT$ chars (long)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "72"
+      }
+    }
+  },
+  "metaSeveralTitles": {
+    "message": "$COUNT$ <title> elements, the first one applies",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "metaCanonicalInBody": {
+    "message": "Not in <head>, Google ignores it"
+  },
+  "metaSeveralCanonicals": {
+    "message": "$COUNT$ different canonical links",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "metaCanonicalNoindex": {
+    "message": "Another page, but this page is noindex"
+  },
+  "metaDifferentTags": {
+    "message": "$COUNT$ tags with different content",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "metaEqualTags": {
+    "message": "$COUNT$ equal tags",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "metaImageSmall": {
+    "message": "$WIDTH$ × $HEIGHT$ px, better 1200 × 630",
+    "placeholders": {
+      "width": {
+        "content": "$1",
+        "example": "400"
+      },
+      "height": {
+        "content": "$2",
+        "example": "300"
+      }
+    }
+  },
+  "metaImageTooSmall": {
+    "message": "$WIDTH$ × $HEIGHT$ px, too small",
+    "placeholders": {
+      "width": {
+        "content": "$1",
+        "example": "100"
+      },
+      "height": {
+        "content": "$2",
+        "example": "100"
+      }
+    }
+  },
+  "metaHreflangSelf": {
+    "message": "This page is not in the list. Google expects that each language version also lists itself."
+  },
+  "metaHreflangCode": {
+    "message": "Invalid language or country code"
+  },
+  "metaHreflangConflict": {
+    "message": "Several addresses for this language"
+  },
+  "metaCharsOne": {
+    "message": "$COUNT$ char",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "48"
+      }
+    }
+  },
+  "metaCharsMany": {
+    "message": "$COUNT$ chars",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "48"
+      }
+    }
+  },
+  "metaDiffersUrl": {
+    "message": "Differs from URL"
+  },
+  "metaMatchesUrl": {
+    "message": "Matches URL"
+  },
+  "metaRobotsDefault": {
+    "message": "default (index, follow)"
+  },
+  "metaMissingLang": {
+    "message": "Missing lang"
+  },
+  "metaRelativeUrl": {
+    "message": "Relative URL"
+  },
+  "metaTwitterCard": {
+    "message": "Twitter / X Card"
+  },
+  "metaJsonLdHeading": {
+    "message": "Structured Data / JSON-LD ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "metaNoJsonLd": {
+    "message": "No application/ld+json blocks found."
+  },
+  "metaBlockLabel": {
+    "message": "Block #$NUM$",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "metaInspectFailed": {
+    "message": "Unable to inspect metadata"
+  },
+  "metaFeeds": {
+    "message": "Feeds ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "filesSection": {
+    "message": "Files for crawlers & AI"
+  },
+  "filesHint": {
+    "message": "Requests files such as robots.txt, the sitemap, and llms.txt from this site, and one address that does not exist."
+  },
+  "filesCheck": {
+    "message": "Check files"
+  },
+  "filesCheckAgain": {
+    "message": "Check again"
+  },
+  "filesChecking": {
+    "message": "Checking…"
+  },
+  "filesFailed": {
+    "message": "The check failed. Try again later."
+  },
+  "filesFound": {
+    "message": "Found"
+  },
+  "filesProblems": {
+    "message": "Problems: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "filesUnclear": {
+    "message": "No clear answer"
+  },
+  "filesHtml": {
+    "message": "The server sends an HTML page for this address."
+  },
+  "filesHtmlBadge": {
+    "message": "HTML page"
+  },
+  "filesNoAnswer": {
+    "message": "The server did not answer, or the answer is blocked."
+  },
+  "filesStatus": {
+    "message": "The server answered with status $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1",
+        "example": "403"
+      }
+    }
+  },
+  "filesHttpHeader": {
+    "message": "HTTP header"
+  },
+  "filesRobotsSyntax": {
+    "message": "Not a valid line"
+  },
+  "filesRobotsNoAgent": {
+    "message": "No effect, because no user-agent is above it"
+  },
+  "filesRobotsPath": {
+    "message": "The path must start with / or *"
+  },
+  "filesRobotsSitemap": {
+    "message": "The address of a sitemap must be absolute"
+  },
+  "filesRobotsNoindex": {
+    "message": "Google does not support noindex in robots.txt"
+  },
+  "filesRobotsUnknown": {
+    "message": "Unknown record, crawlers ignore it"
+  },
+  "filesRobotsError": {
+    "message": "Crawlers treat an error of the server as a block of the whole site."
+  },
+  "filesRobotsHtml": {
+    "message": "The server sends an HTML page instead of the file. Crawlers find no rules in it."
+  },
+  "filesRobotsMissing": {
+    "message": "Crawlers may read all pages."
+  },
+  "filesLine": {
+    "message": "Line $LINE$: $TEXT$",
+    "placeholders": {
+      "line": {
+        "content": "$1",
+        "example": "4"
+      },
+      "text": {
+        "content": "$2",
+        "example": "Disallow: admin"
+      }
+    }
+  },
+  "filesBlocked": {
+    "message": "Blocked"
+  },
+  "filesAllowed": {
+    "message": "Allowed"
+  },
+  "filesBlockedOf": {
+    "message": "Blocked: $COUNT$ of $TOTAL$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      },
+      "total": {
+        "content": "$2",
+        "example": "9"
+      }
+    }
+  },
+  "filesSearchEngines": {
+    "message": "Search engines"
+  },
+  "filesSearchAllowed": {
+    "message": "May read this page: $NAMES$",
+    "placeholders": {
+      "names": {
+        "content": "$1",
+        "example": "Googlebot, Bingbot"
+      }
+    }
+  },
+  "filesNoindexBlocked": {
+    "message": "Google cannot see the noindex of this page, because it may not read the page."
+  },
+  "filesAiCrawlers": {
+    "message": "AI crawlers"
+  },
+  "filesUseSearch": {
+    "message": "AI search"
+  },
+  "filesUseTraining": {
+    "message": "AI training"
+  },
+  "filesUseTrainingAnswers": {
+    "message": "AI training and answers in Gemini"
+  },
+  "filesUseTrainingIndex": {
+    "message": "AI training and indexing"
+  },
+  "filesUseArchive": {
+    "message": "Open web archive"
+  },
+  "filesNoTraining": {
+    "message": "No training"
+  },
+  "filesNoTrainingCount": {
+    "message": "No training: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "filesSignalUsed": {
+    "message": "The vendor follows the signal $SIGNAL$",
+    "placeholders": {
+      "signal": {
+        "content": "$1",
+        "example": "__usage_ai-training"
+      }
+    }
+  },
+  "filesSignalPlanned": {
+    "message": "The vendor plans to follow the signal $SIGNAL$",
+    "placeholders": {
+      "signal": {
+        "content": "$1",
+        "example": "__usage_ai-training"
+      }
+    }
+  },
+  "filesSignalAllowed": {
+    "message": "AI training is permitted for this page."
+  },
+  "filesSignalRefused": {
+    "message": "AI training is refused for this page."
+  },
+  "filesSignalVendors": {
+    "message": "Anthropic follows this signal. Microsoft and Google have announced it."
+  },
+  "filesBingTraining": {
+    "message": "Microsoft may use the page for AI training"
+  },
+  "filesBingNoTraining": {
+    "message": "Microsoft may not use the page for AI training"
+  },
+  "filesBingAnswers": {
+    "message": "Microsoft may use the page for AI answers"
+  },
+  "filesBingNoAnswers": {
+    "message": "Microsoft may not use the page for AI answers"
+  },
+  "filesBingOwnAnswers": {
+    "message": "Only products of Microsoft may use the page for AI answers"
+  },
+  "filesBingUnknown": {
+    "message": "Microsoft does not document this value"
+  },
+  "filesAiNote": {
+    "message": "From robots.txt. A crawler can ignore it, and a firewall can block more."
+  },
+  "filesSitemapInvalid": {
+    "message": "Not a valid sitemap"
+  },
+  "filesSitemapFeed": {
+    "message": "Feed, its entries are not checked"
+  },
+  "filesSitemapFilesOne": {
+    "message": "$COUNT$ sitemap",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "filesSitemapFilesMany": {
+    "message": "$COUNT$ sitemaps",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "filesSitemapUrlsOne": {
+    "message": "$COUNT$ address",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "filesSitemapUrlsMany": {
+    "message": "$COUNT$ addresses",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "120"
+      }
+    }
+  },
+  "filesSitemapMissing": {
+    "message": "robots.txt names no sitemap, and /sitemap.xml does not exist."
+  },
+  "filesSitemapNoindex": {
+    "message": "The sitemap lists this page, but it is noindex."
+  },
+  "filesPageListed": {
+    "message": "Page listed"
+  },
+  "filesPageNotListed": {
+    "message": "Page not listed"
+  },
+  "filesPageNotFound": {
+    "message": "Not in the checked files"
+  },
+  "filesWall": {
+    "message": "A bot protection answered instead of the site."
+  },
+  "filesSitemapPartial": {
+    "message": "The check could not read all entries."
+  },
+  "filesSitemapOpen": {
+    "message": "Files not checked: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "filesSitemapHost": {
+    "message": "All entries belong to another host: $ORIGIN$",
+    "placeholders": {
+      "origin": {
+        "content": "$1",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "filesOptional": {
+    "message": "Optional. This is a proposal, not a standard."
+  },
+  "filesBrokenLink": {
+    "message": "Broken link"
+  },
+  "filesLinkedMissing": {
+    "message": "The page links to $URL$",
+    "placeholders": {
+      "url": {
+        "content": "$1",
+        "example": "https://example.com/llms.txt"
+      }
+    }
+  },
+  "filesLlmsNoTitle": {
+    "message": "The title is missing (first line: # Name)."
+  },
+  "filesLinksOne": {
+    "message": "$COUNT$ link",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "filesLinksMany": {
+    "message": "$COUNT$ links",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "filesMarkdown": {
+    "message": "Markdown version of this page"
+  },
+  "filesMarkdownLink": {
+    "message": "Linked in the page: $URL$",
+    "placeholders": {
+      "url": {
+        "content": "$1",
+        "example": "https://example.com/page.md"
+      }
+    }
+  },
+  "filesMarkdownAccept": {
+    "message": "Same address, with the header Accept: text/markdown"
+  },
+  "filesUsage": {
+    "message": "Rules for AI use"
+  },
+  "filesTdmReserved": {
+    "message": "Text and data mining is reserved"
+  },
+  "filesTdmFree": {
+    "message": "Text and data mining is not reserved"
+  },
+  "filesTdmInvalid": {
+    "message": "/.well-known/tdmrep.json does not have the correct format."
+  },
+  "filesNoPage": {
+    "message": "Address that does not exist"
+  },
+  "filesNoPageOk": {
+    "message": "The server answers with the correct status."
+  },
+  "filesNoPageSoft": {
+    "message": "The server answers with status $STATUS$ instead of 404. Search engines can list such pages.",
+    "placeholders": {
+      "status": {
+        "content": "$1",
+        "example": "200"
+      }
+    }
+  },
+  "filesText": {
+    "message": "Text without JavaScript"
+  },
+  "filesTextShort": {
+    "message": "The page has too little text for a comparison."
+  },
+  "filesTextGood": {
+    "message": "Most of the visible text is already in the HTML source."
+  },
+  "filesTextLow": {
+    "message": "JavaScript adds a large part of the visible text. Many AI crawlers do not run JavaScript."
+  },
+  "filesTextMissing": {
+    "message": "Examples that are not in the source:"
+  },
+  "plCatFonts": {
+    "message": "Fonts"
+  },
+  "plCatMedia": {
+    "message": "Media"
+  },
+  "plOpenPage": {
+    "message": "Open an http:// or https:// page to inspect page weight and cache breakdown."
+  },
+  "plReadyDetail": {
+    "message": "Click Refresh to measure page weight by type and cache status."
+  },
+  "plTooltipNetwork": {
+    "message": "Network: $BYTES$ ($PCT$%)",
+    "placeholders": {
+      "bytes": {
+        "content": "$1",
+        "example": "120 KB"
+      },
+      "pct": {
+        "content": "$2",
+        "example": "65"
+      }
+    }
+  },
+  "plTooltipCached": {
+    "message": "Cached: $BYTES$ ($PCT$%)",
+    "placeholders": {
+      "bytes": {
+        "content": "$1",
+        "example": "64 KB"
+      },
+      "pct": {
+        "content": "$2",
+        "example": "35"
+      }
+    }
+  },
+  "plLegendNetwork": {
+    "message": "Network $PCT$%",
+    "placeholders": {
+      "pct": {
+        "content": "$1",
+        "example": "65"
+      }
+    }
+  },
+  "plLegendCached": {
+    "message": "Cached $PCT$%",
+    "placeholders": {
+      "pct": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "plLegendOpaqueOne": {
+    "message": "· $COUNT$ cross-origin size hidden",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "plLegendOpaqueMany": {
+    "message": "· $COUNT$ cross-origin sizes hidden",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "plTimingBar": {
+    "message": "TTFB: $TTFB$ · DOMContentLoaded: $DCL$ · Load: $LOAD$",
+    "placeholders": {
+      "ttfb": {
+        "content": "$1",
+        "example": "42 ms"
+      },
+      "dcl": {
+        "content": "$2",
+        "example": "210 ms"
+      },
+      "load": {
+        "content": "$3",
+        "example": "480 ms"
+      }
+    }
+  },
+  "plFileOne": {
+    "message": "$COUNT$ file",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "plFileMany": {
+    "message": "$COUNT$ files",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "plFailedCount": {
+    "message": "$COUNT$ failed",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "plFailedFiles": {
+    "message": "Files with an error"
+  },
+  "plDuplicates": {
+    "message": "Files loaded more than once"
+  },
+  "plDuplicatesNote": {
+    "message": "Same address, or same name and size. Unnecessary data: $SIZE$.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "87 KB"
+      }
+    }
+  },
+  "plFontPreloads": {
+    "message": "Preloaded fonts without crossorigin"
+  },
+  "plFontPreloadsNote": {
+    "message": "The browser cannot use such a preload and can load the font twice. Add the crossorigin attribute, also for fonts of the same site."
+  },
+  "plMetaUnpacked": {
+    "message": "Unpacked: $SIZE$",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.2 MB"
+      }
+    }
+  },
+  "plMetaNet": {
+    "message": "Net: $BYTES$ ($COUNT$)",
+    "placeholders": {
+      "bytes": {
+        "content": "$1",
+        "example": "45 KB"
+      },
+      "count": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "plMetaCache": {
+    "message": "Cache: $BYTES$ ($COUNT$)",
+    "placeholders": {
+      "bytes": {
+        "content": "$1",
+        "example": "20 KB"
+      },
+      "count": {
+        "content": "$2",
+        "example": "2"
+      }
+    }
+  },
+  "plTaoHiddenCountOne": {
+    "message": "$COUNT$ size hidden (cross-origin)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "plTaoHiddenCountMany": {
+    "message": "$COUNT$ sizes hidden (cross-origin)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "plTaoHidden": {
+    "message": "size hidden (cross-origin)"
+  },
+  "commonTaoTooltip": {
+    "message": "Browser hides cross-origin file sizes unless the external server sends a Timing-Allow-Origin header."
+  },
+  "commonHttpError": {
+    "message": "Error $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1",
+        "example": "404"
+      }
+    }
+  },
+  "commonHiddenStatus": {
+    "message": "Chrome hides the status of most files from other origins, so errors there can be missing."
+  },
+  "plMoreFiles": {
+    "message": "… and $COUNT$ more file(s)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "plInspectFailed": {
+    "message": "Unable to inspect page load"
+  },
+  "req3pCount": {
+    "message": "$COUNT$ 3rd-party",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "reqCachedCount": {
+    "message": "$COUNT$ cached",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "reqAvgDuration": {
+    "message": "avg $MS$",
+    "placeholders": {
+      "ms": {
+        "content": "$1",
+        "example": "45 ms"
+      }
+    }
+  },
+  "reqSizesHidden": {
+    "message": "sizes hidden (cross-origin)"
+  },
+  "reqMoreRequests": {
+    "message": "… and $COUNT$ more request(s)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "6"
+      }
+    }
+  },
+  "reqOpenPage": {
+    "message": "Open an http:// or https:// page to inspect loaded resource origins."
+  },
+  "reqReadyDetail": {
+    "message": "Click Refresh to analyze loaded requests on this page."
+  },
+  "reqSummary3pOne": {
+    "message": "Showing third-party origins relative to $SITE$ ($HIDDEN$ first-party origin hidden).",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "hidden": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "reqSummary3pMany": {
+    "message": "Showing third-party origins relative to $SITE$ ($HIDDEN$ first-party origins hidden).",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      },
+      "hidden": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "reqSummaryAll": {
+    "message": "Showing all origins relative to $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "reqNoTimings": {
+    "message": "No HTTP resource timings recorded."
+  },
+  "reqNo3p": {
+    "message": "No third-party requests detected on this page."
+  },
+  "reqNoMatches": {
+    "message": "No matching origins."
+  },
+  "reqInspectFailed": {
+    "message": "Unable to inspect requests"
+  },
+  "resetBlocked": {
+    "message": "blocked"
+  },
+  "resetGrantOnClear": {
+    "message": "Grant on clear"
+  },
+  "resetSelectOne": {
+    "message": "Select at least one storage type to clear."
+  },
+  "resetCountCookies": {
+    "message": "$COUNT$ cookie(s)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "resetCountCaches": {
+    "message": "$COUNT$ cache(s)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "resetCountWorkers": {
+    "message": "$COUNT$ service worker(s)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "resetWorkerActive": {
+    "message": "the removed service worker stays active in open tabs until you reload them"
+  },
+  "resetCountIdbBlocked": {
+    "message": "$REMOVED$ IndexedDB ($BLOCKED$ blocked/failed)",
+    "placeholders": {
+      "removed": {
+        "content": "$1",
+        "example": "1"
+      },
+      "blocked": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "resetErrCookies": {
+    "message": "cookies: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1",
+        "example": "failed"
+      }
+    }
+  },
+  "resetCookiesSkipped": {
+    "message": "cookies skipped (optional permission declined)"
+  },
+  "resetErrPageStorage": {
+    "message": "page storage: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1",
+        "example": "scripting blocked"
+      }
+    }
+  },
+  "resetOriginChanged": {
+    "message": "the tab now shows a different site, open the popup again"
+  },
+  "resetClearedSummary": {
+    "message": "Cleared: $PARTS$.",
+    "placeholders": {
+      "parts": {
+        "content": "$1",
+        "example": "2 cookie(s)"
+      }
+    }
+  },
+  "resetNothingCleared": {
+    "message": "Nothing cleared."
+  },
+  "resetNotesSummary": {
+    "message": "Notes: $NOTES$.",
+    "placeholders": {
+      "notes": {
+        "content": "$1",
+        "example": "cookies skipped"
+      }
+    }
+  },
+  "resetInspectError": {
+    "message": "Could not inspect page storage: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1",
+        "example": "blocked"
+      }
+    }
+  },
+  "secCheckHttps": {
+    "message": "HTTPS Transport"
+  },
+  "secHttpsPass": {
+    "message": "Page is served over HTTPS."
+  },
+  "secHttpsFail": {
+    "message": "Page is served over unencrypted HTTP."
+  },
+  "secCspReportOnly": {
+    "message": "Only Report-Only CSP is present (not enforced)."
+  },
+  "secCspMissing": {
+    "message": "No CSP header detected. Helps mitigate XSS & data injection."
+  },
+  "secCspFix": {
+    "message": "Add a Content-Security-Policy response header."
+  },
+  "secCspWildcard": {
+    "message": "wildcard *"
+  },
+  "secCspAllows": {
+    "message": "Enforced, but allows: $NOTES$.",
+    "placeholders": {
+      "notes": {
+        "content": "$1",
+        "example": "'unsafe-inline'"
+      }
+    }
+  },
+  "secCspEnforced": {
+    "message": "Enforced CSP without obvious unsafe directives."
+  },
+  "secCheckCspGaps": {
+    "message": "CSP for plugins and <base>"
+  },
+  "secCspGapsPass": {
+    "message": "The CSP has no gap here."
+  },
+  "secCspGapsFail": {
+    "message": "Missing in the CSP: $NAMES$",
+    "placeholders": {
+      "names": {
+        "content": "$1",
+        "example": "object-src, base-uri"
+      }
+    }
+  },
+  "secCspGapsFix": {
+    "message": "Recommended: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "object-src 'none'"
+      }
+    }
+  },
+  "secCheckVersions": {
+    "message": "Version numbers in headers"
+  },
+  "secVersionsPass": {
+    "message": "No header shows the version of the server software."
+  },
+  "secVersionsFail": {
+    "message": "Visitors see the version of the server software: $NAMES$",
+    "placeholders": {
+      "names": {
+        "content": "$1",
+        "example": "Server, X-Powered-By"
+      }
+    }
+  },
+  "secCheckIntegrity": {
+    "message": "Integrity of external scripts"
+  },
+  "secIntegrityPass": {
+    "message": "No script from another site is without the integrity attribute."
+  },
+  "secIntegrityHint": {
+    "message": "Scripts from other sites without integrity: $COUNT$. With a fixed version in the address: $FIXED$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      },
+      "fixed": {
+        "content": "$2",
+        "example": "2"
+      }
+    }
+  },
+  "secIntegrityNote": {
+    "message": "The integrity attribute stops a changed file. It is useful only for files that keep the same content."
+  },
+  "secTxtOpen": {
+    "message": "Not checked yet. Contact for reports of security problems."
+  },
+  "secTxtHint": {
+    "message": "The check requests /.well-known/security.txt from this site, and /security.txt if the first file is missing."
+  },
+  "secTxtCheck": {
+    "message": "Check security.txt"
+  },
+  "secTxtMissing": {
+    "message": "The site has no security.txt. The file is optional."
+  },
+  "secTxtPass": {
+    "message": "The file is complete and valid until $DATE$.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/31/2027"
+      }
+    }
+  },
+  "secTxtOldPlace": {
+    "message": "The file must be at /.well-known/security.txt."
+  },
+  "secTxtNoContact": {
+    "message": "The required field Contact is missing."
+  },
+  "secTxtContact": {
+    "message": "Contact \"$VALUE$\" needs https://, mailto:, or tel: at the start.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "security@example.com"
+      }
+    }
+  },
+  "secTxtNoExpires": {
+    "message": "The required field Expires is missing."
+  },
+  "secTxtSeveralExpires": {
+    "message": "The field Expires must exist only once."
+  },
+  "secTxtBadExpires": {
+    "message": "Expires \"$VALUE$\" is not a valid date and time.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "2027-12-31"
+      }
+    }
+  },
+  "secTxtExpired": {
+    "message": "The file has expired, so nobody should use it."
+  },
+  "secTxtType": {
+    "message": "The content type must be text/plain, not $TYPE$.",
+    "placeholders": {
+      "type": {
+        "content": "$1",
+        "example": "text/html"
+      }
+    }
+  },
+  "secTxtCanonical": {
+    "message": "The field Canonical does not contain this address."
+  },
+  "secHstsMissing": {
+    "message": "Missing HSTS header. Browsers may initially attempt HTTP."
+  },
+  "secHstsHttpsOnly": {
+    "message": "HSTS applies only to HTTPS responses."
+  },
+  "secHstsRec": {
+    "message": "Recommended: Strict-Transport-Security: max-age=31536000; includeSubDomains"
+  },
+  "secHstsStrong": {
+    "message": "Strong max-age ($DAYS$ days).",
+    "placeholders": {
+      "days": {
+        "content": "$1",
+        "example": "365"
+      }
+    }
+  },
+  "secHstsShort": {
+    "message": "Short max-age ($DURATION$). Recommend >= 180 days.",
+    "placeholders": {
+      "duration": {
+        "content": "$1",
+        "example": "1h"
+      }
+    }
+  },
+  "secHstsOff": {
+    "message": "max-age=0 switches HSTS off."
+  },
+  "secHstsInvalid": {
+    "message": "No valid max-age. Browsers ignore this HSTS header."
+  },
+  "secNosniffPass": {
+    "message": "MIME sniffing disabled (nosniff)."
+  },
+  "secNosniffMissing": {
+    "message": "Missing 'nosniff' header."
+  },
+  "secNosniffRec": {
+    "message": "Recommended: X-Content-Type-Options: nosniff"
+  },
+  "secCheckFrame": {
+    "message": "Frame Protection"
+  },
+  "secFrameCsp": {
+    "message": "Protected via CSP frame-ancestors ($VAL$).",
+    "placeholders": {
+      "val": {
+        "content": "$1",
+        "example": "'none'"
+      }
+    }
+  },
+  "secFrameCspWildcard": {
+    "message": "CSP frame-ancestors allows wildcard (*) embedding."
+  },
+  "secFrameXfo": {
+    "message": "Protected via X-Frame-Options ($VAL$).",
+    "placeholders": {
+      "val": {
+        "content": "$1",
+        "example": "DENY"
+      }
+    }
+  },
+  "secFrameXfoInvalid": {
+    "message": "Non-standard X-Frame-Options value ($VAL$).",
+    "placeholders": {
+      "val": {
+        "content": "$1",
+        "example": "ALLOW"
+      }
+    }
+  },
+  "secFrameMissing": {
+    "message": "No X-Frame-Options or CSP frame-ancestors header."
+  },
+  "secFrameRec": {
+    "message": "Add frame-ancestors 'self'/'none' or X-Frame-Options: DENY/SAMEORIGIN."
+  },
+  "secSetTo": {
+    "message": "Set to \"$VAL$\".",
+    "placeholders": {
+      "val": {
+        "content": "$1",
+        "example": "same-origin"
+      }
+    }
+  },
+  "secReferrerDefault": {
+    "message": "Not explicitly set (uses browser default strict-origin-when-cross-origin)."
+  },
+  "secReferrerRec": {
+    "message": "Recommended: strict-origin-when-cross-origin or no-referrer"
+  },
+  "secPermPass": {
+    "message": "Browser feature permissions restricted."
+  },
+  "secPermMissing": {
+    "message": "Not set (optional hardening for camera/mic/geolocation)."
+  },
+  "secPermExample": {
+    "message": "Example: Permissions-Policy: camera=(), microphone=(), geolocation=()"
+  },
+  "secCoopMissing": {
+    "message": "Not set (helps isolate browsing context group)."
+  },
+  "secCoopExample": {
+    "message": "Example: Cross-Origin-Opener-Policy: same-origin"
+  },
+  "secPartialTitle": {
+    "message": "Partial Audit (Headers Not Captured)"
+  },
+  "secScoreTitle": {
+    "message": "Security Score: $SCORE$/100",
+    "placeholders": {
+      "score": {
+        "content": "$1",
+        "example": "85"
+      }
+    }
+  },
+  "secScoreBreakdown": {
+    "message": "$PASS$ pass · $WARN$ warn · $FAIL$ missing",
+    "placeholders": {
+      "pass": {
+        "content": "$1",
+        "example": "6"
+      },
+      "warn": {
+        "content": "$2",
+        "example": "1"
+      },
+      "fail": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "secPartialBreakdown": {
+    "message": "$PASS$ pass · Reload tab to capture HTTP security headers",
+    "placeholders": {
+      "pass": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "secGrantCookies": {
+    "message": "Grant cookies permission"
+  },
+  "secOpenPage": {
+    "message": "Open an http:// or https:// page to run the security audit."
+  },
+  "secCheckHeaders": {
+    "message": "HTTP Security Headers"
+  },
+  "secHeadersReload": {
+    "message": "Reload this tab to capture CSP, HSTS, X-Frame-Options, and more."
+  },
+  "secHeadersNote": {
+    "message": "Chrome only exposes main_frame headers captured after the extension runs."
+  },
+  "secCheckMixed": {
+    "message": "Mixed Content"
+  },
+  "secMixedPass": {
+    "message": "No http:// subresources or form actions detected."
+  },
+  "secMixedFail": {
+    "message": "$COUNT$ insecure http:// reference(s) found on HTTPS page.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "secMixedAllHttps": {
+    "message": "All checked scripts, stylesheets, iframes, images, and form actions use HTTPS or relative URLs."
+  },
+  "secCheckCookies": {
+    "message": "Cookie Flags"
+  },
+  "secCookiesPass": {
+    "message": "All $COUNT$ cookie(s) set Secure appropriately.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "secCookiesFail": {
+    "message": "$INSECURE$ missing Secure · $NOHTTP$ session-like missing HttpOnly.",
+    "placeholders": {
+      "insecure": {
+        "content": "$1",
+        "example": "1"
+      },
+      "nohttp": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "secCookiesSameSite": {
+    "message": "Session-like cookies that other sites can trigger (no SameSite=Lax or Strict): $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "secCookiesMissingSecure": {
+    "message": "Missing Secure: $NAMES$",
+    "placeholders": {
+      "names": {
+        "content": "$1",
+        "example": "sid"
+      }
+    }
+  },
+  "secCookiesNoHttpOnly": {
+    "message": "Session-like without HttpOnly: $NAMES$",
+    "placeholders": {
+      "names": {
+        "content": "$1",
+        "example": "session_id"
+      }
+    }
+  },
+  "secCookiesNoSameSite": {
+    "message": "Session-like without SameSite=Lax or Strict: $NAMES$",
+    "placeholders": {
+      "names": {
+        "content": "$1",
+        "example": "PHPSESSID"
+      }
+    }
+  },
+  "secCookiesBasicPass": {
+    "message": "All inspected cookies passed basic flag checks."
+  },
+  "secCookiesNotGranted": {
+    "message": "Optional cookies permission not granted yet."
+  },
+  "secCookiesGrantHint": {
+    "message": "Grant the optional cookies permission to audit Secure, HttpOnly, and SameSite flags."
+  },
+  "storageExpirySession": {
+    "message": "Session"
+  },
+  "storageVisibleHidden": {
+    "message": "$VISIBLE$ ($HIDDEN$ hidden)",
+    "placeholders": {
+      "visible": {
+        "content": "$1",
+        "example": "4"
+      },
+      "hidden": {
+        "content": "$2",
+        "example": "2"
+      }
+    }
+  },
+  "storageOnly3pHidden": {
+    "message": "Only third-party entries found (currently hidden)."
+  },
+  "storageNoMatches": {
+    "message": "No matching entries."
+  },
+  "storageValueTruncated": {
+    "message": "Value (truncated preview)"
+  },
+  "storageValue": {
+    "message": "Value"
+  },
+  "storageUnavailableTitle": {
+    "message": "Storage unavailable on this page"
+  },
+  "storageUnavailableDetail": {
+    "message": "Browser internal, local file, and extension pages do not expose web storage or HTTP cookies."
+  },
+  "storageLoadingTitle": {
+    "message": "Inspecting storage…"
+  },
+  "storageLoadingDetail": {
+    "message": "Reading cookies, web storage, IndexedDB, caches, and service workers."
+  },
+  "storageReadyDetail": {
+    "message": "Click Refresh to inspect storage on the current page."
+  },
+  "storageLocked": {
+    "message": "Locked"
+  },
+  "storageGrantCookiesMsg": {
+    "message": "Grant optional cookies permission to inspect cookies for this site."
+  },
+  "storageGrantAccess": {
+    "message": "Grant access"
+  },
+  "storageNoCookies": {
+    "message": "No cookies found for this page or its subresources."
+  },
+  "storageNoLocal": {
+    "message": "No localStorage entries found."
+  },
+  "storageNoSession": {
+    "message": "No sessionStorage entries found."
+  },
+  "storageNoOther": {
+    "message": "No IndexedDB databases, Cache Storage entries, or service workers found."
+  },
+  "storageWorkerScope": {
+    "message": "scope: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1",
+        "example": "/app/"
+      }
+    }
+  },
+  "storageWorkerController": {
+    "message": "controls the open page"
+  },
+  "storageWorkerUpdate": {
+    "message": "an update is waiting"
+  },
+  "storageUsage": {
+    "message": "Storage that the browser counts for this site: $SIZE$.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12 MB (IndexedDB 3 MB, Cache Storage 9 MB)"
+      }
+    }
+  },
+  "storageUsagePadding": {
+    "message": "Files of other origins in a cache count with extra size."
+  },
+  "storageLocalUsage": {
+    "message": "localStorage: $SIZE$ of about 5 MB.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "120 KB"
+      }
+    }
+  },
+  "storageToken": {
+    "message": "Login token?"
+  },
+  "storageTokensNote": {
+    "message": "Possible login tokens in the web storage: $COUNT$. Every script of the page can read them. A cookie with HttpOnly is safer.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "storageHiding3pOne": {
+    "message": "Hiding $COUNT$ third-party entry relative to $SITE$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      },
+      "site": {
+        "content": "$2",
+        "example": "example.com"
+      }
+    }
+  },
+  "storageHiding3pMany": {
+    "message": "Hiding $COUNT$ third-party entries relative to $SITE$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      },
+      "site": {
+        "content": "$2",
+        "example": "example.com"
+      }
+    }
+  },
+  "storageDetected3pOne": {
+    "message": "$COUNT$ third-party entry detected relative to $SITE$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      },
+      "site": {
+        "content": "$2",
+        "example": "example.com"
+      }
+    }
+  },
+  "storageDetected3pMany": {
+    "message": "$COUNT$ third-party entries detected relative to $SITE$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      },
+      "site": {
+        "content": "$2",
+        "example": "example.com"
+      }
+    }
+  },
+  "storageNo3pDetected": {
+    "message": "No third-party entries detected relative to $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "storagePath": {
+    "message": "path: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1",
+        "example": "/"
+      }
+    }
+  },
+  "storageExpires": {
+    "message": "expires: $EXP$",
+    "placeholders": {
+      "exp": {
+        "content": "$1",
+        "example": "Session"
+      }
+    }
+  },
+  "storageTopFrame": {
+    "message": "top frame"
+  },
+  "storageEntriesCountOne": {
+    "message": "$COUNT$ entry",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "storageEntriesCountMany": {
+    "message": "$COUNT$ entries",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "storageInspectFailed": {
+    "message": "Unable to inspect storage"
+  },
+  "storageReadFailed": {
+    "message": "Could not read storage for this tab."
+  },
+  "svgNoA11y": {
+    "message": "No accessible name"
+  },
+  "svgNoViewBox": {
+    "message": "No viewBox"
+  },
+  "svgLarge": {
+    "message": "Large"
+  },
+  "svgUnlabeledImg": {
+    "message": "Unlabeled img"
+  },
+  "svgMissingAlt": {
+    "message": "Missing alt"
+  },
+  "svgBrokenUse": {
+    "message": "Symbol missing"
+  },
+  "svgIdConflict": {
+    "message": "ID conflict"
+  },
+  "svgBitmap": {
+    "message": "Contains a bitmap"
+  },
+  "svgIdConflictNote": {
+    "message": "another SVG further up defines $IDS$ differently, and the browser uses that one",
+    "placeholders": {
+      "ids": {
+        "content": "$1",
+        "example": "#a"
+      }
+    }
+  },
+  "svgDupCount": {
+    "message": "Dup ×$COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "svgWarnCount": {
+    "message": "$COUNT$ warn",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "svgCountOne": {
+    "message": "$COUNT$ svg",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "8"
+      }
+    }
+  },
+  "svgCountMany": {
+    "message": "$COUNT$ svgs",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "8"
+      }
+    }
+  },
+  "svgOpenPage": {
+    "message": "Open an http:// or https:// page to audit SVGs."
+  },
+  "svgReadyDetail": {
+    "message": "Click Refresh to inspect inline and <img> SVGs."
+  },
+  "svgNoneFound": {
+    "message": "No visible SVGs found"
+  },
+  "svgNoneFoundDetail": {
+    "message": "This page has no visible inline <svg> or SVG <img> elements."
+  },
+  "svgShapesCountOne": {
+    "message": "$COUNT$ shape",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "svgShapesCountMany": {
+    "message": "$COUNT$ shapes",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "techCatLibrary": {
+    "message": "Library"
+  },
+  "techCatFonts": {
+    "message": "Fonts"
+  },
+  "techCatMonitoring": {
+    "message": "Monitoring"
+  },
+  "techCatPayments": {
+    "message": "Payments"
+  },
+  "techCatConsent": {
+    "message": "Consent"
+  },
+  "techNoSupport": {
+    "message": "No support"
+  },
+  "techSupportEnded": {
+    "message": "The project ended its support on $DATE$.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "2023-12-31"
+      }
+    }
+  },
+  "techSupportEndedNoDate": {
+    "message": "The project gives no support for this version."
+  },
+  "techHostingSection": {
+    "message": "Hosting"
+  },
+  "techHostingIp": {
+    "message": "IP address"
+  },
+  "techHostingService": {
+    "message": "CDN or host"
+  },
+  "techHostingOperator": {
+    "message": "Network operator"
+  },
+  "techHostingRange": {
+    "message": "Address range"
+  },
+  "techHostingCountry": {
+    "message": "Country of registration"
+  },
+  "techHostingNoIp": {
+    "message": "No IP address recorded. Reload the page to record it."
+  },
+  "techHostingNoIpPreview": {
+    "message": "Chrome gives no IP address for this page in the Viewport Preview. Exit the preview to see it."
+  },
+  "techHostingNoIpAtAll": {
+    "message": "Chrome gives no IP address for this page."
+  },
+  "techHostingReloading": {
+    "message": "The page reloads…"
+  },
+  "techHostingPrivate": {
+    "message": "This address is private, so it has no public operator."
+  },
+  "techHostingCdnNote": {
+    "message": "The page comes from a CDN or a protection service. The server behind it is not visible."
+  },
+  "techHostingUnknown": {
+    "message": "RIPEstat knows no network operator for this address."
+  },
+  "techHostingCountryNote": {
+    "message": "The country of registration can differ from the location of the server. Source: RIPEstat."
+  },
+  "techHostingLookup": {
+    "message": "Look up network operator"
+  },
+  "techHostingLookupHint": {
+    "message": "Sends this IP address to RIPEstat, a service of the RIPE NCC. The service also sees your own IP address."
+  },
+  "techHostingRunning": {
+    "message": "Looking up…"
+  },
+  "techHostingFailed": {
+    "message": "The lookup failed. Try again later."
+  },
+  "techDetailDomMarker": {
+    "message": "DOM marker"
+  },
+  "techDetailAppDomMarker": {
+    "message": "App / DOM marker"
+  },
+  "techDetailDomSig": {
+    "message": "DOM signature"
+  },
+  "techDetailClassMarker": {
+    "message": "Class marker"
+  },
+  "techDetailAssetPath": {
+    "message": "Asset path"
+  },
+  "techDetailStylesheetHint": {
+    "message": "Stylesheet / class hint"
+  },
+  "techDetailAssetUrl": {
+    "message": "Asset URL"
+  },
+  "techDetailGtmScript": {
+    "message": "GTM script"
+  },
+  "techDetailGaScript": {
+    "message": "GA script"
+  },
+  "techDetailPrivacyAnalytics": {
+    "message": "Privacy analytics"
+  },
+  "techDetailSessionHeatmaps": {
+    "message": "Session heatmaps"
+  },
+  "techDetailErrorTracking": {
+    "message": "Error tracking"
+  },
+  "techDetailPaymentsSdk": {
+    "message": "Payments SDK"
+  },
+  "techDetailUtilityHeuristic": {
+    "message": "Utility class heuristic"
+  },
+  "techDetailActiveController": {
+    "message": "Active controller"
+  },
+  "techDetailServerHeader": {
+    "message": "Server header"
+  },
+  "techDetailResponseHeader": {
+    "message": "Response header"
+  },
+  "vitalsNeedsWork": {
+    "message": "Needs work"
+  },
+  "vitalsPoor": {
+    "message": "Poor"
+  },
+  "vitalsElsCountOne": {
+    "message": "$COUNT$ el",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "420"
+      }
+    }
+  },
+  "vitalsElsCountMany": {
+    "message": "$COUNT$ els",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "420"
+      }
+    }
+  },
+  "vitalsOpenPage": {
+    "message": "Open an http:// or https:// page to inspect DOM health and Web Vitals."
+  },
+  "vitalsReadyDetail": {
+    "message": "Click Refresh to capture Core Web Vitals and DOM snapshot."
+  },
+  "vitalsTimingBar": {
+    "message": "DOMContentLoaded: $DCL$ · Load: $LOAD$",
+    "placeholders": {
+      "dcl": {
+        "content": "$1",
+        "example": "210 ms"
+      },
+      "load": {
+        "content": "$2",
+        "example": "480 ms"
+      }
+    }
+  },
+  "vitalsDomHealth": {
+    "message": "DOM Health"
+  },
+  "vitalsTotalElements": {
+    "message": "Total elements"
+  },
+  "vitalsLargeDom": {
+    "message": "Large DOM"
+  },
+  "vitalsMaxDepth": {
+    "message": "Max depth"
+  },
+  "vitalsLevelsCountOne": {
+    "message": "$COUNT$ level",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "14"
+      }
+    }
+  },
+  "vitalsLevelsCountMany": {
+    "message": "$COUNT$ levels",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "14"
+      }
+    }
+  },
+  "vitalsDeep": {
+    "message": "Deep"
+  },
+  "vitalsDupeIds": {
+    "message": "Duplicate IDs"
+  },
+  "vitalsFix": {
+    "message": "Fix"
+  },
+  "vitalsDupeList": {
+    "message": "Dupe list"
+  },
+  "vitalsInlineSvgs": {
+    "message": "Inline SVGs"
+  },
+  "vitalsMaxSize": {
+    "message": " (max $SIZE$)",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12 KB"
+      }
+    }
+  },
+  "vitalsScriptsStyles": {
+    "message": "Scripts & Styles"
+  },
+  "vitalsHeadBlocking": {
+    "message": "Head blocking"
+  },
+  "vitalsScriptsCountOne": {
+    "message": "$COUNT$ script",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "vitalsScriptsCountMany": {
+    "message": "$COUNT$ scripts",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "vitalsBlocking": {
+    "message": "Blocking"
+  },
+  "vitalsExternalScripts": {
+    "message": "External scripts"
+  },
+  "vitalsScriptRules": {
+    "message": "rules from a script: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "vitalsInlineScripts": {
+    "message": "Inline scripts"
+  },
+  "vitalsStylesheets": {
+    "message": "Stylesheets"
+  },
+  "vitalsStylesheetsDetail": {
+    "message": "$EXT$ external · $INL$ inline ($BYTES$)",
+    "placeholders": {
+      "ext": {
+        "content": "$1",
+        "example": "3"
+      },
+      "inl": {
+        "content": "$2",
+        "example": "2"
+      },
+      "bytes": {
+        "content": "$3",
+        "example": "4 KB"
+      }
+    }
+  },
+  "vitalsPreloadHints": {
+    "message": "Preload hints"
+  },
+  "markupTitle": {
+    "message": "HTML Markup"
+  },
+  "markupChecking": {
+    "message": "Checking the markup…"
+  },
+  "markupNotChecked": {
+    "message": "Not checked"
+  },
+  "markupSourceErrors": {
+    "message": "Errors in the source"
+  },
+  "markupSourceNote": {
+    "message": "From the HTML that the server sends, before scripts change the page."
+  },
+  "markupNestingErrors": {
+    "message": "Invalid nesting"
+  },
+  "markupNestingNote": {
+    "message": "From the live page. Click an element to show it in the page."
+  },
+  "markupTables": {
+    "message": "Table structure"
+  },
+  "markupTablesNote": {
+    "message": "From the live page: rows, columns, rowspan, and colspan."
+  },
+  "markupNoTables": {
+    "message": "This page has no tables."
+  },
+  "markupLine": {
+    "message": "Line $LINE$:$COLUMN$",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "column": {
+        "content": "$2"
+      }
+    }
+  },
+  "markupUnclosed": {
+    "message": "<$TAG$> is not closed.",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      }
+    }
+  },
+  "markupStray": {
+    "message": "</$TAG$> has no matching start tag.",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      }
+    }
+  },
+  "markupWrongEnd": {
+    "message": "<$OUTER$> is closed with </$TAG$>.",
+    "placeholders": {
+      "outer": {
+        "content": "$1"
+      },
+      "tag": {
+        "content": "$2"
+      }
+    }
+  },
+  "markupWrongOrder": {
+    "message": "Wrong order: </$TAG$> comes after </$OUTER$>, but <$TAG$> is inside <$OUTER$>.",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      },
+      "outer": {
+        "content": "$2"
+      }
+    }
+  },
+  "markupClosedEarly": {
+    "message": "<$TAG$> is not allowed inside <$OUTER$>. The browser closes <$OUTER$> before it.",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      },
+      "outer": {
+        "content": "$2"
+      }
+    }
+  },
+  "markupInTable": {
+    "message": "<$TAG$> is directly inside a table. The browser moves it in front of the table.",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      }
+    }
+  },
+  "markupTextInTable": {
+    "message": "Text is directly inside a table. The browser moves it in front of the table."
+  },
+  "markupOutsideTable": {
+    "message": "<$TAG$> is outside of a table. The browser ignores the tag.",
+    "placeholders": {
+      "tag": {
+        "content": "$1",
+        "example": "td"
+      }
+    }
+  },
+  "markupRowspan": {
+    "message": "Cells with a rowspan that goes past the last row."
+  },
+  "markupColspan": {
+    "message": "Cells with a colspan that goes past the last column."
+  },
+  "markupCellOverlap": {
+    "message": "Cells that cover other cells."
+  },
+  "markupUnevenRow": {
+    "message": "Rows that have more or fewer columns than the other rows."
+  },
+  "markupRowColumns": {
+    "message": "columns: $COUNT$ instead of $USUAL$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      },
+      "usual": {
+        "content": "$2",
+        "example": "4"
+      }
+    }
+  },
+  "markupQuote": {
+    "message": "<$TAG$> has a missing or an extra quote.",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      }
+    }
+  },
+  "markupOpenTag": {
+    "message": "The tag <$TAG$ does not end with \">\".",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      }
+    }
+  },
+  "markupNoSpace": {
+    "message": "<$TAG$> has no space between two attributes.",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      }
+    }
+  },
+  "markupDuplicateAttribute": {
+    "message": "<$TAG$> has the attribute \"$ATTRIBUTE$\" more than once. The browser uses the first one.",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      },
+      "attribute": {
+        "content": "$2"
+      }
+    }
+  },
+  "markupComment": {
+    "message": "A comment is not closed."
+  },
+  "markupDoctype": {
+    "message": "<!DOCTYPE html> is missing at the start."
+  },
+  "markupNested": {
+    "message": "<$TAG$> is not allowed inside <$OUTER$>.",
+    "placeholders": {
+      "tag": {
+        "content": "$1"
+      },
+      "outer": {
+        "content": "$2"
+      }
+    }
+  },
+  "markupNoSource": {
+    "message": "The source could not be loaded."
+  },
+  "markupNoSourceForm": {
+    "message": "The page is the result of a sent form, so PageBench does not load it again."
+  },
+  "markupNoSourceStatus": {
+    "message": "The server answered the second request with status $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "markupNoSourceRedirect": {
+    "message": "The server answered the second request with a different page."
+  },
+  "markupNoSourceSize": {
+    "message": "The source is too large."
+  },
+  "markupNoSourceType": {
+    "message": "The server did not send an HTML document."
+  },
+  "vitalsInspectFailed": {
+    "message": "Unable to inspect vitals"
+  },
+  "secCspNoScript": {
+    "message": "CSP is present but defines neither script-src nor default-src."
+  },
+  "secReferrerWeak": {
+    "message": "Weak policy \"$VAL$\" may leak full URLs.",
+    "placeholders": {
+      "val": {
+        "content": "$1",
+        "example": "unsafe-url"
+      }
+    }
+  },
+  "secCoopWeak": {
+    "message": "Set to \"$VAL$\" (does not isolate browsing context).",
+    "placeholders": {
+      "val": {
+        "content": "$1",
+        "example": "unsafe-none"
+      }
+    }
+  },
+  "cachePartialBadge": {
+    "message": "$COUNT$ checked",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "30"
+      }
+    }
+  },
+  "cacheTruncatedBuffer": {
+    "message": "Checked $COUNT$ largest assets ($SKIPPED$ failed HEAD, $OMITTED$ not checked; browser 250-entry resource buffer reached).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "30"
+      },
+      "skipped": {
+        "content": "$2",
+        "example": "2"
+      },
+      "omitted": {
+        "content": "$3",
+        "example": "15"
+      }
+    }
+  },
+  "cacheTruncatedNote": {
+    "message": "Checked $COUNT$ largest assets ($SKIPPED$ skipped HEAD, $OMITTED$ not checked).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "30"
+      },
+      "skipped": {
+        "content": "$2",
+        "example": "2"
+      },
+      "omitted": {
+        "content": "$3",
+        "example": "15"
+      }
+    }
+  },
+  "commonResourceBufferNote": {
+    "message": "Resource Timing buffer limit (250) reached. Some subresources may be missing."
+  },
+  "ccTruncatedNote": {
+    "message": "Scan capped at $COUNT$ text elements. Some elements on this page were not checked.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1200"
+      }
+    }
+  },
+  "ccNoneFoundPartial": {
+    "message": "No AA failures in scanned elements"
+  },
+  "cacheCompUnknown": {
+    "message": "Encoding ?"
+  },
+  "secPermWildcard": {
+    "message": "Permissions-Policy allows wildcard (*) without restricting features."
+  },
+  "techDetailFontCdn": {
+    "message": "Font CDN"
+  },
+  "techDetailAssetCdn": {
+    "message": "Asset CDN"
+  },
+  "pillNotChecked": {
+    "message": "$COUNT$ not checked",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "overlayUnscannedNote": {
+    "message": "$COUNT$ shadow root(s)/iframe(s) not checked ($NAMES$).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      },
+      "names": {
+        "content": "$2",
+        "example": "cookie-banner, iframe"
+      }
+    }
+  },
+  "overlayPendingNote": {
+    "message": "Not checked because still hidden: $COUNT$. Scroll through the page to show and check them.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "ccSkippedGradientNote": {
+    "message": "$COUNT$ gradient/pattern text element(s) skipped.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "touchExemptInlineCount": {
+    "message": "$COUNT$ inline",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "touchExemptSpacingCount": {
+    "message": "$COUNT$ spaced",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "touchExemptUaCountOne": {
+    "message": "$COUNT$ native control",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "touchExemptUaCountMany": {
+    "message": "$COUNT$ native controls",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "touchExemptBreakdown": {
+    "message": "Exempted per WCAG 2.5.8: $PARTS$.",
+    "placeholders": {
+      "parts": {
+        "content": "$1",
+        "example": "2 inline, 1 spaced"
+      }
+    }
+  },
+  "imgNotCheckedYet": {
+    "message": "Not checked yet"
+  },
+  "listCappedNote": {
+    "message": "The list shows the first $SHOWN$ of $TOTAL$ items.",
+    "placeholders": {
+      "shown": {
+        "content": "$1",
+        "example": "80"
+      },
+      "total": {
+        "content": "$2",
+        "example": "132"
+      }
+    }
+  },
+  "techDetailHeatmaps": {
+    "message": "Heatmaps"
+  },
+  "techDetailAnalytics": {
+    "message": "Analytics"
+  },
+  "techDetailCloudflareCdn": {
+    "message": "Cloudflare CDN"
+  },
+  "techDetailNpmCdn": {
+    "message": "npm CDN"
+  },
+  "techDetailGlobal": {
+    "message": "Global"
+  },
+  "techDetailGlobalFiber": {
+    "message": "Global / Fiber"
+  },
+  "techDetailAnimation": {
+    "message": "Animation"
+  },
+  "techDetailCfRay": {
+    "message": "CF-Ray present"
+  },
+  "vpLabel": {
+    "message": "Viewport"
+  },
+  "vpSelectAria": {
+    "message": "Viewport size preset"
+  },
+  "vpDefault": {
+    "message": "Default (Browser)"
+  },
+  "vpGroupPhones": {
+    "message": "Phones"
+  },
+  "vpGroupTablets": {
+    "message": "Tablets"
+  },
+  "vpGroupDesktop": {
+    "message": "Desktop"
+  },
+  "vpPhoneSm": {
+    "message": "Small phone (320 × 568)"
+  },
+  "vpPhoneCompact": {
+    "message": "Compact phone (375 × 667)"
+  },
+  "vpPhoneStd": {
+    "message": "Standard phone (390 × 844)"
+  },
+  "vpPhoneLg": {
+    "message": "Large phone (430 × 932)"
+  },
+  "vpTabletSm": {
+    "message": "Small tablet (768 × 1024)"
+  },
+  "vpTabletMd": {
+    "message": "Medium tablet (820 × 1180)"
+  },
+  "vpTabletLg": {
+    "message": "Large tablet (1024 × 1366)"
+  },
+  "vpDesktopSm": {
+    "message": "Small laptop (1280 × 800)"
+  },
+  "vpDesktopStd": {
+    "message": "Standard desktop (1440 × 900)"
+  },
+  "vpDesktopFhd": {
+    "message": "Full HD desktop (1920 × 1080)"
+  },
+  "vpDesktopWide": {
+    "message": "Wide desktop (2560 × 1440)"
+  },
+  "vpRotateTitle": {
+    "message": "Rotate orientation (swap width and height)"
+  },
+  "vpRotateAria": {
+    "message": "Rotate viewport orientation"
+  },
+  "vpReset": {
+    "message": "Reset"
+  },
+  "vpResetTitle": {
+    "message": "Reset viewport to browser default"
+  },
+  "vpAppliedStatus": {
+    "message": "Viewport set to $W$ × $H$.",
+    "placeholders": {
+      "w": {
+        "content": "$1",
+        "example": "390"
+      },
+      "h": {
+        "content": "$2",
+        "example": "844"
+      }
+    }
+  },
+  "vpResetStatus": {
+    "message": "Viewport reset to browser default."
+  },
+  "vpApplyError": {
+    "message": "Could not update viewport preview."
+  },
+  "vpIncognito": {
+    "message": "Not available in incognito windows"
+  },
+  "vpPreviewTitle": {
+    "message": "Viewport Preview | PageBench"
+  },
+  "vpExitPreview": {
+    "message": "Exit Preview"
+  },
+  "vpPreviewBanner": {
+    "message": "Viewport Preview is active. It changes only the page size and does not emulate a device. Audits describe the page in the preview frame. The Magnifier and the JS toggle work only on the live page."
+  },
+  "vpCustom": {
+    "message": "Custom size"
+  },
+  "vpWidthAria": {
+    "message": "Viewport width in pixels"
+  },
+  "vpHeightAria": {
+    "message": "Viewport height in pixels"
+  },
+  "vpFitHeight": {
+    "message": "Fit height"
+  },
+  "vpFitHeightTitle": {
+    "message": "Scale the frame so that its full height is visible"
+  },
+  "vpNoEmulation": {
+    "message": "No device emulation"
+  },
+  "vpNoEmulationTitle": {
+    "message": "The preview changes only the size of the page. Touch input, pixel ratio, user agent and mobile browser behavior stay those of this browser."
+  },
+  "vpNoticeNoTag": {
+    "message": "This page has no viewport tag."
+  },
+  "vpNoticeOtherWidth": {
+    "message": "With its viewport tag, this page does not use the device width."
+  },
+  "vpNoticeShownWidth": {
+    "message": "It is shown $WIDTH$ px wide, as on real phones and tablets.",
+    "placeholders": {
+      "width": {
+        "content": "$1",
+        "example": "980"
+      }
+    }
+  },
+  "vpNoticeRealWidth": {
+    "message": "Real phones and tablets show it $WIDTH$ px wide.",
+    "placeholders": {
+      "width": {
+        "content": "$1",
+        "example": "980"
+      }
+    }
+  },
+  "vpNoticeShowWidth": {
+    "message": "Show $WIDTH$ px wide",
+    "placeholders": {
+      "width": {
+        "content": "$1",
+        "example": "390"
+      }
+    }
+  },
+  "vpNoticeJs": {
+    "message": "JavaScript is off for this site, but Chrome still runs it in the preview."
+  },
+  "vitalsPreviewNote": {
+    "message": "Measured in the preview frame on this computer. A real device gives different values."
+  },
+  "vpReloadTitle": {
+    "message": "Reload the page in the preview"
+  },
+  "vpExitTitle": {
+    "message": "Exit preview and return to the live page"
+  },
+  "vpScreenshot": {
+    "message": "Screenshot"
+  },
+  "vpScreenshotTitle": {
+    "message": "Screenshot at full size, without the device frame: $AREA$, $OUTPUT$",
+    "placeholders": {
+      "area": {
+        "content": "$1",
+        "example": "Full page"
+      },
+      "output": {
+        "content": "$2",
+        "example": "Copy to clipboard"
+      }
+    }
+  },
+  "vpScreenshotSaved": {
+    "message": "✓ Screenshot saved"
+  },
+  "vpScreenshotFailed": {
+    "message": "Screenshot failed. Keep this tab open and try again."
+  },
+  "vpScreenshotCopied": {
+    "message": "✓ Screenshot copied"
+  },
+  "vpShotOptions": {
+    "message": "Screenshot options"
+  },
+  "vpShotArea": {
+    "message": "Area"
+  },
+  "vpShotVisible": {
+    "message": "Visible area"
+  },
+  "vpShotFull": {
+    "message": "Full page"
+  },
+  "vpShotSelect": {
+    "message": "Select area"
+  },
+  "vpShotOutput": {
+    "message": "Output"
+  },
+  "vpShotCopy": {
+    "message": "Copy to clipboard"
+  },
+  "vpShotSave": {
+    "message": "Save as PNG file"
+  },
+  "vpShotCancel": {
+    "message": "Cancel (Esc)"
+  },
+  "vpShotSelectHint": {
+    "message": "Drag a box over the page to take a screenshot"
+  },
+  "vpShotSelectAria": {
+    "message": "Select an area of the page. Arrow keys move the box, Shift and arrow keys change its size, Enter takes the screenshot."
+  },
+  "vpShotProgress": {
+    "message": "Screenshot of the full page: $PERCENT$%",
+    "placeholders": {
+      "percent": {
+        "content": "$1",
+        "example": "45"
+      }
+    }
+  },
+  "vpShotCopyFailed": {
+    "message": "The screenshot could not be copied."
+  },
+  "vpShotCut": {
+    "message": "The page is too long, so its end is missing."
+  },
+  "vpBreakpoints": {
+    "message": "Breakpoints"
+  },
+  "vpBreakpointsTitle": {
+    "message": "Widths at which the CSS of the page changes the layout"
+  },
+  "vpBpBelow": {
+    "message": "Below"
+  },
+  "vpBpFrom": {
+    "message": "From"
+  },
+  "vpBpRules": {
+    "message": "CSS rules"
+  },
+  "vpBpLoading": {
+    "message": "Reading the stylesheets…"
+  },
+  "vpBpNone": {
+    "message": "The CSS of this page has no breakpoints."
+  },
+  "vpBpFailed": {
+    "message": "The stylesheets could not be read."
+  },
+  "vpBpIncomplete": {
+    "message": "Some stylesheets could not be read, so breakpoints can be missing."
+  },
+  "vpBpContainers": {
+    "message": "Container queries: $COUNT$. They depend on the width of elements, not of the page.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "vpBpSetWidth": {
+    "message": "Set the width to $WIDTH$ px",
+    "placeholders": {
+      "width": {
+        "content": "$1",
+        "example": "768"
+      }
+    }
+  },
+  "vpBpRangeFirst": {
+    "message": "Current range: up to $TO$ px",
+    "placeholders": {
+      "to": {
+        "content": "$1",
+        "example": "991"
+      }
+    }
+  },
+  "vpBpRangeLast": {
+    "message": "Current range: from $FROM$ px",
+    "placeholders": {
+      "from": {
+        "content": "$1",
+        "example": "768"
+      }
+    }
+  },
+  "vpBpRange": {
+    "message": "Current range: $FROM$ to $TO$ px",
+    "placeholders": {
+      "from": {
+        "content": "$1",
+        "example": "768"
+      },
+      "to": {
+        "content": "$2",
+        "example": "991"
+      }
+    }
+  },
+  "labelNoAlt": {
+    "message": "No alt"
+  },
+  "labelDistorted": {
+    "message": "Distorted"
+  },
+  "labelUpscaled": {
+    "message": "Upscaled"
+  },
+  "labelOversized": {
+    "message": "Oversized"
+  },
+  "labelBroken": {
+    "message": "Broken"
+  },
+  "labelLazyFirstView": {
+    "message": "Lazy in first view"
+  },
+  "labelWrongSizes": {
+    "message": "Wrong sizes"
+  },
+  "labelNoDimensions": {
+    "message": "No dimensions"
+  },
+  "labelNotLazy": {
+    "message": "Not lazy"
+  },
+  "labelMissingText": {
+    "message": "Missing text"
+  },
+  "labelTitleOnly": {
+    "message": "title-only"
+  },
+  "labelStubLink": {
+    "message": "Stub link"
+  },
+  "labelBrokenAnchor": {
+    "message": "Broken #anchor"
+  },
+  "labelDupText": {
+    "message": "Dup text"
+  },
+  "labelVagueText": {
+    "message": "Vague text"
+  },
+  "labelLabelDiffers": {
+    "message": "Label differs from text"
+  },
+  "labelInsecureHttp": {
+    "message": "Insecure http"
+  },
+  "labelInternal": {
+    "message": "internal"
+  },
+  "labelExternal": {
+    "message": "external"
+  },
+  "labelAnchor": {
+    "message": "anchor"
+  },
+  "labelStub": {
+    "message": "stub"
+  },
+  "labelMissingLabel": {
+    "message": "Missing label"
+  },
+  "labelDuplicateId": {
+    "message": "Duplicate id"
+  },
+  "labelTitleOnlyLabel": {
+    "message": "title-only label"
+  },
+  "labelPlaceholderOnlyLabel": {
+    "message": "placeholder-only label"
+  },
+  "labelNoAutocomplete": {
+    "message": "No autocomplete"
+  },
+  "labelUnknownAutocomplete": {
+    "message": "Unknown autocomplete"
+  },
+  "labelUnnamedGroup": {
+    "message": "Group without a name"
+  },
+  "labelNoNameAttribute": {
+    "message": "No name attribute"
+  },
+  "labelFileNotSent": {
+    "message": "File is not sent"
+  },
+  "labelPasswordInUrl": {
+    "message": "Password in the URL"
+  },
+  "labelEmpty": {
+    "message": "Empty"
+  },
+  "labelAriaHiddenFocusable": {
+    "message": "aria-hidden focusable"
+  },
+  "labelHiddenUntilFocus": {
+    "message": "Hidden until focus"
+  },
+  "labelInvisible": {
+    "message": "invisible"
+  },
+  "labelNoName": {
+    "message": "No name"
+  },
+  "labelSkippedHeading": {
+    "message": "Skipped h$PREV$→h$CURR$",
+    "placeholders": {
+      "prev": {
+        "content": "$1",
+        "example": "2"
+      },
+      "curr": {
+        "content": "$2",
+        "example": "4"
+      }
+    }
+  },
+  "labelMultipleH1": {
+    "message": "Multiple h1 ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "labelRedundantRole": {
+    "message": "Redundant role"
+  },
+  "labelMultipleMain": {
+    "message": "Multiple main"
+  },
+  "labelUnlabeledDup": {
+    "message": "Unlabeled dup"
+  },
+  "labelDupLabel": {
+    "message": "Dup label"
+  },
+  "labelClipped": {
+    "message": "clipped"
+  },
+  "labelContainer": {
+    "message": "container"
+  },
+  "labelCutText": {
+    "message": "text cut off"
+  },
+  "labelStickyBroken": {
+    "message": "sticky has no effect"
+  },
+  "labelStickyNoInset": {
+    "message": "no top or bottom"
+  },
+  "labelStickyOverflow": {
+    "message": "overflow of $ELEMENT$",
+    "placeholders": {
+      "element": {
+        "content": "$1",
+        "example": "div.page"
+      }
+    }
+  },
+  "labelCutAmount": {
+    "message": "+$PIXELS$px text",
+    "placeholders": {
+      "pixels": {
+        "content": "$1",
+        "example": "24"
+      }
+    }
+  },
+  "labelOverRight": {
+    "message": "+$PX$px right",
+    "placeholders": {
+      "px": {
+        "content": "$1",
+        "example": "24"
+      }
+    }
+  },
+  "labelOverLeft": {
+    "message": "+$PX$px left",
+    "placeholders": {
+      "px": {
+        "content": "$1",
+        "example": "24"
+      }
+    }
+  },
+  "labelOverScroll": {
+    "message": "+$PX$px scroll",
+    "placeholders": {
+      "px": {
+        "content": "$1",
+        "example": "24"
+      }
+    }
+  },
+  "cacheCatData": {
+    "message": "Data"
+  },
+  "vpFrameTitle": {
+    "message": "Responsive viewport preview"
+  },
+  "formUnnamed": {
+    "message": "(unnamed)"
+  },
+  "formEmptyLabel": {
+    "message": "(empty label)"
+  },
+  "commonNoCookieStore": {
+    "message": "The cookies of this tab are not readable."
+  },
+  "commonServiceWorker": {
+    "message": "service worker"
+  },
+  "reqWorkerCount": {
+    "message": "$COUNT$ from service worker",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "plMetaWorker": {
+    "message": "Service worker: $BYTES$ ($COUNT$)",
+    "placeholders": {
+      "bytes": {
+        "content": "$1",
+        "example": "120 KB"
+      },
+      "count": {
+        "content": "$2",
+        "example": "4"
+      }
+    }
+  },
+  "plLegendWorker": {
+    "message": "Service worker $PCT$%",
+    "placeholders": {
+      "pct": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "plWorkerTooltip": {
+    "message": "The service worker of the page sent these files. Chrome does not show if they came from its cache or from the network."
+  },
+  "vitalsBackgroundNote": {
+    "message": "This tab was in the background while the page loaded, so LCP and FCP have no useful value. Reload the page in the foreground to measure them."
+  },
+  "colorsNoVarMatches": {
+    "message": "No matching variables."
+  },
+  "ovCauseNotFound": {
+    "message": "Cause of the overflow not found"
+  },
+  "ovCauseNotFoundDetail": {
+    "message": "The page scrolls $PX$px sideways, but no visible element explains it. Check hidden elements in DevTools.",
+    "placeholders": {
+      "px": {
+        "content": "$1",
+        "example": "24"
+      }
+    }
+  },
+  "notHtmlBanner": {
+    "message": "This file is not an HTML page. Page overlays, quick toggles, and the Viewport Preview are not available here."
+  },
+  "resetCookieScopeHint": {
+    "message": "Cookies include those that the site shares with its parent domain and with other ports of the same host."
+  },
+  "browserSubmit": {
+    "message": "Submit"
+  },
+  "browserReset": {
+    "message": "Reset"
+  },
+  "overlayClose": {
+    "message": "Close $TOOL$",
+    "placeholders": {
+      "tool": {
+        "content": "$1",
+        "example": "Box Model"
+      }
+    }
+  },
+  "ariaRedundantTitle": {
+    "message": "Redundant role=\"$ROLE$\" on <$TAG$>",
+    "placeholders": {
+      "role": {
+        "content": "$1",
+        "example": "navigation"
+      },
+      "tag": {
+        "content": "$2",
+        "example": "nav"
+      }
+    }
+  },
+  "hudHoverElement": {
+    "message": "Hover element"
+  },
+  "boxTransformed": {
+    "message": "$SIZE$ px (transformed)",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "120 × 80"
+      }
+    }
+  },
+  "cardRendered": {
+    "message": "Rendered"
+  },
+  "boxColumnsOne": {
+    "message": "$COUNT$ col",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "boxColumnsMany": {
+    "message": "$COUNT$ cols",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "cardFont": {
+    "message": "Font"
+  },
+  "hudContrast": {
+    "message": "Contrast"
+  },
+  "hudHoverText": {
+    "message": "Hover text"
+  },
+  "ccPatternFill": {
+    "message": "Gradient / pattern fill"
+  },
+  "ccAaaPass": {
+    "message": "AAA Pass"
+  },
+  "ccAaaFail": {
+    "message": "AAA Fail"
+  },
+  "cardBackground": {
+    "message": "Background"
+  },
+  "ccLarge": {
+    "message": "Large"
+  },
+  "ccRequired": {
+    "message": "Required"
+  },
+  "ccPassesAa": {
+    "message": "Passes AA"
+  },
+  "ccOverImage": {
+    "message": "Over an image, gradient or overlay. The actual ratio may differ."
+  },
+  "formWrappingLabel": {
+    "message": "wrapping <label>"
+  },
+  "formButtonContent": {
+    "message": "button content"
+  },
+  "formDefaultText": {
+    "message": "default"
+  },
+  "formSelf": {
+    "message": "(self)"
+  },
+  "formValidName": {
+    "message": "Valid name"
+  },
+  "formValidLabel": {
+    "message": "Valid label"
+  },
+  "cardMissing": {
+    "message": "Missing!"
+  },
+  "cardVia": {
+    "message": "via $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1",
+        "example": "aria-label"
+      }
+    }
+  },
+  "cardViaWeak": {
+    "message": "via $SOURCE$ (weak)",
+    "placeholders": {
+      "source": {
+        "content": "$1",
+        "example": "title"
+      }
+    }
+  },
+  "formDuplicate": {
+    "message": "Duplicate!"
+  },
+  "formMissingRecommended": {
+    "message": "Missing (recommended)"
+  },
+  "formOverrides": {
+    "message": "Overrides"
+  },
+  "formConstraints": {
+    "message": "Constraints"
+  },
+  "formInvalid": {
+    "message": "Invalid"
+  },
+  "formState": {
+    "message": "State"
+  },
+  "hudColumns": {
+    "message": "$COUNT$ columns",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "hudHeadingsOne": {
+    "message": "$COUNT$ heading",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "hudHeadingsMany": {
+    "message": "$COUNT$ headings",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "hudFocus": {
+    "message": "$COUNT$ focus",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "24"
+      }
+    }
+  },
+  "htmlMoreNodes": {
+    "message": "$COUNT$ more line(s)/node(s)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "8"
+      }
+    }
+  },
+  "htmlFewerParents": {
+    "message": "Decrease parent levels"
+  },
+  "htmlFewerParentsKey": {
+    "message": "Fewer parent levels (-)"
+  },
+  "htmlMoreParents": {
+    "message": "Increase parent levels"
+  },
+  "htmlMoreParentsKey": {
+    "message": "More parent levels (+)"
+  },
+  "htmlParentsOne": {
+    "message": "+$COUNT$ parent",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "htmlParentsMany": {
+    "message": "+$COUNT$ parents",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "htmlKeys": {
+    "message": "+ / - parents · C copy HTML · S copy selector (click page first)"
+  },
+  "cardCopyFailed": {
+    "message": "Copy failed"
+  },
+  "htmlCopied": {
+    "message": "HTML copied"
+  },
+  "htmlSelectorCopied": {
+    "message": "Selector copied"
+  },
+  "linksContent": {
+    "message": "content"
+  },
+  "linksInternal": {
+    "message": "Internal"
+  },
+  "linksAnchor": {
+    "message": "Anchor"
+  },
+  "linksStub": {
+    "message": "Stub"
+  },
+  "linksHidden": {
+    "message": "Hidden from screen readers"
+  },
+  "linksDefaultName": {
+    "message": "(default filename)"
+  },
+  "magAaLarge": {
+    "message": "AA large"
+  },
+  "magGrid": {
+    "message": "Grid"
+  },
+  "magToggleGrid": {
+    "message": "Toggle pixel grid"
+  },
+  "magToggleGridKey": {
+    "message": "Toggle pixel grid (G)"
+  },
+  "magZoomOut": {
+    "message": "Zoom out"
+  },
+  "magZoomOutKey": {
+    "message": "Zoom out (-)"
+  },
+  "magZoomIn": {
+    "message": "Zoom in"
+  },
+  "magZoomInKey": {
+    "message": "Zoom in (+)"
+  },
+  "magRefresh": {
+    "message": "Refresh snapshot"
+  },
+  "magRefreshKey": {
+    "message": "Refresh snapshot (R)"
+  },
+  "magCaptureFailed": {
+    "message": "Capture failed"
+  },
+  "magCaptureUnavailable": {
+    "message": "Capture unavailable"
+  },
+  "measurePin": {
+    "message": "PIN $SIZE$",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "120×80"
+      }
+    }
+  },
+  "measureStart": {
+    "message": "Click an element to pin & measure"
+  },
+  "measurePinned": {
+    "message": "Pinned $ELEMENT$ · hover to measure · Esc unpins",
+    "placeholders": {
+      "element": {
+        "content": "$1",
+        "example": "div.card"
+      }
+    }
+  },
+  "hudCutText": {
+    "message": "$COUNT$ text cut off",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "hudFirstMarked": {
+    "message": "first $COUNT$ marked",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "100"
+      }
+    }
+  },
+  "hudPageOver": {
+    "message": "+$PX$px page ($COUNT$ culprits)",
+    "placeholders": {
+      "px": {
+        "content": "$1",
+        "example": "120"
+      },
+      "count": {
+        "content": "$2",
+        "example": "2"
+      }
+    }
+  },
+  "hudElementsOne": {
+    "message": "$COUNT$ element",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "hudElementsMany": {
+    "message": "$COUNT$ elements",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "hudNoOverflow": {
+    "message": "None ($COUNT$ scroll/clip)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "ziIndividualTransform": {
+    "message": "transform (individual)"
+  },
+  "placeholderNoAlt": {
+    "message": "no alt"
+  },
+  "imgNoSrc": {
+    "message": "(no src)"
+  },
+  "imgBlob": {
+    "message": "blob image"
+  },
+  "imgInline": {
+    "message": "Inline (data URI)"
+  },
+  "imgInMemory": {
+    "message": "In-memory (blob)"
+  },
+  "imgCache304": {
+    "message": "Yes (revalidated 304)"
+  },
+  "imgCacheBrowser": {
+    "message": "Yes (browser cache)"
+  },
+  "imgCacheRevalidated": {
+    "message": "Yes (revalidated)"
+  },
+  "imgCacheNo": {
+    "message": "No (network)"
+  },
+  "imgCacheCrossOrigin": {
+    "message": "Unknown (cross-origin)"
+  },
+  "imgLazyClass": {
+    "message": "lazy class"
+  },
+  "imgVector": {
+    "message": "Vector (SVG)"
+  },
+  "imgDeferred": {
+    "message": "Lazy (deferred)"
+  },
+  "imgTiled": {
+    "message": "Tiled pattern"
+  },
+  "imgSprite": {
+    "message": "CSS sprite"
+  },
+  "cardLoading": {
+    "message": "Loading…"
+  },
+  "cardUnavailable": {
+    "message": "Unavailable"
+  },
+  "imgHidden": {
+    "message": "Hidden"
+  },
+  "hudHoverImage": {
+    "message": "Hover image or bg"
+  },
+  "imgLayerCount": {
+    "message": "Layer 1 of $COUNT$ background images",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "imgLayers": {
+    "message": "Layers"
+  },
+  "imgSizeCache": {
+    "message": "cache"
+  },
+  "imgSizeEncoded": {
+    "message": "encoded"
+  },
+  "imgSizeTransfer": {
+    "message": "transfer"
+  },
+  "imgSizeDecoded": {
+    "message": "decoded"
+  },
+  "imgFileSize": {
+    "message": "File size"
+  },
+  "imgExtrinsicRow": {
+    "message": "Extrinsic"
+  },
+  "imgRendered": {
+    "message": "rendered"
+  },
+  "imgIntrinsicRow": {
+    "message": "Intrinsic"
+  },
+  "imgActual": {
+    "message": "actual"
+  },
+  "imgAspectDistorted": {
+    "message": "Aspect distorted"
+  },
+  "imgResolution": {
+    "message": "Resolution"
+  },
+  "imgDefaultEager": {
+    "message": "default (eager)"
+  },
+  "imgBgNotLazy": {
+    "message": "Not lazy (CSS bg)"
+  },
+  "imgLoadingRow": {
+    "message": "Loading"
+  },
+  "imgHints": {
+    "message": "Hints"
+  },
+  "imgFixedSrc": {
+    "message": "Fixed src"
+  },
+  "imgAltMissing": {
+    "message": "Missing alt!"
+  },
+  "imgDecorative": {
+    "message": "Decorative (alt=\"\")"
+  },
+  "imgAltText": {
+    "message": "Alt text"
+  },
+  "imgCssProps": {
+    "message": "CSS props"
+  },
+  "imgNoTitle": {
+    "message": "None"
+  },
+  "imgEmptyTitle": {
+    "message": "Empty (title=\"\")"
+  },
+  "imgTitle": {
+    "message": "Title"
+  }
+}

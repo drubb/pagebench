@@ -1,0 +1,85 @@
+# Release packages
+dist/
+*.zip
+*.crx
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs & editors
+.vscode/
+.idea/
+.openidea/
+.zed/
+.fleet/
+.settings/
+.project
+.classpath
+.history/
+*.iml
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# AI agents (only AGENTS.md and .agents/ are tracked)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+GEMINI.md
+.gemini/
+.antigravity/
+.cursor/
+.cursorrules
+.cursorignore
+.cursorindexingignore
+.windsurf/
+.windsurfrules
+.codeium/
+.junie/
+.aiignore
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+.cline/
+.clinerules
+.clinerules/
+.roo/
+.roorules
+.kilocode/
+.kilocoderules
+.continue/
+.continuerules
+.codex/
+.amazonq/
+.kiro/
+.trae/
+.augment/
+.augment-guidelines
+.goose/
+.goosehints
+.opencode/
+OPENCODE.md
+.aider*
+.mcp.json
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# Node (if used later for optional tooling)
+node_modules/
+
+# Test artifacts
+test-results/
+playwright-report/
+blob-report/
+
+# Store marketing assets (optional local drafts)
+store-assets/

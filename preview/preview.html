@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="vpPreviewTitle">Viewport Preview | PageBench</title>
+    <link rel="stylesheet" href="preview.css" />
+  </head>
+  <body>
+    <header class="preview-toolbar">
+      <div class="toolbar-left">
+        <img src="../icons/icon-48.png" alt="" width="20" height="20" class="brand-icon" />
+        <span class="toolbar-title" data-i18n="vpLabel">Viewport</span>
+        <select
+          id="vp-select"
+          class="toolbar-select"
+          aria-label="Viewport size preset"
+          data-i18n-aria-label="vpSelectAria"
+        >
+          <optgroup label="Phones" data-i18n-label="vpGroupPhones">
+            <option value="phone-sm" data-i18n="vpPhoneSm">Small phone (320 × 568)</option>
+            <option value="phone-compact" data-i18n="vpPhoneCompact">Compact phone (375 × 667)</option>
+            <option value="phone-std" data-i18n="vpPhoneStd">Standard phone (390 × 844)</option>
+            <option value="phone-lg" data-i18n="vpPhoneLg">Large phone (430 × 932)</option>
+          </optgroup>
+          <optgroup label="Tablets" data-i18n-label="vpGroupTablets">
+            <option value="tablet-sm" data-i18n="vpTabletSm">Small tablet (768 × 1024)</option>
+            <option value="tablet-md" data-i18n="vpTabletMd">Medium tablet (820 × 1180)</option>
+            <option value="tablet-lg" data-i18n="vpTabletLg">Large tablet (1024 × 1366)</option>
+          </optgroup>
+          <optgroup label="Desktop" data-i18n-label="vpGroupDesktop">
+            <option value="desktop-sm" data-i18n="vpDesktopSm">Small laptop (1280 × 800)</option>
+            <option value="desktop-std" data-i18n="vpDesktopStd">Standard desktop (1440 × 900)</option>
+            <option value="desktop-fhd" data-i18n="vpDesktopFhd">Full HD desktop (1920 × 1080)</option>
+            <option value="desktop-wide" data-i18n="vpDesktopWide">Wide desktop (2560 × 1440)</option>
+          </optgroup>
+          <option value="custom" data-i18n="vpCustom">Custom size</option>
+        </select>
+        <span class="size-inputs">
+          <input
+            type="number"
+            id="vp-width"
+            class="size-input"
+            min="200"
+            max="4000"
+            step="1"
+            aria-label="Viewport width in pixels"
+            data-i18n-aria-label="vpWidthAria"
+          />
+          <span aria-hidden="true">×</span>
+          <input
+            type="number"
+            id="vp-height"
+            class="size-input"
+            min="200"
+            max="4000"
+            step="1"
+            aria-label="Viewport height in pixels"
+            data-i18n-aria-label="vpHeightAria"
+          />
+        </span>
+        <button
+          type="button"
+          id="btn-breakpoints"
+          class="toolbar-btn"
+          popovertarget="breakpoints"
+          title="Widths at which the CSS of the page changes the layout"
+          data-i18n-title="vpBreakpointsTitle"
+        >
+          <svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4v16M8 8l-4 4 4 4M16 8l4 4-4 4" />
+          </svg>
+          <span class="btn-label" data-i18n="vpBreakpoints">Breakpoints</span>
+        </button>
+        <div id="breakpoints" class="toolbar-panel bp-panel" popover role="group" aria-labelledby="btn-breakpoints">
+          <p id="bp-status" class="bp-status" role="status"></p>
+          <table id="bp-table" class="bp-table" hidden>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="vpBpBelow">Below</th>
+                <th scope="col" data-i18n="vpBpFrom">From</th>
+                <th scope="col" data-i18n="vpBpRules">CSS rules</th>
+              </tr>
+            </thead>
+            <tbody id="bp-rows"></tbody>
+          </table>
+          <p id="bp-note" class="bp-note" hidden></p>
+        </div>
+        <button
+          type="button"
+          id="btn-rotate"
+          class="toolbar-btn"
+          aria-pressed="false"
+          title="Rotate orientation (swap width and height)"
+          aria-label="Rotate viewport orientation"
+          data-i18n-title="vpRotateTitle"
+          data-i18n-aria-label="vpRotateAria"
+        >⇄</button>
+        <button
+          type="button"
+          id="btn-fit"
+          class="toolbar-btn"
+          aria-pressed="false"
+          title="Scale the frame so that its full height is visible"
+          data-i18n-title="vpFitHeightTitle"
+        >
+          <svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 3h14M5 21h14M12 7v10M9 10l3-3 3 3M9 14l3 3 3-3" />
+          </svg>
+          <span class="btn-label" data-i18n="vpFitHeight">Fit height</span>
+        </button>
+        <span id="scale-readout" class="scale-readout"></span>
+        <span
+          class="emulation-note"
+          title="The preview changes only the size of the page. Touch input, pixel ratio, user agent and mobile browser behavior stay those of this browser."
+          data-i18n="vpNoEmulation"
+          data-i18n-title="vpNoEmulationTitle"
+        >No device emulation</span>
+      </div>
+
+      <div class="toolbar-right">
+        <span id="url-pill" class="url-pill"></span>
+        <div class="split-btn">
+          <button type="button" id="btn-screenshot" class="toolbar-btn">
+            <svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 8h3l2-3h6l2 3h3v11H4z" /><circle cx="12" cy="13" r="3.5" />
+            </svg>
+            <span class="btn-label" data-i18n="vpScreenshot">Screenshot</span>
+          </button>
+          <button
+            type="button"
+            id="btn-shot-options"
+            class="toolbar-btn split-arrow"
+            popovertarget="shot-options"
+            title="Screenshot options"
+            aria-label="Screenshot options"
+            data-i18n-title="vpShotOptions"
+            data-i18n-aria-label="vpShotOptions"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+        </div>
+        <form id="shot-options" class="toolbar-panel shot-panel" popover aria-label="Screenshot options" data-i18n-aria-label="vpShotOptions">
+          <fieldset>
+            <legend data-i18n="vpShotArea">Area</legend>
+            <label><input type="radio" name="area" value="visible" checked /><span data-i18n="vpShotVisible">Visible area</span></label>
+            <label><input type="radio" name="area" value="full" /><span data-i18n="vpShotFull">Full page</span></label>
+            <label><input type="radio" name="area" value="select" /><span data-i18n="vpShotSelect">Select area</span></label>
+          </fieldset>
+          <fieldset>
+            <legend data-i18n="vpShotOutput">Output</legend>
+            <label><input type="radio" name="output" value="copy" checked /><span data-i18n="vpShotCopy">Copy to clipboard</span></label>
+            <label><input type="radio" name="output" value="save" /><span data-i18n="vpShotSave">Save as PNG file</span></label>
+          </fieldset>
+        </form>
+        <button
+          type="button"
+          id="btn-reload"
+          class="toolbar-btn"
+          title="Reload the page in the preview"
+          aria-label="Reload the page in the preview"
+          data-i18n-title="vpReloadTitle"
+          data-i18n-aria-label="vpReloadTitle"
+        >
+          <svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5" />
+          </svg>
+          <span class="btn-label" data-i18n="btnReload">↻ Reload</span>
+        </button>
+        <button
+          type="button"
+          id="btn-exit"
+          class="toolbar-btn toolbar-btn-primary"
+          title="Exit preview and return to the live page"
+          data-i18n-title="vpExitTitle"
+        >
+          <svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+          <span class="btn-label" data-i18n="vpExitPreview">Exit Preview</span>
+        </button>
+      </div>
+
+      <div id="task-bar" class="task-bar" hidden>
+        <span id="task-text"></span>
+        <button type="button" id="btn-cancel" class="toolbar-btn" aria-describedby="task-text" data-i18n="vpShotCancel">Cancel (Esc)</button>
+      </div>
+    </header>
+
+    <div class="preview-notices" role="status">
+      <p id="notice-viewport-tag" class="preview-notice" hidden>
+        <span id="viewport-tag-text"></span>
+        <button type="button" id="btn-layout-width" class="notice-btn"></button>
+      </p>
+      <p id="notice-js" class="preview-notice" data-i18n="vpNoticeJs" hidden>
+        JavaScript is off for this site, but Chrome still runs it in the preview.
+      </p>
+    </div>
+
+    <main id="canvas" class="preview-canvas">
+      <div id="stage" class="device-stage">
+        <div id="bezel" class="device-bezel" data-device="phone" data-rotated="false">
+          <div class="bezel-chrome" aria-hidden="true">
+            <span class="bezel-speaker"></span>
+            <span class="bezel-camera"></span>
+          </div>
+          <div id="screen" class="viewport-screen">
+            <div id="page-layer" class="page-layer">
+              <iframe id="preview-frame" title="Responsive viewport preview" data-i18n-title="vpFrameTitle"></iframe>
+              <div
+                id="select-layer"
+                class="select-layer"
+                role="application"
+                aria-label="Select an area of the page. Arrow keys move the box, Shift and arrow keys change its size, Enter takes the screenshot."
+                data-i18n-aria-label="vpShotSelectAria"
+                hidden
+              >
+                <div id="select-box" class="select-box" hidden>
+                  <span id="select-size" class="select-size" aria-live="polite"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bezel-chin" aria-hidden="true">
+            <span class="bezel-home-bar"></span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div class="notice-layer" role="status">
+      <p id="notice-screenshot" class="notice" hidden></p>
+      <button type="button" id="btn-save-copy" class="toolbar-btn" data-i18n="vpShotSave" hidden>Save as PNG file</button>
+    </div>
+
+    <script type="module" src="preview.js"></script>
+  </body>
+</html>

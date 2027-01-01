@@ -1,0 +1,2178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="extShortName">PageBench</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body data-view="dashboard">
+    <!-- Dashboard View -->
+    <div id="view-dashboard" class="view">
+      <header class="app-header">
+        <div class="title-row">
+          <div class="brand">
+            <img src="../icons/icon-48.png" alt="" width="22" height="22" class="brand-icon" />
+            <div class="brand-title">
+              <h1 data-i18n="extShortName">PageBench</h1>
+              <span id="app-version" class="app-version" hidden></span>
+            </div>
+          </div>
+          <div class="title-end">
+            <span id="host-pill" class="host-pill" hidden></span>
+            <a id="repo-link" class="repo-link" href="https://github.com/drubb/pagebench" target="_blank" rel="noopener noreferrer" title="PageBench on GitHub" data-i18n-title="repoLink">
+              <span class="visually-hidden" data-i18n="repoLink">PageBench on GitHub</span>
+              <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="tab-bar" role="tablist" aria-label="Tool categories" data-i18n-aria-label="tabCategoriesAria">
+          <button
+            type="button"
+            id="dash-tab-audits"
+            class="tab-btn is-active"
+            data-dash-tab="audits"
+            role="tab"
+            aria-selected="true"
+            aria-controls="dash-panel-audits"
+          >
+            <span data-i18n="tabAudits">Inspectors &amp; Audits</span>
+            <span class="tab-count">14</span>
+          </button>
+          <button
+            type="button"
+            id="dash-tab-overlays"
+            class="tab-btn"
+            data-dash-tab="overlays"
+            role="tab"
+            aria-selected="false"
+            aria-controls="dash-panel-overlays"
+          >
+            <span data-i18n="tabOverlays">Page Overlays</span>
+            <span id="dash-overlay-dot" class="tab-active-dot" hidden aria-hidden="true"></span>
+            <span class="tab-count">14</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content">
+        <p id="restricted-banner" class="notice-banner" data-i18n="restrictedBanner" hidden>
+          Page overlays aren't available on browser internal, local file, Chrome Web Store, or extension pages.
+        </p>
+        <p id="preview-banner" class="notice-banner notice-banner-info" data-i18n="vpPreviewBanner" hidden>
+          Viewport Preview is active. It changes only the page size and does not emulate a device. Audits describe the page in the preview frame. The Magnifier and the JS toggle work only on the live page.
+        </p>
+
+        <!-- Tab 1: Inspectors & Audits -->
+        <section id="dash-panel-audits" role="tabpanel" aria-labelledby="dash-tab-audits">
+          <ul class="tool-grid">
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="a11y">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-teal" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="5" r="2" />
+                      <path d="M5 9h14M12 9v5M9 20l3-6 3 6" />
+                    </svg>
+                  </span>
+                  <span id="a11y-status-pill" class="badge badge-muted" data-i18n="badgeAudit">Audit</span>
+                </span>
+                <span class="tool-name" data-i18n="toolA11yName">Accessibility Audit</span>
+                <span class="tool-desc" data-i18n="toolA11yDesc">20 WCAG &amp; semantic HTML checks</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="caching">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-cyan" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                      <path d="m3.3 7 8.7 5 8.7-5M12 22V12" />
+                    </svg>
+                  </span>
+                  <span id="cache-status-pill" class="badge badge-muted" data-i18n="badgeAudit">Audit</span>
+                </span>
+                <span class="tool-name" data-i18n="toolCachingName">Caching &amp; Compression</span>
+                <span class="tool-desc" data-i18n="toolCachingDesc">Cache-Control, ETag &amp; br/gzip</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="colors">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-rose" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9" />
+                      <circle cx="9" cy="10" r="1.2" fill="currentColor" stroke="none" />
+                      <circle cx="15" cy="10" r="1.2" fill="currentColor" stroke="none" />
+                      <circle cx="12" cy="15.5" r="1.2" fill="currentColor" stroke="none" />
+                    </svg>
+                  </span>
+                  <span id="colors-status-pill" class="badge badge-muted" data-i18n="badgeInspect">Inspect</span>
+                </span>
+                <span class="tool-name" data-i18n="toolColorsName">Colors &amp; Variables</span>
+                <span class="tool-desc" data-i18n="toolColorsDesc">Palette swatches &amp; :root vars</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="vitals">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-teal" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 12h4l3-7 4 14 3-7h4" />
+                    </svg>
+                  </span>
+                  <span id="vitals-status-pill" class="badge badge-muted" data-i18n="badgeInspect">Inspect</span>
+                </span>
+                <span class="tool-name" data-i18n="toolVitalsName">DOM &amp; Vitals</span>
+                <span class="tool-desc" data-i18n="toolVitalsDesc">Web Vitals, DOM &amp; markup</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="fonts">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-purple" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 7V5h16v2M12 5v14M8 19h8" />
+                    </svg>
+                  </span>
+                  <span id="fonts-status-pill" class="badge badge-muted" data-i18n="badgeInspect">Inspect</span>
+                </span>
+                <span class="tool-name" data-i18n="toolFontsName">Fonts &amp; Typography</span>
+                <span class="tool-desc" data-i18n="toolFontsDesc">Webfonts, unused &amp; type scale</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="headers">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-blue" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 6h16M4 12h10M4 18h14" />
+                    </svg>
+                  </span>
+                  <span id="headers-status-pill" class="badge badge-muted">—</span>
+                </span>
+                <span class="tool-name" data-i18n="toolHeadersName">Header Inspector</span>
+                <span class="tool-desc" data-i18n="toolHeadersDesc">HTTP request &amp; response headers</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="pageload">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-green" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 17h4v4H3zM10 11h4v10h-4zM17 5h4v16h-4z" />
+                    </svg>
+                  </span>
+                  <span id="pl-status-pill" class="badge badge-muted" data-i18n="badgeInspect">Inspect</span>
+                </span>
+                <span class="tool-name" data-i18n="toolPageloadName">Page Load Weight</span>
+                <span class="tool-desc" data-i18n="toolPageloadDesc">HTML/CSS/JS/images net vs cache</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="reset">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-rose" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14" />
+                    </svg>
+                  </span>
+                  <span id="reset-status-pill" class="badge badge-muted" data-i18n="badgeClear">Clear</span>
+                </span>
+                <span class="tool-name" data-i18n="toolResetName">Quick State Reset</span>
+                <span class="tool-desc" data-i18n="toolResetDesc">Clear cookies, storage &amp; caches</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="security">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-rose" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z" />
+                      <path d="M9 12l2 2 4-4" />
+                    </svg>
+                  </span>
+                  <span id="sec-status-pill" class="badge badge-muted" data-i18n="badgeAudit">Audit</span>
+                </span>
+                <span class="tool-name" data-i18n="toolSecurityName">Security &amp; CSP</span>
+                <span class="tool-desc" data-i18n="toolSecurityDesc">CSP, HSTS, mixed content &amp; cookies</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="meta">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-indigo" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="16" rx="2" />
+                      <path d="M7 9h10M7 13h6" />
+                    </svg>
+                  </span>
+                  <span id="meta-status-pill" class="badge badge-muted" data-i18n="badgeInspect">Inspect</span>
+                </span>
+                <span class="tool-name" data-i18n="toolMetaName">SEO &amp; Social</span>
+                <span class="tool-desc" data-i18n="toolMetaDesc">Meta tags, robots.txt &amp; AI files</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="storage">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-amber" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <ellipse cx="12" cy="5" rx="8" ry="3" />
+                      <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+                      <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" />
+                    </svg>
+                  </span>
+                  <span id="storage-status-pill" class="badge badge-muted" data-i18n="badgeInspect">Inspect</span>
+                </span>
+                <span class="tool-name" data-i18n="toolStorageName">Storage Inspector</span>
+                <span class="tool-desc" data-i18n="toolStorageDesc">Cookies (1st/3rd), storage &amp; IDB</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="svg">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-purple" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 3l8 18-8-4-8 4z" />
+                    </svg>
+                  </span>
+                  <span id="svg-status-pill" class="badge badge-muted" data-i18n="badgeAudit">Audit</span>
+                </span>
+                <span class="tool-name" data-i18n="toolSvgName">SVG &amp; Icon Audit</span>
+                <span class="tool-desc" data-i18n="toolSvgDesc">Size, viewBox, dupes &amp; a11y</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="tech">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-indigo" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="4" y="4" width="16" height="6" rx="1.5" />
+                      <rect x="4" y="14" width="16" height="6" rx="1.5" />
+                      <path d="M8 7h.01M8 17h.01" />
+                    </svg>
+                  </span>
+                  <span id="tech-status-pill" class="badge badge-muted" data-i18n="badgeDetect">Detect</span>
+                </span>
+                <span class="tool-name" data-i18n="toolTechName">Tech Stack Detector</span>
+                <span class="tool-desc" data-i18n="toolTechDesc">CMS, frameworks, CDN &amp; server</span>
+              </button>
+            </li>
+
+            <li class="tool-card">
+              <button type="button" class="tool-tile" data-open-view="requests">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-cyan" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M3.6 9h16.8M3.6 15h16.8M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18" />
+                    </svg>
+                  </span>
+                  <span id="req-status-pill" class="badge badge-muted" data-i18n="badgeAudit">Audit</span>
+                </span>
+                <span class="tool-name" data-i18n="toolRequestsName">Third-Party Requests</span>
+                <span class="tool-desc" data-i18n="toolRequestsDesc">External origins, bytes &amp; types</span>
+              </button>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Tab 2: Page Overlays (click card to toggle, corner button for details) -->
+        <section id="dash-panel-overlays" role="tabpanel" aria-labelledby="dash-tab-overlays" hidden>
+          <ul class="tool-grid">
+            <li class="tool-card tool-card-overlay" data-overlay-card="aria">
+              <button type="button" class="tool-tile" data-toggle-overlay="aria" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-teal" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="3" width="18" height="4" rx="1" />
+                      <rect x="3" y="10" width="5" height="11" rx="1" />
+                      <rect x="11" y="10" width="10" height="11" rx="1" />
+                    </svg>
+                  </span>
+                  <span id="aria-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolAriaName">ARIA Landmarks</span>
+                <span class="tool-desc" data-i18n="toolAriaDesc">Tags, labels &amp; redundant roles</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="aria" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open ARIA Landmarks details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="box">
+              <button type="button" class="tool-tile" data-toggle-overlay="box" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-amber" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="3" width="18" height="18" rx="2" stroke-dasharray="3 2" />
+                      <rect x="7" y="7" width="10" height="10" rx="1" />
+                    </svg>
+                  </span>
+                  <span id="box-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolBoxName">Box Model</span>
+                <span class="tool-desc" data-i18n="toolBoxDesc">Margin, padding, flex &amp; grid</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="box" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Box Model details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="contrast">
+              <button type="button" class="tool-tile" data-toggle-overlay="contrast" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-rose" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none" />
+                    </svg>
+                  </span>
+                  <span id="contrast-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolContrastName">Color Contrast</span>
+                <span class="tool-desc" data-i18n="toolContrastDesc">WCAG AA/AAA ratio &amp; scan</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="contrast" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Color Contrast details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="form">
+              <button type="button" class="tool-tile" data-toggle-overlay="form" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-green" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="5" width="18" height="6" rx="1.5" />
+                      <rect x="3" y="14" width="12" height="5" rx="1.5" />
+                      <path d="M18 16.5h3" />
+                    </svg>
+                  </span>
+                  <span id="form-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolFormName">Form Inspector</span>
+                <span class="tool-desc" data-i18n="toolFormDesc">Labels, buttons &amp; validation</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="forms" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Form Inspector details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="grid">
+              <button type="button" class="tool-tile" data-toggle-overlay="grid" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-rose" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="16" rx="1.5" />
+                      <path d="M9 4v16M15 4v16" />
+                    </svg>
+                  </span>
+                  <span id="grid-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolGridName">Grid Guide</span>
+                <span class="tool-desc" data-i18n="toolGridDesc">Columns, center line &amp; viewport</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="grid" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Grid Guide details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="hf">
+              <button type="button" class="tool-tile" data-toggle-overlay="hf" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-cyan" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 6v12M11 6v12M4 12h7" />
+                      <circle cx="18" cy="9" r="3" />
+                      <path d="M18 12v6" />
+                    </svg>
+                  </span>
+                  <span id="hf-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolHfName">Headings &amp; Focus</span>
+                <span class="tool-desc" data-i18n="toolHfDesc">h1–h6 tree &amp; tab order</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="hf" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Headings and Focus details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="html">
+              <button type="button" class="tool-tile" data-toggle-overlay="html" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-indigo" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M8 9l-4 3 4 3" />
+                      <path d="M16 9l4 3-4 3" />
+                      <path d="M13 6l-2 12" />
+                    </svg>
+                  </span>
+                  <span id="html-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolHtmlName">HTML Inspector</span>
+                <span class="tool-desc" data-i18n="toolHtmlDesc">Prettified element &amp; parents</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="html" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open HTML Inspector details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="img">
+              <button type="button" class="tool-tile" data-toggle-overlay="img" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-purple" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="16" rx="2" />
+                      <circle cx="8.5" cy="9.5" r="1.5" />
+                      <path d="M21 16l-5-5L5 20" />
+                    </svg>
+                  </span>
+                  <span id="img-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolImageName">Image Inspector</span>
+                <span class="tool-desc" data-i18n="toolImageDesc">Size, cache, dims &amp; CSS bg</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="images" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Image Inspector details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="links">
+              <button type="button" class="tool-tile" data-toggle-overlay="links" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-blue" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                      <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                    </svg>
+                  </span>
+                  <span id="links-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolLinksName">Link Inspector</span>
+                <span class="tool-desc" data-i18n="toolLinksDesc">Missing text, broken #anchors</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="links" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Link Inspector details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="magnifier">
+              <button type="button" class="tool-tile" data-toggle-overlay="magnifier" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-cyan" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="7" />
+                      <path d="M21 21l-4.35-4.35M11 8v6M8 11h6" />
+                    </svg>
+                  </span>
+                  <span id="mag-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolMagnifierName">Magnifier</span>
+                <span class="tool-desc" data-i18n="toolMagnifierDesc">Zoom loupe, grid &amp; #HEX</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="magnifier" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Magnifier details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="measure">
+              <button type="button" class="tool-tile" data-toggle-overlay="measure" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-rose" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 12h18M6 9v6M18 9v6M10 10.5v3M14 10.5v3" />
+                    </svg>
+                  </span>
+                  <span id="measure-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolMeasureName">Measure &amp; Distance</span>
+                <span class="tool-desc" data-i18n="toolMeasureDesc">Pin element &amp; redline gaps</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="measure" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Measure and Distance details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="overflow">
+              <button type="button" class="tool-tile" data-toggle-overlay="overflow" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-rose" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="5" width="12" height="14" rx="1.5" />
+                      <path d="M12 12h9M18 9l3 3-3 3" />
+                    </svg>
+                  </span>
+                  <span id="ov-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolOverflowName">Overflow Finder</span>
+                <span class="tool-desc" data-i18n="toolOverflowDesc">Horizontal overflow &amp; scroll</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="overflow" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Overflow Finder details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="touch">
+              <button type="button" class="tool-tile" data-toggle-overlay="touch" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-amber" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9" stroke-dasharray="3 2" />
+                      <circle cx="12" cy="12" r="4" />
+                    </svg>
+                  </span>
+                  <span id="touch-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolTouchName">Touch Targets</span>
+                <span class="tool-desc" data-i18n="toolTouchDesc">WCAG 24px / 44px tap areas</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="touch" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Touch Targets details">▸</button>
+            </li>
+
+            <li class="tool-card tool-card-overlay" data-overlay-card="zindex">
+              <button type="button" class="tool-tile" data-toggle-overlay="zindex" aria-pressed="false">
+                <span class="tool-tile-top">
+                  <span class="tool-icon tool-icon-indigo" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+                      <path d="m3 12 9 5 9-5" />
+                      <path d="m3 16 9 5 9-5" />
+                    </svg>
+                  </span>
+                  <span id="zi-status-pill" class="badge badge-muted" data-i18n="badgeOff">Off</span>
+                </span>
+                <span class="tool-name" data-i18n="toolZindexName">Z-Index &amp; Stacking</span>
+                <span class="tool-desc" data-i18n="toolZindexDesc">z-index layers &amp; contexts</span>
+              </button>
+              <button type="button" class="tool-more-btn" data-open-view="zindex" title="Details &amp; options" data-i18n-title="detailsTooltip" aria-label="Open Z-Index and Stacking details">▸</button>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="app-footer dashboard-footer">
+        <div class="viewport-bar" id="viewport-bar">
+          <label class="viewport-label" for="vp-preset-select">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="14" height="12" rx="1.5" />
+              <path d="M6 20h6M9 16v4" />
+              <rect x="16" y="9" width="6" height="11" rx="1" />
+            </svg>
+            <span data-i18n="vpLabel">Viewport</span>
+          </label>
+          <select id="vp-preset-select" class="compact-select vp-select" aria-label="Viewport size preset" data-i18n-aria-label="vpSelectAria">
+            <option value="" data-i18n="vpDefault">Default (Browser)</option>
+            <optgroup label="Phones" data-i18n-label="vpGroupPhones">
+              <option value="phone-sm" data-i18n="vpPhoneSm">Small phone (320 × 568)</option>
+              <option value="phone-compact" data-i18n="vpPhoneCompact">Compact phone (375 × 667)</option>
+              <option value="phone-std" data-i18n="vpPhoneStd">Standard phone (390 × 844)</option>
+              <option value="phone-lg" data-i18n="vpPhoneLg">Large phone (430 × 932)</option>
+            </optgroup>
+            <optgroup label="Tablets" data-i18n-label="vpGroupTablets">
+              <option value="tablet-sm" data-i18n="vpTabletSm">Small tablet (768 × 1024)</option>
+              <option value="tablet-md" data-i18n="vpTabletMd">Medium tablet (820 × 1180)</option>
+              <option value="tablet-lg" data-i18n="vpTabletLg">Large tablet (1024 × 1366)</option>
+            </optgroup>
+            <optgroup label="Desktop" data-i18n-label="vpGroupDesktop">
+              <option value="desktop-sm" data-i18n="vpDesktopSm">Small laptop (1280 × 800)</option>
+              <option value="desktop-std" data-i18n="vpDesktopStd">Standard desktop (1440 × 900)</option>
+              <option value="desktop-fhd" data-i18n="vpDesktopFhd">Full HD desktop (1920 × 1080)</option>
+              <option value="desktop-wide" data-i18n="vpDesktopWide">Wide desktop (2560 × 1440)</option>
+            </optgroup>
+            <option value="custom" data-i18n="vpCustom">Custom size</option>
+          </select>
+          <span id="vp-dims-badge" class="badge badge-muted vp-dims-badge" hidden></span>
+          <button
+            type="button"
+            id="btn-vp-rotate"
+            class="btn-vp-icon"
+            disabled
+            aria-pressed="false"
+            title="Rotate orientation (swap width and height)"
+            aria-label="Rotate viewport orientation"
+            data-i18n-title="vpRotateTitle"
+            data-i18n-aria-label="vpRotateAria"
+          >⇄</button>
+          <button
+            type="button"
+            id="btn-vp-reset"
+            class="btn-vp-reset"
+            hidden
+            title="Reset viewport to browser default"
+            data-i18n="vpReset"
+            data-i18n-title="vpResetTitle"
+          >Reset</button>
+        </div>
+        <div class="dashboard-footer-bottom">
+          <div class="quick-toggles" role="group" aria-label="Browser feature toggles" data-i18n-aria-label="qtGroupAria">
+            <label class="quick-toggle" id="qt-cache-label" title="Browser cache for this tab (reload to apply)" data-i18n-title="qtCacheTitle">
+              <input type="checkbox" id="toggle-net-cache" role="switch" class="switch-input switch-input-sm" checked switch />
+              <span class="quick-toggle-text" data-i18n="qtCache">Cache</span>
+            </label>
+            <label class="quick-toggle" id="qt-css-label" title="CSS stylesheets and inline styles for this tab (live toggle)" data-i18n-title="qtCssTitle">
+              <input type="checkbox" id="toggle-net-css" role="switch" class="switch-input switch-input-sm" checked switch />
+              <span class="quick-toggle-text" data-i18n="qtCss">CSS</span>
+            </label>
+            <label class="quick-toggle" id="qt-js-label" title="JavaScript for this origin (reload to apply; requests optional contentSettings permission on first use)" data-i18n-title="qtJsTitle">
+              <input type="checkbox" id="toggle-net-js" role="switch" class="switch-input switch-input-sm" checked switch />
+              <span class="quick-toggle-text" data-i18n="qtJs">JS</span>
+            </label>
+            <label class="quick-toggle" id="qt-img-label" title="Images for this tab (live W × H placeholders with alt status)" data-i18n-title="qtImgTitle">
+              <input type="checkbox" id="toggle-net-img" role="switch" class="switch-input switch-input-sm" checked switch />
+              <span class="quick-toggle-text" data-i18n="qtImg">Img</span>
+            </label>
+          </div>
+          <div class="dashboard-footer-right">
+            <span id="dashboard-footer-note" class="dashboard-footer-note" data-i18n="footerNoteAudits">Click any tool to inspect.</span>
+            <button type="button" id="btn-quick-reload" class="btn-reload" title="Reload current tab" aria-label="Reload current tab" data-i18n="btnReload" data-i18n-title="btnReloadAria" data-i18n-aria-label="btnReloadAria">↻ Reload</button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Tool 1 View: Header Inspector -->
+    <div id="view-headers" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolHeadersName">Header Inspector</h1>
+          </div>
+          <div class="actions">
+            <button id="copy-btn" type="button" class="btn" data-i18n="btnCopyJson" hidden>
+              Copy JSON
+            </button>
+            <button id="reload-btn" type="button" class="btn btn-primary" data-i18n="btnReloadTab">
+              Reload Tab
+            </button>
+          </div>
+        </div>
+        <div id="meta" class="meta" hidden>
+          <div class="badges">
+            <span id="method-badge" class="badge"></span>
+            <span id="status-badge" class="badge"></span>
+            <span id="cache-badge" class="badge badge-muted" data-i18n="statCached" hidden>Cached</span>
+          </div>
+          <div id="url-text" class="url-text"></div>
+        </div>
+      </header>
+
+      <main id="headers-content" class="content">
+        <div id="filter-bar" class="filter-bar" hidden>
+          <label for="filter-input" class="visually-hidden" data-i18n="headersFilterAria">Filter headers by name or value</label>
+          <input
+            id="filter-input"
+            type="search"
+            placeholder="Filter headers by name or value…" data-i18n-placeholder="filterHeadersPlaceholder"
+          />
+        </div>
+
+        <section id="empty-state" class="empty-state" hidden>
+          <p id="empty-title" class="empty-title"></p>
+          <p id="empty-detail" class="empty-detail"></p>
+        </section>
+
+        <details id="connection-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="headersConnectionSection">Connection</span>
+          </summary>
+          <div id="connection-list" class="header-list"></div>
+        </details>
+
+        <details id="response-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="headersResponseSection">Response Headers</span>
+            <span id="response-count" class="count">0</span>
+          </summary>
+          <div id="response-list" class="header-list"></div>
+        </details>
+
+        <details id="request-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="headersRequestSection">Request Headers</span>
+            <span id="request-count" class="count">0</span>
+          </summary>
+          <div id="request-list" class="header-list"></div>
+        </details>
+      </main>
+    </div>
+
+    <!-- Tool 2 View: ARIA Landmarks -->
+    <div id="view-aria" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolAriaName">ARIA Landmarks</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-aria-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-aria-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="aria-summary" class="stat-row" hidden>
+          <div class="stat-card">
+            <span id="aria-total-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statLandmarks">Landmarks</span>
+          </div>
+          <div class="stat-card">
+            <span id="aria-labeled-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statLabeled">Labeled</span>
+          </div>
+          <div class="stat-card">
+            <span id="aria-warn-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statWarnings">Warnings</span>
+          </div>
+        </div>
+
+                <p id="aria-missing-main" class="notice-banner" data-i18n="ariaMissingMain" hidden>
+          No visible &lt;main&gt; landmark found on this page.
+        </p>
+<section id="aria-empty" class="empty-state" hidden>
+          <p id="aria-empty-title" class="empty-title" data-i18n="emptyEnableOverlay">Enable overlay to inspect</p>
+          <p id="aria-empty-detail" class="empty-detail" data-i18n="ariaEmptyDetail">
+            Turn on the overlay switch to highlight landmarks on the current page.
+          </p>
+        </section>
+
+        <p id="aria-note" class="hint-line" hidden></p>
+        <ul id="aria-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <!-- Tool 3 View: Image Inspector -->
+    <div id="view-images" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolImageName">Image Inspector</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-img-detail" class="switch-text" data-i18n="switchHoverMode">Hover Mode</label>
+            <input
+              id="toggle-img-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="img-summary" class="stat-row" hidden>
+          <div class="stat-card">
+            <span id="img-total-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statImages">Images</span>
+          </div>
+          <div class="stat-card">
+            <span id="img-responsive-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statResponsive">Responsive</span>
+          </div>
+          <div class="stat-card">
+            <span id="img-issues-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statIssues">Issues</span>
+          </div>
+        </div>
+
+        <p id="img-hint" class="hint-line" data-i18n="imgHint" hidden>
+          Hover any image or CSS background image on the page to inspect filename, file size, cache status, intrinsic &amp; extrinsic dimensions, loading strategy, and responsiveness.
+        </p>
+
+        <section id="img-empty" class="empty-state" hidden>
+          <p id="img-empty-title" class="empty-title" data-i18n="emptyHoverModeOff">Hover mode is off</p>
+          <p id="img-empty-detail" class="empty-detail" data-i18n="imgEmptyDetail">
+            Enable Hover Mode to inspect images directly on the page.
+          </p>
+        </section>
+
+        <ul id="img-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <!-- Tool 4 View: Storage Inspector -->
+    <div id="view-storage" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolStorageName">Storage Inspector</h1>
+          </div>
+          <div class="actions">
+            <button id="storage-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+        <div class="storage-toolbar">
+          <div id="storage-filter-bar" class="filter-bar storage-filter-bar" hidden>
+            <label for="storage-filter-input" class="visually-hidden" data-i18n="storageFilterAria">Filter storage entries</label>
+            <input
+              id="storage-filter-input"
+              type="search"
+              placeholder="Filter by key, value, or origin…" data-i18n-placeholder="filterStoragePlaceholder"
+            />
+          </div>
+          <div class="header-switch">
+            <label for="storage-hide-3p" class="switch-text" data-i18n="switchHide3p">Hide 3rd-party</label>
+            <input
+              id="storage-hide-3p"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="storage-stats" class="stat-row stat-row-4" hidden>
+          <div class="stat-card">
+            <span id="storage-stat-cookies" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statCookies">Cookies</span>
+          </div>
+          <div class="stat-card">
+            <span id="storage-stat-local" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statLocal">Local</span>
+          </div>
+          <div class="stat-card">
+            <span id="storage-stat-session" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statSession">Session</span>
+          </div>
+          <div class="stat-card">
+            <span id="storage-stat-other" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statIdbCache">IDB / Cache / SW</span>
+          </div>
+        </div>
+
+        <p id="storage-note" class="hint-line" hidden></p>
+        <p id="storage-usage" class="hint-line" hidden></p>
+        <p id="storage-tokens" class="hint-line" hidden></p>
+
+        <section id="storage-empty" class="empty-state" hidden>
+          <p id="storage-empty-title" class="empty-title" data-i18n="emptyReadyInspect">Ready to inspect</p>
+          <p id="storage-empty-detail" class="empty-detail" data-i18n="storageEmptyDetail">
+            Inspect cookies, localStorage, sessionStorage, IndexedDB, Cache Storage, and service workers.
+          </p>
+        </section>
+
+        <details id="storage-cookies-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="storageCookiesSection">Cookies</span>
+            <span id="storage-cookies-count" class="count">0</span>
+          </summary>
+          <div id="storage-cookies-list" class="storage-list"></div>
+        </details>
+
+        <details id="storage-local-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="storageLocalSection">Local Storage</span>
+            <span id="storage-local-count" class="count">0</span>
+          </summary>
+          <div id="storage-local-list" class="storage-list"></div>
+        </details>
+
+        <details id="storage-session-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="storageSessionSection">Session Storage</span>
+            <span id="storage-session-count" class="count">0</span>
+          </summary>
+          <div id="storage-session-list" class="storage-list"></div>
+        </details>
+
+        <details id="storage-other-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="storageOtherSection">IndexedDB, Cache Storage &amp; service workers</span>
+            <span id="storage-other-count" class="count">0</span>
+          </summary>
+          <div id="storage-other-list" class="storage-list"></div>
+        </details>
+      </main>
+    </div>
+
+    <!-- Tool 5 View: Headings & Focus Order -->
+    <div id="view-hf" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolHfName">Headings &amp; Focus</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-hf-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-hf-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+        <div id="hf-options" class="hf-options" hidden>
+          <label class="check-pill">
+            <input id="hf-opt-headings" type="checkbox" checked />
+            <span data-i18n="hfHeadingBoxes">Heading boxes</span>
+          </label>
+          <label class="check-pill">
+            <input id="hf-opt-focus" type="checkbox" checked />
+            <span data-i18n="hfFocusBadges">Focus badges</span>
+          </label>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="hf-summary" class="stat-row" hidden>
+          <div class="stat-card">
+            <span id="hf-headings-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statHeadings">Headings</span>
+          </div>
+          <div class="stat-card">
+            <span id="hf-focus-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statTabStops">Tab Stops</span>
+          </div>
+          <div class="stat-card">
+            <span id="hf-warn-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statWarnings">Warnings</span>
+          </div>
+        </div>
+
+        <p id="hf-missing-h1" class="notice-banner" data-i18n="hfMissingH1" hidden>
+          No visible &lt;h1&gt; heading found on this page.
+        </p>
+
+                <p id="hf-first-heading" class="hint-line" hidden></p>
+<div id="hf-tabs" class="tab-bar" role="tablist" hidden>
+          <button type="button" class="tab-btn is-active" data-hf-tab="headings" role="tab" aria-selected="true" data-i18n="subtabHeadingOutline">
+            Heading Outline
+          </button>
+          <button type="button" class="tab-btn" data-hf-tab="focus" role="tab" aria-selected="false" data-i18n="subtabFocusOrder">
+            Focus Order
+          </button>
+        </div>
+
+        <section id="hf-empty" class="empty-state" hidden>
+          <p id="hf-empty-title" class="empty-title" data-i18n="emptyOverlayOff">Overlay is off</p>
+          <p id="hf-empty-detail" class="empty-detail" data-i18n="hfEmptyDetail">
+            Enable the Overlay switch to inspect heading levels and keyboard tab order.
+          </p>
+        </section>
+
+        <p id="hf-note" class="hint-line" hidden></p>
+        <ul id="hf-headings-list" class="detail-list" hidden></ul>
+        <ul id="hf-focus-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <!-- Tool 6 View: SEO & Social Preview -->
+    <div id="view-meta" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolMetaName">SEO &amp; Social</h1>
+          </div>
+          <div class="actions">
+            <button id="meta-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="meta-empty" class="empty-state" hidden>
+          <p id="meta-empty-title" class="empty-title" data-i18n="emptyReadyInspect">Ready to inspect</p>
+          <p id="meta-empty-detail" class="empty-detail" data-i18n="metaEmptyDetail">
+            Inspect SEO tags, Open Graph, Twitter Card, hreflang, JSON-LD, and files for crawlers.
+          </p>
+        </section>
+        <div id="meta-body" class="meta-body" hidden></div>
+      </main>
+    </div>
+
+    <!-- Tool 7 View: Security & CSP Quick Audit -->
+    <div id="view-security" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolSecurityName">Security &amp; CSP</h1>
+          </div>
+          <div class="actions">
+            <button id="sec-reload-btn" type="button" class="btn" data-i18n="btnReloadTab" hidden>
+              Reload Tab
+            </button>
+            <button id="sec-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="sec-grade-card" class="grade-card" hidden>
+          <span id="sec-grade-badge" class="grade-badge grade-ok">A</span>
+          <div class="grade-copy">
+            <div id="sec-grade-title" class="grade-title" data-i18n="secGradeTitle">Security Score</div>
+            <div id="sec-grade-detail" class="grade-detail"></div>
+          </div>
+        </div>
+
+        <section id="sec-empty" class="empty-state" hidden>
+          <p id="sec-empty-title" class="empty-title" data-i18n="emptyReadyAudit">Ready to audit</p>
+          <p id="sec-empty-detail" class="empty-detail" data-i18n="secEmptyDetail">
+            Audits HTTP security headers, CSP directives, mixed content, and cookie flags.
+          </p>
+        </section>
+
+        <div id="sec-checks-list" class="storage-list" hidden></div>
+      </main>
+    </div>
+
+    <!-- Tool 8 View: Form Inspector -->
+    <div id="view-forms" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolFormName">Form Inspector</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-form-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-form-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="form-summary" class="stat-row" hidden>
+          <div class="stat-card">
+            <span id="form-forms-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statForms">Forms</span>
+          </div>
+          <div class="stat-card">
+            <span id="form-fields-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statFields">Fields</span>
+          </div>
+          <div class="stat-card">
+            <span id="form-issues-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statIssues">Issues</span>
+          </div>
+        </div>
+
+        <p id="form-hint" class="hint-line" data-i18n="formHint" hidden>
+          Hover any highlighted field on the page to inspect its label, autocomplete, validation constraints, and parent form.
+        </p>
+
+        <section id="form-empty" class="empty-state" hidden>
+          <p id="form-empty-title" class="empty-title" data-i18n="emptyOverlayOff">Overlay is off</p>
+          <p id="form-empty-detail" class="empty-detail" data-i18n="formEmptyDetail">
+            Enable the Overlay switch to highlight form fields and inspect accessibility and validation.
+          </p>
+        </section>
+
+        <ul id="form-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <!-- Tool 9 View: Color Contrast Checker -->
+    <div id="view-contrast" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolContrastName">Color Contrast</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-contrast-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-contrast-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="cc-summary" class="stat-row" hidden>
+          <div class="stat-card">
+            <span id="cc-checked-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statChecked">Checked</span>
+          </div>
+          <div class="stat-card">
+            <span id="cc-passing-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statAaPass">AA Pass</span>
+          </div>
+          <div class="stat-card">
+            <span id="cc-failing-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statAaFail">AA Fail</span>
+          </div>
+        </div>
+
+        <p id="cc-hint" class="hint-line" data-i18n="ccHint" hidden>
+          Hover any text element on the page to inspect its WCAG AA/AAA ratio and alpha-blended colors. Click a failing item below to locate it.
+        </p>
+
+        <section id="cc-empty" class="empty-state" hidden>
+          <p id="cc-empty-title" class="empty-title" data-i18n="emptyOverlayOff">Overlay is off</p>
+          <p id="cc-empty-detail" class="empty-detail" data-i18n="ccEmptyDetail">
+            Enable the Overlay switch to inspect text contrast on hover and scan for AA failures.
+          </p>
+        </section>
+
+        <ul id="cc-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <!-- Tool 10 View: Link Inspector -->
+    <div id="view-links" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolLinksName">Link Inspector</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-links-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-links-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="links-summary" class="stat-row" hidden>
+          <div class="stat-card">
+            <span id="links-total-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statLinks">Links</span>
+          </div>
+          <div class="stat-card">
+            <span id="links-external-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statExternal">External</span>
+          </div>
+          <div class="stat-card">
+            <span id="links-issues-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statIssues">Issues</span>
+          </div>
+        </div>
+
+        <div id="links-tabs" class="tab-bar tab-bar-4" role="tablist" hidden>
+          <button type="button" class="tab-btn is-active" data-links-tab="all" role="tab" aria-selected="true" data-i18n="subtabAll">All</button>
+          <button type="button" class="tab-btn" data-links-tab="issues" role="tab" aria-selected="false" data-i18n="subtabIssues">Issues</button>
+          <button type="button" class="tab-btn" data-links-tab="external" role="tab" aria-selected="false" data-i18n="subtabExternal">External</button>
+          <button type="button" class="tab-btn" data-links-tab="internal" role="tab" aria-selected="false" data-i18n="subtabInternal">Internal</button>
+        </div>
+
+                <div id="links-check" class="setting-card" hidden>
+          <div class="setting-row">
+            <span id="links-check-status" class="setting-label" role="status" data-i18n="linksCheckIdle">Links are not checked yet.</span>
+            <button type="button" id="links-check-btn" class="btn" data-i18n="linksCheckStart">Check for broken links</button>
+          </div>
+          <p class="hint-line" data-i18n="linksCheckHint">Sends a request without cookies to each linked address, up to 200. Pages that need a login can look broken.</p>
+        </div>
+<section id="links-empty" class="empty-state" hidden>
+          <p id="links-empty-title" class="empty-title" data-i18n="emptyOverlayOff">Overlay is off</p>
+          <p id="links-empty-detail" class="empty-detail" data-i18n="linksEmptyDetail">
+            Enable the Overlay switch to highlight links and detect missing text, broken anchors, stubs, and duplicate labels.
+          </p>
+        </section>
+
+        <p id="links-note" class="hint-line" hidden></p>
+        <ul id="links-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <!-- Tool 11 View: HTML Inspector -->
+    <div id="view-html" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolHtmlName">HTML Inspector</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-html-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-html-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="setting-card">
+          <div class="setting-row">
+            <span class="setting-label" data-i18n="htmlParentLevels">Parent levels</span>
+            <div class="level-btns" role="group" aria-label="Number of parent levels to show" data-i18n-aria-label="htmlParentLevelsAria">
+              <button type="button" class="level-btn" data-html-level="0">0</button>
+              <button type="button" class="level-btn is-active" data-html-level="1">1</button>
+              <button type="button" class="level-btn" data-html-level="2">2</button>
+              <button type="button" class="level-btn" data-html-level="3">3</button>
+              <button type="button" class="level-btn" data-html-level="4">4</button>
+              <button type="button" class="level-btn" data-html-level="5">5</button>
+            </div>
+          </div>
+          <label class="check-pill">
+            <input id="html-collapse-siblings" type="checkbox" checked />
+            <span data-i18n="htmlCollapseSiblings">Collapse unrelated sibling elements</span>
+          </label>
+        </div>
+
+        <section class="empty-state">
+          <p class="empty-title" data-i18n="emptyShortcutsHover">Shortcuts while hovering</p>
+          <p class="empty-detail" data-i18n="htmlShortcutsDetail">
+            Press + / - (or ] / [) to change parent levels, C to copy the shown HTML snippet, and S to copy a CSS selector for the element.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- Tool 12 View: Spacing & Box Model -->
+    <div id="view-box" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolBoxName">Box Model</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-box-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-box-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="empty-state">
+          <p class="empty-title" data-i18n="emptyHoverAny">Hover any element on the page</p>
+          <p class="empty-detail" data-i18n="boxDetailDesc">
+            Shows translucent margin (orange), border (yellow), padding (green), and content (blue) layers with pixel labels, plus shorthand spacing, display/position/z-index, flex/grid info, and font details.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- Tool 13 View: Overflow Finder -->
+    <div id="view-overflow" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolOverflowName">Overflow Finder</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-ov-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-ov-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="ov-summary" class="stat-row stat-row-4" hidden>
+          <div class="stat-card">
+            <span id="ov-page-px" class="stat-value">0px</span>
+            <span class="stat-label" data-i18n="statPageOverflow">Page +px</span>
+          </div>
+          <div class="stat-card">
+            <span id="ov-vp-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statViewport">Viewport</span>
+          </div>
+          <div class="stat-card">
+            <span id="ov-clipped-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statClipScroll">Clip / Scroll</span>
+          </div>
+          <div class="stat-card">
+            <span id="ov-cut-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statCutSticky">Cut / Sticky</span>
+          </div>
+        </div>
+
+        <section id="ov-empty" class="empty-state" hidden>
+          <p id="ov-empty-title" class="empty-title" data-i18n="emptyOverlayOff">Overlay is off</p>
+          <p id="ov-empty-detail" class="empty-detail" data-i18n="ovEmptyDetail">
+            Enable the Overlay switch to highlight elements overflowing the viewport or scrolling horizontally.
+          </p>
+        </section>
+
+        <p id="ov-note" class="hint-line" hidden></p>
+        <ul id="ov-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <!-- Tool 14 View: Third-Party Requests -->
+    <div id="view-requests" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolRequestsTitle">Requests</h1>
+          </div>
+          <div class="actions">
+            <button id="req-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+        <div class="storage-toolbar">
+          <div id="req-filter-bar" class="filter-bar storage-filter-bar" hidden>
+            <label for="req-filter-input" class="visually-hidden" data-i18n="reqFilterAria">Filter by domain or URL</label>
+            <input
+              id="req-filter-input"
+              type="search"
+              placeholder="Filter by domain or URL…" data-i18n-placeholder="filterRequestsPlaceholder"
+            />
+          </div>
+          <label for="req-sort-select" class="visually-hidden" data-i18n="reqSortAria">Sort origins by</label>
+          <select id="req-sort-select" class="compact-select">
+            <option value="bytes" data-i18n="statBytes">Bytes</option>
+            <option value="count" data-i18n="statRequests">Requests</option>
+            <option value="duration" data-i18n="reqSortDuration">Duration</option>
+          </select>
+          <div class="header-switch">
+            <label for="req-hide-1p" class="switch-text" data-i18n="switchHide1p">Hide 1st</label>
+            <input
+              id="req-hide-1p"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="req-stats" class="stat-row stat-row-4" hidden>
+          <div class="stat-card">
+            <span id="req-stat-domains" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statDomains">Domains</span>
+          </div>
+          <div class="stat-card">
+            <span id="req-stat-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statRequests">Requests</span>
+          </div>
+          <div class="stat-card">
+            <span id="req-stat-bytes" class="stat-value">—</span>
+            <span class="stat-label" data-i18n="statBytes">Bytes</span>
+          </div>
+          <div class="stat-card">
+            <span id="req-stat-cached" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statCached">Cached</span>
+          </div>
+        </div>
+
+        <p id="req-note" class="hint-line" hidden></p>
+
+        <section id="req-empty" class="empty-state" hidden>
+          <p id="req-empty-title" class="empty-title" data-i18n="emptyReadyInspect">Ready to inspect</p>
+          <p id="req-empty-detail" class="empty-detail" data-i18n="reqEmptyDetail">
+            Groups loaded resources by origin using PerformanceResourceTiming.
+          </p>
+        </section>
+
+        <div id="req-list" class="storage-list" hidden></div>
+      </main>
+    </div>
+
+    <!-- Tool 15 View: Page Load Weight Inspector -->
+    <div id="view-pageload" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolPageloadName">Page Load Weight</h1>
+          </div>
+          <div class="actions">
+            <button id="pl-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="pl-stats" class="stat-row stat-row-4" hidden>
+          <div class="stat-card">
+            <span id="pl-stat-total" class="stat-value">0 B</span>
+            <span class="stat-label" data-i18n="statTotal">Total</span>
+          </div>
+          <div class="stat-card">
+            <span id="pl-stat-network" class="stat-value">0 B</span>
+            <span class="stat-label" data-i18n="statNetwork">Network</span>
+          </div>
+          <div class="stat-card">
+            <span id="pl-stat-cached" class="stat-value">0 B</span>
+            <span class="stat-label" data-i18n="statCached">Cached</span>
+          </div>
+          <div class="stat-card">
+            <span id="pl-stat-reqs" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statRequests">Requests</span>
+          </div>
+        </div>
+
+        <div id="pl-bar-wrap" class="pl-bar-wrap" hidden>
+          <div id="pl-split-bar" class="pl-split-bar" aria-hidden="true"></div>
+          <div id="pl-legend" class="pl-legend"></div>
+        </div>
+
+        <p id="pl-timings" class="hint-line pl-timings" hidden></p>
+
+        <section id="pl-empty" class="empty-state" hidden>
+          <p id="pl-empty-title" class="empty-title" data-i18n="emptyReadyInspect">Ready to inspect</p>
+          <p id="pl-empty-detail" class="empty-detail" data-i18n="plEmptyDetail">
+            Shows accumulated weight by HTML, CSS, JS, images, fonts, and more, split by network vs. cache.
+          </p>
+        </section>
+
+        <div id="pl-list" class="storage-list" hidden></div>
+      </main>
+    </div>
+
+    <!-- Tool 16 View: Fonts & Typography Audit -->
+    <div id="view-fonts" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolFontsTitle">Fonts &amp; Type</h1>
+          </div>
+          <div class="actions">
+            <button id="fonts-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="fonts-stats" class="stat-row stat-row-4" hidden>
+          <div class="stat-card">
+            <span id="fonts-stat-loaded" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statLoaded">Loaded</span>
+          </div>
+          <div class="stat-card">
+            <span id="fonts-stat-unused" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statUnused">Unused</span>
+          </div>
+          <div class="stat-card">
+            <span id="fonts-stat-families" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statFamilies">Families</span>
+          </div>
+          <div class="stat-card">
+            <span id="fonts-stat-styles" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statStyles">Styles</span>
+          </div>
+        </div>
+
+        <section id="fonts-empty" class="empty-state" hidden>
+          <p id="fonts-empty-title" class="empty-title" data-i18n="emptyReadyInspect">Ready to inspect</p>
+          <p id="fonts-empty-detail" class="empty-detail" data-i18n="fontsEmptyDetail">
+            Inspects @font-face webfonts from document.fonts and the computed type scale.
+          </p>
+        </section>
+
+        <details id="fonts-checks-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="fontsChecksSection">Checks</span>
+          </summary>
+          <div id="fonts-checks-list" class="storage-list"></div>
+        </details>
+
+        <details id="fonts-faces-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="fontsFacesSection">Webfonts (document.fonts)</span>
+            <span id="fonts-faces-count" class="count">0</span>
+          </summary>
+          <div id="fonts-faces-list" class="storage-list"></div>
+        </details>
+
+        <details id="fonts-injected-section" class="header-section" hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="fontsInjectedSection">Injected by browser extensions</span>
+            <span id="fonts-injected-count" class="count">0</span>
+          </summary>
+          <p class="hint-line" data-i18n="fontsInjectedHint">These fonts are not part of the page and are not included in the numbers above.</p>
+          <div id="fonts-injected-list" class="storage-list"></div>
+        </details>
+
+        <details id="fonts-scale-section" class="header-section" open hidden>
+          <summary class="section-heading">
+            <span class="chevron" aria-hidden="true"></span>
+            <span data-i18n="fontsScaleSection">Type Scale Breakdown</span>
+            <span id="fonts-scale-count" class="count">0</span>
+          </summary>
+        <div id="fonts-scale-list" class="storage-list"></div>
+      </details>
+      </main>
+    </div>
+
+    <!-- Tool 17 View: Magnifier -->
+    <div id="view-magnifier" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolMagnifierName">Magnifier</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-mag-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-mag-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="setting-card">
+          <div class="setting-row">
+            <span class="setting-label" data-i18n="magZoomLevel">Zoom level</span>
+            <div class="level-btns" role="group" aria-label="Magnifier zoom level" data-i18n-aria-label="magZoomLevelAria">
+              <button type="button" class="level-btn" data-mag-zoom="2">2×</button>
+              <button type="button" class="level-btn is-active" data-mag-zoom="3">3×</button>
+              <button type="button" class="level-btn" data-mag-zoom="4">4×</button>
+              <button type="button" class="level-btn" data-mag-zoom="6">6×</button>
+              <button type="button" class="level-btn" data-mag-zoom="8">8×</button>
+            </div>
+          </div>
+          <label class="check-pill">
+            <input id="mag-show-grid" type="checkbox" />
+            <span data-i18n="magShowGrid">Show pixel grid</span>
+          </label>
+          <label class="check-pill">
+            <input id="mag-show-crosshair" type="checkbox" checked />
+            <span data-i18n="magShowCrosshair">Show center crosshair</span>
+          </label>
+        </div>
+
+        <section class="empty-state">
+          <p class="empty-title" data-i18n="emptyControlsShortcuts">Controls &amp; shortcuts</p>
+          <p class="empty-detail" data-i18n="magShortcutsDetail">
+            Click the page to focus, then press +/- to zoom, G for pixel grid, C to copy the center pixel #HEX color, P to keep this color and compare its contrast with other pixels, and R to refresh the snapshot after dynamic changes.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- Tool 18 View: DOM & Vitals Snapshot -->
+    <div id="view-vitals" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolVitalsName">DOM &amp; Vitals</h1>
+          </div>
+          <div class="actions">
+            <button id="vitals-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="vitals-empty" class="empty-state" hidden>
+          <p id="vitals-empty-title" class="empty-title" data-i18n="emptyReadyInspect">Ready to inspect</p>
+          <p id="vitals-empty-detail" class="empty-detail" data-i18n="vitalsEmptyDetail">
+            Captures buffered Core Web Vitals (LCP, CLS, FCP, TTFB) and their causes, DOM health, HTML markup errors, and script/style hygiene.
+          </p>
+        </section>
+        <p id="vitals-preview-note" class="hint-line" data-i18n="vitalsPreviewNote" hidden>
+          Measured in the preview frame on this computer. A real device gives different values.
+        </p>
+        <div id="vitals-body" class="meta-body" hidden></div>
+      </main>
+    </div>
+
+    <!-- Tool 19 View: Caching & Compression Audit -->
+    <div id="view-caching" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolCachingName">Caching &amp; Compression</h1>
+          </div>
+          <div class="actions">
+            <button id="cache-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="cache-stats" class="stat-row stat-row-4" hidden>
+          <div class="stat-card">
+            <span id="cache-stat-compressed" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statCompressed">Compressed</span>
+          </div>
+          <div class="stat-card">
+            <span id="cache-stat-uncomp" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statUncompressed">Uncomp.</span>
+          </div>
+          <div class="stat-card">
+            <span id="cache-stat-long" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statLongCache">Long Cache</span>
+          </div>
+          <div class="stat-card">
+            <span id="cache-stat-issues" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statIssues">Issues</span>
+          </div>
+        </div>
+
+        <div id="cache-tabs" class="tab-bar tab-bar-4" role="tablist" hidden>
+          <button type="button" class="tab-btn is-active" data-cache-tab="all" role="tab" aria-selected="true" data-i18n="subtabAll">All</button>
+          <button type="button" class="tab-btn" data-cache-tab="issues" role="tab" aria-selected="false" data-i18n="subtabIssues">Issues</button>
+          <button type="button" class="tab-btn" data-cache-tab="static" role="tab" aria-selected="false" data-i18n="subtabStatic">Static</button>
+          <button type="button" class="tab-btn" data-cache-tab="text" role="tab" aria-selected="false" data-i18n="subtabText">Text</button>
+        </div>
+
+        <section id="cache-empty" class="empty-state" hidden>
+          <p id="cache-empty-title" class="empty-title" data-i18n="emptyReadyAudit">Ready to audit</p>
+          <p id="cache-empty-detail" class="empty-detail" data-i18n="cacheEmptyDetail">
+            Checks Cache-Control, ETag, Expires, Content-Encoding, Vary, and server cache hits across loaded assets.
+          </p>
+        </section>
+
+        <div id="cache-list" class="storage-list" hidden></div>
+      </main>
+    </div>
+
+    <!-- Tool 20 View: Accessibility Quick Audit -->
+    <div id="view-a11y" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolA11yName">Accessibility Audit</h1>
+          </div>
+          <div class="actions">
+            <button id="a11y-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="a11y-grade-card" class="grade-card" hidden>
+          <span id="a11y-grade-badge" class="grade-badge grade-ok">A</span>
+          <div class="grade-copy">
+            <div id="a11y-grade-title" class="grade-title" data-i18n="a11yGradeTitle">Accessibility Score</div>
+            <div id="a11y-grade-detail" class="grade-detail"></div>
+          </div>
+        </div>
+
+        <section id="a11y-empty" class="empty-state" hidden>
+          <p id="a11y-empty-title" class="empty-title" data-i18n="emptyReadyAudit">Ready to audit</p>
+          <p id="a11y-empty-detail" class="empty-detail" data-i18n="a11yEmptyDetail">
+            Runs 20 WCAG &amp; semantic HTML checks on the current page.
+          </p>
+        </section>
+
+        <div id="a11y-list" class="storage-list" hidden></div>
+        <p id="a11y-disclaimer" class="hint-line" data-i18n="a11yDisclaimer" hidden>
+          Automated checks only catch a subset of accessibility issues and can miss context or report false positives. A high score does not guarantee WCAG conformance and never replaces manual testing with a keyboard and screen reader.
+        </p>
+      </main>
+    </div>
+
+    <!-- Tool 21 View: SVG & Icon Audit -->
+    <div id="view-svg" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolSvgName">SVG &amp; Icon Audit</h1>
+          </div>
+          <div class="actions">
+            <button id="svg-refresh-btn" type="button" class="btn btn-primary" data-i18n="btnRefresh">Refresh</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="svg-stats" class="stat-row stat-row-4" hidden>
+          <div class="stat-card">
+            <span id="svg-stat-inline" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statInline">Inline</span>
+          </div>
+          <div class="stat-card">
+            <span id="svg-stat-img" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statSvgImg">SVG Img</span>
+          </div>
+          <div class="stat-card">
+            <span id="svg-stat-bytes" class="stat-value">0 B</span>
+            <span class="stat-label" data-i18n="statInlineSize">Inline Size</span>
+          </div>
+          <div class="stat-card">
+            <span id="svg-stat-issues" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statWarnings">Warnings</span>
+          </div>
+        </div>
+
+        <section id="svg-empty" class="empty-state" hidden>
+          <p id="svg-empty-title" class="empty-title" data-i18n="emptyReadyAudit">Ready to audit</p>
+          <p id="svg-empty-detail" class="empty-detail" data-i18n="svgEmptyDetail">
+            Audits inline and &lt;img&gt; SVGs for size, viewBox, duplicates, and accessibility.
+          </p>
+        </section>
+
+        <ul id="svg-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <!-- Tool 22 View: Quick State Reset -->
+    <div id="view-reset" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolResetName">Quick State Reset</h1>
+          </div>
+          <div class="actions">
+            <button id="reset-clear-btn" type="button" class="btn btn-danger" data-i18n="btnClearSelected">Clear Selected</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="setting-card">
+          <div class="setting-row">
+            <span class="setting-label" data-i18n="resetCurrentOrigin">Current origin</span>
+            <span id="reset-origin" class="url-text">—</span>
+          </div>
+          <div class="reset-list">
+            <label class="reset-row">
+              <span class="reset-check">
+                <input id="reset-opt-cookies" type="checkbox" checked />
+                <span data-i18n="storageCookiesSection">Cookies</span>
+              </span>
+              <span id="reset-cnt-cookies" class="badge badge-muted">0</span>
+            </label>
+            <label class="reset-row">
+              <span class="reset-check">
+                <input id="reset-opt-local" type="checkbox" checked />
+                <span>localStorage</span>
+              </span>
+              <span id="reset-cnt-local" class="badge badge-muted">0</span>
+            </label>
+            <label class="reset-row">
+              <span class="reset-check">
+                <input id="reset-opt-session" type="checkbox" checked />
+                <span>sessionStorage</span>
+              </span>
+              <span id="reset-cnt-session" class="badge badge-muted">0</span>
+            </label>
+            <label class="reset-row">
+              <span class="reset-check">
+                <input id="reset-opt-idb" type="checkbox" />
+                <span data-i18n="resetIndexedDb">IndexedDB databases</span>
+              </span>
+              <span id="reset-cnt-idb" class="badge badge-muted">0</span>
+            </label>
+            <label class="reset-row">
+              <span class="reset-check">
+                <input id="reset-opt-caches" type="checkbox" />
+                <span data-i18n="resetCacheStorage">Cache Storage</span>
+              </span>
+              <span id="reset-cnt-caches" class="badge badge-muted">0</span>
+            </label>
+            <label class="reset-row">
+              <span class="reset-check">
+                <input id="reset-opt-workers" type="checkbox" />
+                <span data-i18n="resetServiceWorkers">Service workers</span>
+              </span>
+              <span id="reset-cnt-workers" class="badge badge-muted">0</span>
+            </label>
+          </div>
+          <p class="hint-line" data-i18n="resetCookieScopeHint">Cookies include those that the site shares with its parent domain and with other ports of the same host.</p>
+          <label class="check-pill">
+            <input id="reset-auto-reload" type="checkbox" />
+            <span data-i18n="resetAutoReload">Reload tab automatically after clearing</span>
+          </label>
+        </div>
+
+        <p id="reset-status" class="notice-banner" hidden></p>
+      </main>
+    </div>
+
+    <!-- Tool 23 View: Grid Guide -->
+    <div id="view-grid" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolGridName">Grid Guide</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-grid-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-grid-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="setting-card">
+          <div class="setting-row">
+            <span class="setting-label" data-i18n="gridColumns">Columns</span>
+            <div class="level-btns" role="group" aria-label="Number of grid columns" data-i18n-aria-label="gridColumnsAria">
+              <button type="button" class="level-btn" data-grid-cols="4">4</button>
+              <button type="button" class="level-btn" data-grid-cols="6">6</button>
+              <button type="button" class="level-btn" data-grid-cols="8">8</button>
+              <button type="button" class="level-btn is-active" data-grid-cols="12">12</button>
+            </div>
+          </div>
+          <div class="setting-row">
+            <label for="grid-max-width" class="setting-label" data-i18n="gridContainerMaxWidth">Container max-width</label>
+            <select id="grid-max-width" class="compact-select">
+              <option value="0" data-i18n="gridFullWidth">100% (full width)</option>
+              <option value="960">960px</option>
+              <option value="1140">1140px</option>
+              <option value="1280" selected>1280px</option>
+              <option value="1440">1440px</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="grid-gutter" class="setting-label" data-i18n="gridGutter">Gutter</label>
+            <select id="grid-gutter" class="compact-select">
+              <option value="8">8px</option>
+              <option value="16">16px</option>
+              <option value="24" selected>24px</option>
+              <option value="32">32px</option>
+            </select>
+          </div>
+          <label class="check-pill">
+            <input id="grid-show-center" type="checkbox" checked />
+            <span data-i18n="gridCenterLine">Show vertical center line</span>
+          </label>
+        </div>
+
+        <section class="empty-state">
+          <p class="empty-title" data-i18n="emptyLiveViewport">Live viewport readout</p>
+          <p class="empty-detail" data-i18n="gridInfoDetail">
+            Displays current viewport W × H, DPR, and quick 4 / 8 / 12 column toggles in the corner pill.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- Tool 24 View: Z-Index & Stacking Contexts -->
+    <div id="view-zindex" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolZindexName">Z-Index &amp; Stacking</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-zi-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input
+              id="toggle-zi-detail"
+              type="checkbox"
+              role="switch"
+              switch
+              class="switch-input"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="zi-summary" class="stat-row stat-row-4" hidden>
+          <div class="stat-card">
+            <span id="zi-z-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statExplicitZ">Explicit z</span>
+          </div>
+          <div class="stat-card">
+            <span id="zi-sc-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statContexts">Contexts</span>
+          </div>
+          <div class="stat-card">
+            <span id="zi-noeffect-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="ziNoEffect">No effect</span>
+          </div>
+          <div class="stat-card">
+            <span id="zi-highest" class="stat-value">—</span>
+            <span class="stat-label" data-i18n="statHighest">Highest</span>
+          </div>
+        </div>
+
+        <section id="zi-empty" class="empty-state" hidden>
+          <p id="zi-empty-title" class="empty-title" data-i18n="emptyOverlayOff">Overlay is off</p>
+          <p id="zi-empty-detail" class="empty-detail" data-i18n="ziEmptyDetail">
+            Enable the Overlay switch to highlight z-index layers and stacking contexts.
+          </p>
+        </section>
+
+        <p id="zi-note" class="hint-line" hidden></p>
+        <ul id="zi-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <!-- Colors & Variables View -->
+    <div id="view-colors" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolColorsName">Colors &amp; Variables</h1>
+          </div>
+          <div class="actions">
+            <button type="button" id="btn-colors-refresh" class="btn" data-i18n="btnRescan">Rescan</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="colors-empty" class="empty-state" hidden></section>
+        <div id="colors-content" class="stack-gap" hidden>
+          <div class="stat-row">
+            <div class="stat-card">
+              <span id="colors-count-colors" class="stat-value">0</span>
+              <span class="stat-label" data-i18n="statUniqueColors">Unique colors</span>
+            </div>
+            <div class="stat-card">
+              <span id="colors-count-vars" class="stat-value">0</span>
+              <span class="stat-label" data-i18n="statRootVars">:root vars</span>
+            </div>
+            <div class="stat-card">
+              <span id="colors-top-swatch" class="stat-value stat-value-mono">—</span>
+              <span class="stat-label" data-i18n="statTopColor">Top color</span>
+            </div>
+          </div>
+          <p id="colors-summary" class="hint-line"></p>
+          <div class="tab-bar" role="tablist" aria-label="Colors and variables view" data-i18n-aria-label="colorsViewAria">
+            <button type="button" id="colors-tab-colors" class="tab-btn is-active" role="tab" aria-selected="true" data-i18n="subtabColors">Colors</button>
+            <button type="button" id="colors-tab-vars" class="tab-btn" role="tab" aria-selected="false" data-i18n="subtabCssVars">CSS Vars</button>
+          </div>
+          <div class="filter-bar">
+            <input type="search" id="colors-filter" placeholder="Filter hex, variable name, or value…" data-i18n-placeholder="filterColorsPlaceholder" aria-label="Filter colors or CSS variables" data-i18n-aria-label="colorsFilterAria" />
+          </div>
+          <ul id="colors-list" class="detail-list"></ul>
+        </div>
+      </main>
+    </div>
+
+    <!-- Tech Stack Detector View -->
+    <div id="view-tech" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolTechName">Tech Stack Detector</h1>
+          </div>
+          <div class="actions">
+            <button type="button" id="btn-tech-refresh" class="btn" data-i18n="btnRescan">Rescan</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="tech-empty" class="empty-state" hidden></section>
+        <div id="tech-content" class="stack-gap" hidden>
+          <p id="tech-summary" class="hint-line"></p>
+          <ul id="tech-list" class="detail-list"></ul>
+          <details id="hosting-section" class="header-section" open>
+            <summary class="section-heading">
+              <span class="chevron" aria-hidden="true"></span>
+              <span data-i18n="techHostingSection">Hosting</span>
+            </summary>
+            <div class="stack-gap">
+              <div id="hosting-list" class="header-list hosting-list" tabindex="-1" hidden></div>
+              <p id="hosting-note" class="hint-line" role="status"></p>
+              <button type="button" id="btn-hosting-reload" class="btn hosting-reload" data-i18n="btnReloadTab" hidden>Reload Tab</button>
+              <div id="hosting-lookup" class="click-check" hidden>
+                <button type="button" id="btn-hosting-lookup" class="btn" aria-describedby="hosting-lookup-hint" data-i18n="techHostingLookup">Look up network operator</button>
+                <p id="hosting-lookup-hint" class="hint-line" data-i18n="techHostingLookupHint">Sends this IP address to RIPEstat, a service of the RIPE NCC. The service also sees your own IP address.</p>
+              </div>
+            </div>
+          </details>
+          <p id="tech-disclaimer" class="hint-line" data-i18n="techDisclaimer">
+            Detection is heuristic-based: server headers may be hidden or proxied, and third-party widgets or browser extensions can introduce extra signals.
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <!-- Measure & Distance View -->
+    <div id="view-measure" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolMeasureName">Measure &amp; Distance</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-measure-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input id="toggle-measure-detail" type="checkbox" role="switch" switch class="switch-input" />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="empty-state">
+          <p id="measure-status-text" class="empty-title" data-i18n="emptyOverlayOff">Overlay is off</p>
+          <p class="empty-detail" data-i18n="measureDetailDesc">
+            Enable the overlay, click any element to pin it (blue), then hover any second element to see pixel gaps and inset distances. Press Esc to unpin or close.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- Touch Targets View -->
+    <div id="view-touch" class="view" hidden>
+      <header class="app-header">
+        <div class="title-row">
+          <div class="title-with-back">
+            <button type="button" class="btn-back" data-open-view="dashboard" aria-label="Back to PageBench" data-i18n-aria-label="backPageBenchAria">
+              <span aria-hidden="true">‹</span> <span data-i18n="backPageBench">PageBench</span>
+            </button>
+            <h1 data-i18n="toolTouchName">Touch Targets</h1>
+          </div>
+          <div class="header-switch">
+            <label for="toggle-touch-detail" class="switch-text" data-i18n="switchOverlay">Overlay</label>
+            <input id="toggle-touch-detail" type="checkbox" role="switch" switch class="switch-input" />
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="touch-summary" class="stat-row" hidden>
+          <div class="stat-card">
+            <span id="touch-fail-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statTouchFail">&lt; 24px (Fail)</span>
+          </div>
+          <div class="stat-card">
+            <span id="touch-warn-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statTouchWarn">&lt; 44px (Small)</span>
+          </div>
+          <div class="stat-card">
+            <span id="touch-exempt-count" class="stat-value">0</span>
+            <span class="stat-label" data-i18n="statInlineExempt">Inline exempt</span>
+          </div>
+        </div>
+
+        <section id="touch-empty" class="empty-state" hidden>
+          <p id="touch-empty-title" class="empty-title" data-i18n="emptyOverlayOff">Overlay is off</p>
+          <p id="touch-empty-detail" class="empty-detail" data-i18n="touchEmptyDetail">
+            Enable the Overlay switch to highlight small interactive tap targets (WCAG 2.5.8).
+          </p>
+        </section>
+
+        <p id="touch-note" class="hint-line" hidden></p>
+        <ul id="touch-list" class="detail-list" hidden></ul>
+      </main>
+    </div>
+
+    <div id="sr-status" class="visually-hidden" aria-live="polite"></div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

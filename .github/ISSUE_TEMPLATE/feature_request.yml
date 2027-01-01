@@ -1,0 +1,23 @@
+name: Feature Request
+description: Suggest a new audit, overlay, or improvement for PageBench
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What developer workflow or inspection task is this solving?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the expected behavior and where it fits (Audit, Overlay, or Quick Toggle).
+    validations:
+      required: true
+  - type: textarea
+    id: permissions
+    attributes:
+      label: Permissions Impact (Optional)
+      description: Would this require any new Chrome extension permissions?
