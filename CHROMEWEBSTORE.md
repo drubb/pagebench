@@ -243,8 +243,8 @@ https://github.com/drubb/pagebench
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
-| 1.0.1 | 2027-01-01 | Fixes the Tech Stack Detector: very long file names no longer block the page. | Draft |
-| 1.0.0 | 2027-01-01 | Initial release: 14 popup inspectors/audits, 14 page overlays, Viewport Preview, and 4 quick toggles. | Draft |
+| 1.0.1 | 2027-01-01 | Fixes the Tech Stack Detector: very long file names no longer block the page. | In review |
+| 1.0.0 | 2027-01-01 | Initial release: 14 popup inspectors/audits, 14 page overlays, Viewport Preview, and 4 quick toggles. | GitHub only |
 
 ## Review Notes
 
