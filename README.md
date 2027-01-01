@@ -1,5 +1,9 @@
 # PageBench
 
+[![Check & Release](https://github.com/drubb/pagebench/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/drubb/pagebench/actions/workflows/release.yml?query=branch%3Amain)
+[![Latest release](https://img.shields.io/github/v/release/drubb/pagebench)](https://github.com/drubb/pagebench/releases/latest)
+[![License: MIT](https://img.shields.io/github/license/drubb/pagebench)](LICENSE)
+
 A zero-dependency Manifest V3 Chrome extension that bundles 14 popup audit/inspector tools, 14 on-demand page overlay tools, responsive viewport preview, and 4 quick toggles into a single developer popup. The popup, the preview, and the page overlays are localized in English and German.
 
 Requires Chrome 128 or newer.
